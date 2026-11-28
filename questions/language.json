@@ -514,12 +514,12 @@
       "maxAge": 12,
       "prompt": "¿Qué frase lleva bien las comas de una enumeración?",
       "options": [
-        "Compré pan, leche y té.",
         "Compré, pan leche y té.",
+        "Compré pan, leche y té.",
         "Compré pan leche, y té.",
         "Compré pan, leche, y, té."
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "Los elementos de una enumeración se separan con comas, salvo los dos últimos, que van unidos por «y».",
       "references": [
         "https://es.wikipedia.org/wiki/Coma_(puntuaci%C3%B3n)"

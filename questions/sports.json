@@ -637,12 +637,12 @@
       "maxAge": 12,
       "prompt": "Antes de correr en el Retiro de Madrid, ¿qué conviene hacer?",
       "options": [
-        "Calentar los músculos",
         "Comer muchísimo",
+        "Calentar los músculos",
         "Quedarte quieto",
         "Dormir una siesta"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "Calentar prepara músculos y articulaciones para el esfuerzo y ayuda a evitar lesiones.",
       "references": [
         "https://en.wikipedia.org/wiki/Warming_up"
@@ -664,12 +664,12 @@
       "maxAge": 12,
       "prompt": "Tu equipo pierde un partido en Zaragoza. ¿Qué actitud ayuda más al grupo?",
       "options": [
-        "Felicitar y animar a todos",
         "Culpar a un compañero",
         "Dejar el equipo",
+        "Felicitar y animar a todos",
         "Gritar y patalear"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "Aceptar la derrota con deportividad y animar al grupo mantiene el equipo unido.",
       "references": [
         "https://es.wikipedia.org/wiki/Deportividad"
