@@ -72,6 +72,33 @@ it came from.
   - Order: the test fix above, then the current city pools to about 10, then the rotation code
     with the current 6 cities (same game, ring order), then one pull request per new city.
 
+## Loading and size
+
+- [ ] **Load the question bank progressively once it is big enough to matter.** Raised by the
+  owner on 2026-11-28 while the bank keeps growing: should the questions stop being loaded all at
+  once and arrive on demand instead? Deferred on purpose, with a threshold. On that date the bank
+  held 150 questions and `js/questions.js` (the generated bank, 88 topics) weighed 125 KB, 20.9 KB
+  gzipped, of a page that totals about 31 KB gzipped; that is **139 B gzip per question**, less
+  than a photo thumbnail, downloaded once and cached, never again per city or per game. Revisit
+  when the bank passes **about 1,000 to 1,500 questions** (~140 to 210 KB gzipped; 1,000 would be
+  ~140 KB, 2,000 ~280 KB).
+  Why not now, besides the size: loading on demand contradicts today's "open `index.html`", since
+  `fetch()` on `file://` fails and the game would need a server; the panel would show empty while
+  the first questions arrive, exactly when a child has just tapped "¡A repartir!"; and it costs
+  more round trips, not fewer, because a game uses 6 questions but `APN.pickQuestions` needs the
+  ids and metadata of every candidate (place, subject, topics, lang), so fetching only the chosen
+  six means 6 requests where one file did the job.
+  Shape if the threshold is reached: not one file per subject (a game spans all 10, so it would
+  load every file anyway) but a build-time **index** kept in memory, mapping id to place, subject,
+  topics, lang and difficulty, with the text split into chunks fetched only for the 6 questions
+  picked and the next chunk prefetched while the sleigh flies. Only worth it once the game is
+  served over HTTP.
+  Cheap cut available meanwhile, if the payload ever annoys: `references` (9.5 % of the raw bytes)
+  and `curriculum` (10.3 %) are never read by the game, only by the coverage reports; dropping them
+  from the generated file takes it from 19.6 KB to 15 KB gzipped. It is not free, because
+  `scripts/curriculum-pools.js` and `tests/curriculum-pools.test.js` count on `APN.QUESTIONS` and
+  would have to read `questions/*.json` instead.
+
 ## Difficulty
 
 - [ ] **Move the difficulty with the player.** The questions carry difficulty 1, 2 or 3 (1 is a
