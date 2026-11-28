@@ -165,6 +165,27 @@ it came from.
   still hits, retry the lookup in a step or deploy by artifact id once actions/deploy-pages#399
   is merged.
 
+## Language
+
+- [ ] **In Catalan, ask for Catalan questions.** The screens come in Spanish and Catalan (done, see
+  "Noted during development"), but the bank is 117 Spanish, 25 Catalan and 18 English, and
+  `APN.pickQuestions` caps the Catalan ones at 2 per game (`MAX_CATALAN_PER_GAME`), so a child who
+  chooses Catalan still reads most questions in Spanish. The cap exists so a Spanish-speaking
+  child does not get stuck; in Catalan it could be raised or dropped. Decide whether it is worth
+  doing at all: it changes the picker, its tests (they count the Catalan questions of a game) and
+  the difficulty balance, because the Catalan questions are not spread evenly across subjects and
+  cities. The batch skill also keeps a pool's Catalan share at or below a third, which would need
+  revising for the pools a Catalan game prefers. Design note: "Phase 2" in
+  `docs/specs/2026-11-28-interface-language-design.md`.
+- [ ] **The English questions gloss English words in Spanish, also in Catalan.** A question such as
+  «Which English word means «{hermano}»?» explains each English word in Spanish inside braces
+  («Brother» ({hermano})), and the game marks those words as Spanish for screen readers. A child
+  playing in Catalan should read the gloss in Catalan. Needs a format decision first: either the
+  braces mean "the interface language", with both versions stored (`{caliente/calenta}`), or the
+  question carries a second version of each gloss. Then the build rules (the length limits skip the
+  braces), `APN.splitSpanish` and the `lang` it marks, `APN.plainText`, the browser test that checks
+  the marks, and the 18 English questions, all of which gloss something.
+
 ## Noted during development
 
 - [ ] **The scoreboard can take three rows on a narrow screen.** At 360 px wide, a long city name
@@ -174,8 +195,12 @@ it came from.
 - [x] **No favicon.** The published site answers 404 for `favicon.ico`, which shows as an error
   in the browser console. Fixed with an inline 🎅 SVG icon in `index.html`, so no icon file is
   requested.
-- [ ] **Screen text is not ready for translation.** The Spanish text the player reads sits in
-  `index.html` and `js/ui.js`. Extract it into data so other languages can be added.
+- [x] **Screen text is not ready for translation.** The Spanish text the player reads sat in
+  `index.html` and `js/ui.js`. Done on 2026-11-28: the strings live in `js/text.js`
+  (`APN.TEXT.es` and `APN.TEXT.ca`), the game follows `navigator.language` and the CA / ES switch
+  on the cover and the result remembers the choice; `js/game-logic.js` no longer holds a text.
+  What it does not fix, and has its own items above: the mix of questions and the Spanish glosses
+  of the English questions.
 - [x] **The README says the tests run on Node.js 18 or later, but only Node 24 is exercised**
   (locally and in CI). Either test the oldest supported version in CI or raise the stated
   minimum. Raised the stated minimum to 24, the version CI uses: Node 18 and 20 are past

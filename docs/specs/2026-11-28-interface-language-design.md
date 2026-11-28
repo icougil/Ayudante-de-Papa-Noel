@@ -153,7 +153,7 @@ to Spanish. That is a constraint on `defaultLang`, not a coincidence.
 - **The glosses of the English questions** are in Spanish in braces (`Hot` ({caliente})). In a
   Catalan game they will still read Spanish. Fixing it means changing what the braces mean (the
   interface language, with both versions stored, e.g. `{caliente/calenta}`), the build rules, the
-  reading as Spanish for screen readers and 15 questions. A later change, on its own.
+  reading as Spanish for screen readers and the 18 English questions. A later change, on its own.
 - **Phase 2: the question mix.** In Catalan, the two-Catalan-questions cap could go away or rise,
   since it exists so a Spanish-speaking child does not get stuck. It changes `pickQuestions`, its
   tests and the difficulty balance; decide with the game in hand.
