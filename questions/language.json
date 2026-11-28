@@ -443,6 +443,33 @@
       "references": [
         "https://es.wikipedia.org/wiki/Comprensi%C3%B3n_lectora"
       ]
+    },
+    {
+      "id": "language-es-014",
+      "lang": "es",
+      "topics": [
+        "literatura"
+      ],
+      "curriculum": {
+        "area": "llengua-castellana",
+        "block": "educacio-literaria"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "En un poema, ¿cómo se llama cada una de sus líneas?",
+      "options": [
+        "Verso",
+        "Párrafo",
+        "Capítulo",
+        "Título"
+      ],
+      "correct": 0,
+      "explanation": "Cada línea de un poema es un verso; varios versos juntos forman una estrofa.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Verso"
+      ]
     }
   ]
 }

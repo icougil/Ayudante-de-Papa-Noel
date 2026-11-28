@@ -419,6 +419,60 @@
       "references": [
         "https://es.wikipedia.org/wiki/Probabilidad"
       ]
+    },
+    {
+      "id": "maths-es-009",
+      "lang": "es",
+      "topics": [
+        "medidas"
+      ],
+      "curriculum": {
+        "area": "matematiques",
+        "block": "sentit-de-la-mesura"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Una película empieza a las 17:40 y dura 1 h 50 min. ¿A qué hora termina?",
+      "options": [
+        "19:30",
+        "19:20",
+        "18:50",
+        "20:10"
+      ],
+      "correct": 0,
+      "explanation": "17:40 + 1 h es 18:40, y +50 min llega a 19:30.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Hora"
+      ]
+    },
+    {
+      "id": "maths-es-010",
+      "lang": "es",
+      "topics": [
+        "algebra-y-patrones"
+      ],
+      "curriculum": {
+        "area": "matematiques",
+        "block": "sentit-algebraic"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "En la serie 3, 6, 12, 24, … ¿qué número sigue?",
+      "options": [
+        "48",
+        "36",
+        "30",
+        "27"
+      ],
+      "correct": 0,
+      "explanation": "Cada número es el doble del anterior, así que después de 24 viene 48.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Progresi%C3%B3n_geom%C3%A9trica"
+      ]
     }
   ]
 }
