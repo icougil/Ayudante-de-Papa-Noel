@@ -3,10 +3,14 @@
 **Juega aquí · Juga-hi · Play it:** <https://tiny.cc/ayudante-de-papa-noel/>
 
 Un pequeño juego de preguntas para niños de 10 a 12 años: Papá Noel vuela por España y el jugador
-le ayuda a entregar un regalo en cada ciudad.
+le ayuda a entregar un regalo en cada ciudad. Cada pregunta indica el área y el bloque del
+[currículum de cicle superior](https://xtec.gencat.cat/ca/curriculum/primaria/curriculum-175-2022)
+(Decret 175/2022) a los que aplica, y los enunciados están escritos para el juego.
 
 Un petit joc de preguntes per a nens i nenes de 10 a 12 anys: el Pare Noel vola per Espanya i el
-jugador l'ajuda a lliurar un regal a cada ciutat.
+jugador l'ajuda a lliurar un regal a cada ciutat. Cada pregunta indica l'àrea i el bloc del
+[currículum de cicle superior](https://xtec.gencat.cat/ca/curriculum/primaria/curriculum-175-2022)
+(Decret 175/2022) als quals aplica, i els enunciats estan escrits per al joc.
 
 ---
 
@@ -164,7 +168,8 @@ question, everything in brackets is a Spanish gloss, so it must be inside braces
 question and the options never use them.
 
 Write every question in your own words. Sources such as XTEC are for checking facts, not for
-copying text; put the page where the fact can be checked in `references`.
+copying text; put the page where the fact can be checked in `references`. `npm run sources` prints
+every question with its curriculum block and its reference, for whoever audits the bank.
 
 After editing, run `npm run build:questions`: it checks every file, prints each problem and
 regenerates `js/questions.js`. The tests fail if the build was forgotten. Options are shuffled in
