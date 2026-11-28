@@ -474,6 +474,60 @@
       "references": [
         "https://learnenglish.britishcouncil.org/skills/reading"
       ]
+    },
+    {
+      "id": "english-en-014",
+      "lang": "en",
+      "topics": [
+        "alfabetizacion-informacional-ingles"
+      ],
+      "curriculum": {
+        "area": "llengua-estrangera",
+        "block": "alfabetitzacio-informacional"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Which book helps you find the meaning of a word?",
+      "options": [
+        "A dictionary",
+        "An atlas",
+        "A calendar",
+        "A recipe book"
+      ],
+      "correct": 0,
+      "explanation": "A «dictionary» ({diccionario}) explains what words mean; an «atlas» ({atlas}) shows maps.",
+      "references": [
+        "https://en.wikipedia.org/wiki/Dictionary"
+      ]
+    },
+    {
+      "id": "english-en-015",
+      "lang": "en",
+      "topics": [
+        "literatura-ingles"
+      ],
+      "curriculum": {
+        "area": "llengua-estrangera",
+        "block": "educacio-literaria"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "In a story, what is the «setting»?",
+      "options": [
+        "The time and place",
+        "The main character",
+        "The title",
+        "The last page"
+      ],
+      "correct": 0,
+      "explanation": "The «setting» ({escenario}) is where and when a story happens, like a forest at night.",
+      "references": [
+        "https://en.wikipedia.org/wiki/Setting_(narrative)"
+      ]
     }
   ]
 }

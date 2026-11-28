@@ -620,6 +620,60 @@
       "references": [
         "https://es.wikipedia.org/wiki/Golpe_de_calor"
       ]
+    },
+    {
+      "id": "sports-es-020",
+      "lang": "es",
+      "topics": [
+        "cuerpo-y-movimiento"
+      ],
+      "curriculum": {
+        "area": "educacio-fisica",
+        "block": "resolucio-de-problemes-motrius"
+      },
+      "difficulty": 1,
+      "place": "madrid",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Antes de correr en el Retiro de Madrid, ¿qué conviene hacer?",
+      "options": [
+        "Calentar los músculos",
+        "Comer muchísimo",
+        "Quedarte quieto",
+        "Dormir una siesta"
+      ],
+      "correct": 0,
+      "explanation": "Calentar prepara músculos y articulaciones para el esfuerzo y ayuda a evitar lesiones.",
+      "references": [
+        "https://en.wikipedia.org/wiki/Warming_up"
+      ]
+    },
+    {
+      "id": "sports-es-021",
+      "lang": "es",
+      "topics": [
+        "trabajo-en-equipo"
+      ],
+      "curriculum": {
+        "area": "educacio-fisica",
+        "block": "autoregulacio-emocional"
+      },
+      "difficulty": 2,
+      "place": "zaragoza",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Tu equipo pierde un partido en Zaragoza. ¿Qué actitud ayuda más al grupo?",
+      "options": [
+        "Felicitar y animar a todos",
+        "Culpar a un compañero",
+        "Dejar el equipo",
+        "Gritar y patalear"
+      ],
+      "correct": 0,
+      "explanation": "Aceptar la derrota con deportividad y animar al grupo mantiene el equipo unido.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Deportividad"
+      ]
     }
   ]
 }

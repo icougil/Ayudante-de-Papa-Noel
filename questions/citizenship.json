@@ -233,6 +233,33 @@
       "references": [
         "https://www.un.org/sustainabledevelopment/water-and-sanitation/"
       ]
+    },
+    {
+      "id": "citizenship-es-009",
+      "lang": "es",
+      "topics": [
+        "sostenibilidad"
+      ],
+      "curriculum": {
+        "area": "valors-civics",
+        "block": "sostenibilitat-i-etica-ambiental"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Tu ropa aún sirve, pero ya no la usas. ¿Qué opción es más sostenible?",
+      "options": [
+        "Donarla o reutilizarla",
+        "Tirarla a la basura",
+        "Quemarla",
+        "Comprar más ropa"
+      ],
+      "correct": 0,
+      "explanation": "Dar una segunda vida a la ropa reduce residuos y el consumo de recursos para fabricar prendas nuevas.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Econom%C3%ADa_circular"
+      ]
     }
   ]
 }
