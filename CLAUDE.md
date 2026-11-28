@@ -17,6 +17,14 @@
 - Design specs go in `docs/specs/` and implementation plans in `docs/plans/` (not
   `docs/superpowers/`).
 
+## Changelog
+
+- Every change a player or a teacher would notice gets a line in `CHANGELOG.md`, under the date it
+  lands and in English, before the commit is proposed. A question batch gets one line ("10
+  questions added"), never one line per question.
+- `BACKLOG.md` holds only work not started. When an item is done, delete it from there and write
+  its line in `CHANGELOG.md`; the design, if there was one, stays in `docs/specs/`.
+
 ## Pull requests
 
 - Every pull request description has, right after its summary, the Markdown link

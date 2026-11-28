@@ -129,6 +129,7 @@ so the memory only works when the game is served over http(s).
 | `tests/` | Unit tests for the data, the rules, the tune, the sound choice and the version stamp |
 | `scripts/` | Release tooling run by CI (the version stamp) |
 | `e2e/` | Browser tests for the screens |
+| `CHANGELOG.md` | What the game has gained, by date |
 | `BACKLOG.md` | Work agreed but not started |
 
 ## The interface language

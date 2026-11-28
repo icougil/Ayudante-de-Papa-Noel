@@ -1,8 +1,11 @@
 # Backlog
 
 Work that is agreed to be worth doing but not started. Each item is taken one at a time: design
-it, implement it, tick it. An item holds enough context to be picked up without the conversation
-it came from.
+it, implement it, delete it from this list. An item holds enough context to be picked up without
+the conversation it came from.
+
+Done work is not listed here: its design stays in `docs/specs/`, and the commit history says when
+and why it landed.
 
 ## Questions
 
@@ -22,12 +25,6 @@ it came from.
   reference). Part 2 (a scheduled job writing the questions itself, reviewed by the owner in a pull
   request) is built and part 3 (remembering the player) remains; see
   `docs/specs/2026-11-18-question-bank-design.md`.
-- [x] **The owner reviews the 60 current questions** in `questions/*.json` for correctness and
-  tone. Done: four city questions were too specialised for ages 10 to 12 (the Guggenheim's
-  architect, the sierra between Madrid and Castilla y León, the river that forms the ría de Bilbao
-  with the Ibaizábal, the Aljafería's century) and were replaced by easier ones on the same city
-  and subject. The tests cannot judge whether a question suits the age, so a person must keep
-  checking that for every new batch.
 - [ ] **Ask general questions about Catalonia, not only at the Barcelona stop.** The players are
   in Catalonia (cicle superior), yet Catalan places, history and traditions only come up at the
   Barcelona stop, plus the Catalan-language questions. Geography,
@@ -38,8 +35,6 @@ it came from.
   general turn, in Spanish or Catalan, suited to ages 10 to 12. Needs a design step first:
   how they are marked (a new place like `catalunya`, or a topic), how often a game may ask them,
   and how they fit the picker's rules and the two-`ca`-questions cap.
-- [x] **Let the first stop (Barcelona) have more than 5 questions without breaking a test.** Done:
-  the picker tests no longer depend on how many questions a city has, and Barcelona has 9.
 
 ## Cities
 
@@ -111,14 +106,6 @@ it came from.
 
 ## Sound
 
-- [x] **Add music and sound effects, with a way to turn them on and off.** The game is silent
-  and feels flat. Wanted: background music while flying, and sound effects for the events of a
-  game (a right answer and its delivery, an express delivery, turbo, each mishap, arriving at a
-  city, the result screen). The player must be able to switch sound on and off, and the choice
-  should be remembered between games. Needs deciding: whether music and effects have separate
-  switches; where the sounds come from and their licence (recorded files, or generated in the
-  browser with the Web Audio API so there are no assets); and how it starts, since browsers
-  block sound until the player's first tap (the "¡A repartir!" button is the natural moment).
 - [ ] **Check the sound on a real iPhone (waiting for someone with an iPhone).** The sound has
   been checked by ear only on a computer and an Android phone. On an iPhone, Safari can leave the
   Web Audio context "interrupted" after the phone is locked and unlocked mid-trip. The game
@@ -127,48 +114,11 @@ it came from.
   on, lock the phone for a few seconds, unlock it, answer one question; music and effects must
   play again.
 
-## Publishing
-
-- [x] **Stamp a version into each published release.** After the sound was merged, the owner
-  heard no sound on the published site: GitHub Pages sends `cache-control: max-age=600`, so a
-  visit within 10 minutes of a release can mix old and new files from the browser cache. Wanted:
-  the CI deploy job (`.github/workflows/ci.yml`, step `upload-pages-artifact`) stamps a version
-  (date and commit) into the published copy, so each release loads fresh scripts and styles and
-  the player or the owner can see which version is live. Opening `index.html` from disk must keep
-  working. Decided: the deploy adds `?v=<commit>` to the local script and stylesheet references
-  and fills the page's version with the date, time (Barcelona) and commit. The version shows
-  tiny and faint at the bottom-right of the cover and is logged to the console. Still open:
-  `index.html` itself stays cached for up to 10 minutes (GitHub Pages does not allow changing
-  that header), so a visitor may get the previous release (usually whole) for a few minutes.
-- [x] **Publish a playable preview of each pull request.** Today a change can only be played
-  from a local checkout (`index.html` on the computer) or after merging, so checks on a real
-  phone (see "Check the sound on a real iPhone") and a child trying a change both wait for the
-  merge. Wanted: every pull request gets a link that plays its branch; the live site keeps
-  working and keeps its version stamp. Decided: each pull request description carries a
-  `Play this branch` link to htmlpreview.github.io, which loads the pull request's last push
-  from GitHub through `refs/pull/<number>/head`, so it stays playable after the merge (rule in
-  `CLAUDE.md`); nothing changes in the deploy or the Pages settings. The preview has no
-  version stamp, and Umami does not count it. Not adopted: previews from a `gh-pages` branch
-  with `rossjrw/pr-preview-action`, which would move the live deploy to that branch; kept as the
-  fallback if htmlpreview.github.io goes away; if it is ever used, pin third-party actions to a
-  commit; other candidates were `access-nri/pr-preview-action` and `peaceiris/actions-gh-pages`
-  plus a comment step; previews of PRs from forks are not needed; previews are public like the
-  repository.
-- [x] **Let the owner redeploy `main` by hand from the Actions tab.** On 2026-11-23 the deploy of
-  the merged PR failed three times in a row: `deploy-pages` found 0 artifacts right after a
-  successful upload (open GitHub bug actions/deploy-pages#451, worse in the last days), and
-  re-running only the failed job uploaded a second `github-pages` artifact, so retries then failed
-  with "Multiple artifacts named github-pages". Done: the upload now runs in its own job, before
-  the deploy job (the layout of GitHub's other Pages starters, which the bug does not hit), and
-  the workflow has a `workflow_dispatch` trigger that deploys `main`. The README says to re-run
-  the whole workflow after a failed deploy. Check after the first merge to `main`; if the bug
-  still hits, retry the lookup in a step or deploy by artifact id once actions/deploy-pages#399
-  is merged.
-
 ## Language
 
-- [ ] **In Catalan, ask for Catalan questions.** The screens come in Spanish and Catalan (done, see
-  "Noted during development"), but the bank is 117 Spanish, 25 Catalan and 18 English, and
+- [ ] **In Catalan, ask for Catalan questions.** The screens already come in Spanish and Catalan
+  (`js/text.js`, see `docs/specs/2026-11-28-interface-language-design.md`), but the bank is 117
+  Spanish, 25 Catalan and 18 English, and
   `APN.pickQuestions` caps the Catalan ones at 2 per game (`MAX_CATALAN_PER_GAME`), so a child who
   chooses Catalan still reads most questions in Spanish. The cap exists so a Spanish-speaking
   child does not get stuck; in Catalan it could be raised or dropped. Decide whether it is worth
@@ -192,19 +142,6 @@ it came from.
   (`Santiago de Compostela`) plus five delivered gifts (`🎁🎁🎁🎁🎁`) may wrap the scoreboard to a
   third row and push the fourth answer below the fold again. Not reproduced yet; the browser
   tests only cover the first two cities at that size.
-- [x] **No favicon.** The published site answers 404 for `favicon.ico`, which shows as an error
-  in the browser console. Fixed with an inline 🎅 SVG icon in `index.html`, so no icon file is
-  requested.
-- [x] **Screen text is not ready for translation.** The Spanish text the player reads sat in
-  `index.html` and `js/ui.js`. Done on 2026-11-28: the strings live in `js/text.js`
-  (`APN.TEXT.es` and `APN.TEXT.ca`), the game follows `navigator.language` and the CA / ES switch
-  on the cover and the result remembers the choice; `js/game-logic.js` no longer holds a text.
-  What it does not fix, and has its own items above: the mix of questions and the Spanish glosses
-  of the English questions.
-- [x] **The README says the tests run on Node.js 18 or later, but only Node 24 is exercised**
-  (locally and in CI). Either test the oldest supported version in CI or raise the stated
-  minimum. Raised the stated minimum to 24, the version CI uses: Node 18 and 20 are past
-  end-of-life.
 - [ ] **No independent code review has been run** on level 1.
 - [ ] **Revisit the sound of the reindeer mishap.** It is a comic nose-blow (two honks) used
   as a placeholder: the owner was not convinced by any of the generated sneezes tried during the
