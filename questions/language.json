@@ -524,6 +524,87 @@
       "references": [
         "https://es.wikipedia.org/wiki/Coma_(puntuaci%C3%B3n)"
       ]
+    },
+    {
+      "id": "language-es-017",
+      "lang": "es",
+      "topics": [
+        "diversidad-linguistica"
+      ],
+      "curriculum": {
+        "area": "llengua-castellana",
+        "block": "les-llengues-i-els-seus-parlants"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Catalán, castellano y gallego vienen del latín. ¿Cómo se llaman esas lenguas?",
+      "options": [
+        "Lenguas germánicas",
+        "Lenguas romances",
+        "Lenguas celtas",
+        "Lenguas eslavas"
+      ],
+      "correct": 1,
+      "explanation": "Las lenguas que nacieron del latín se llaman lenguas romances.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Lenguas_romances"
+      ]
+    },
+    {
+      "id": "language-es-018",
+      "lang": "es",
+      "topics": [
+        "comunicacion-oral"
+      ],
+      "curriculum": {
+        "area": "llengua-castellana",
+        "block": "comunicacio-oral"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "En una conversación, ¿qué haces para respetar el turno de palabra?",
+      "options": [
+        "Esperar a que acabe",
+        "Hablar a la vez",
+        "Interrumpir con fuerza",
+        "Hablar cada vez más alto"
+      ],
+      "correct": 0,
+      "explanation": "Respetar el turno es esperar a que termine quien habla y luego hablar tú.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Conversaci%C3%B3n"
+      ]
+    },
+    {
+      "id": "language-es-019",
+      "lang": "es",
+      "topics": [
+        "alfabetizacion-informacional"
+      ],
+      "curriculum": {
+        "area": "llengua-castellana",
+        "block": "alfabetitzacio-informacional"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "¿Para qué sirve anotar de dónde sacas la información de un trabajo?",
+      "options": [
+        "Alargar el trabajo",
+        "Que parezca más difícil",
+        "No leerla otra vez",
+        "Poder citar la fuente"
+      ],
+      "correct": 3,
+      "explanation": "Anotar la fuente permite citarla y que otros comprueben que la información es fiable.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Fuente_de_informaci%C3%B3n"
+      ]
     }
   ]
 }

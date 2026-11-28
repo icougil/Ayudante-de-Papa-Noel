@@ -528,6 +528,87 @@
       "references": [
         "https://en.wikipedia.org/wiki/Setting_(narrative)"
       ]
+    },
+    {
+      "id": "english-en-016",
+      "lang": "en",
+      "topics": [
+        "idiomas-ingles"
+      ],
+      "curriculum": {
+        "area": "llengua-estrangera",
+        "block": "les-llengues-i-els-seus-parlants"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "«Bonjour» is a greeting in which language?",
+      "options": [
+        "Italian",
+        "German",
+        "French",
+        "Portuguese"
+      ],
+      "correct": 2,
+      "explanation": "«Bonjour» ({buenos días}) is French. People speak French in France.",
+      "references": [
+        "https://en.wikipedia.org/wiki/French_language"
+      ]
+    },
+    {
+      "id": "english-en-017",
+      "lang": "en",
+      "topics": [
+        "conversacion-ingles"
+      ],
+      "curriculum": {
+        "area": "llengua-estrangera",
+        "block": "comunicacio-oral"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "What do you say when you meet someone for the first time?",
+      "options": [
+        "See you later.",
+        "Nice to meet you.",
+        "Good night.",
+        "You're welcome."
+      ],
+      "correct": 1,
+      "explanation": "«Nice to meet you» ({encantado de conocerte}) is a polite first greeting.",
+      "references": [
+        "https://en.wikipedia.org/wiki/Greeting"
+      ]
+    },
+    {
+      "id": "english-en-018",
+      "lang": "en",
+      "topics": [
+        "escritura-ingles"
+      ],
+      "curriculum": {
+        "area": "llengua-estrangera",
+        "block": "expressio-escrita"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Which sentence ends with the correct punctuation?",
+      "options": [
+        "Where do you live?",
+        "Where do you live.",
+        "Where do you live,",
+        "Where do you live:"
+      ],
+      "correct": 0,
+      "explanation": "A question ends with a question mark ({signo de interrogación}).",
+      "references": [
+        "https://en.wikipedia.org/wiki/Question_mark"
+      ]
     }
   ]
 }

@@ -260,6 +260,33 @@
       "references": [
         "https://es.wikipedia.org/wiki/Econom%C3%ADa_circular"
       ]
+    },
+    {
+      "id": "citizenship-es-010",
+      "lang": "es",
+      "topics": [
+        "drets-i-democracia"
+      ],
+      "curriculum": {
+        "area": "valors-civics",
+        "block": "societat-justicia-i-democracia"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "En una democracia, ¿cómo eligen los ciudadanos a quienes los representan?",
+      "options": [
+        "Por sorteo entre vecinos",
+        "Por herencia",
+        "Votando en elecciones",
+        "Por la fuerza"
+      ],
+      "correct": 2,
+      "explanation": "En una democracia la ciudadanía elige a sus representantes votando en elecciones libres.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Democracia"
+      ]
     }
   ]
 }

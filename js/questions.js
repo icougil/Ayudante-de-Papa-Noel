@@ -3695,6 +3695,90 @@
       ]
     },
     {
+      "id": "language-es-017",
+      "lang": "es",
+      "subject": "language",
+      "topics": [
+        "diversidad-linguistica"
+      ],
+      "curriculum": {
+        "area": "llengua-castellana",
+        "block": "les-llengues-i-els-seus-parlants"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Catalán, castellano y gallego vienen del latín. ¿Cómo se llaman esas lenguas?",
+      "options": [
+        "Lenguas germánicas",
+        "Lenguas romances",
+        "Lenguas celtas",
+        "Lenguas eslavas"
+      ],
+      "correct": 1,
+      "explanation": "Las lenguas que nacieron del latín se llaman lenguas romances.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Lenguas_romances"
+      ]
+    },
+    {
+      "id": "language-es-018",
+      "lang": "es",
+      "subject": "language",
+      "topics": [
+        "comunicacion-oral"
+      ],
+      "curriculum": {
+        "area": "llengua-castellana",
+        "block": "comunicacio-oral"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "En una conversación, ¿qué haces para respetar el turno de palabra?",
+      "options": [
+        "Esperar a que acabe",
+        "Hablar a la vez",
+        "Interrumpir con fuerza",
+        "Hablar cada vez más alto"
+      ],
+      "correct": 0,
+      "explanation": "Respetar el turno es esperar a que termine quien habla y luego hablar tú.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Conversaci%C3%B3n"
+      ]
+    },
+    {
+      "id": "language-es-019",
+      "lang": "es",
+      "subject": "language",
+      "topics": [
+        "alfabetizacion-informacional"
+      ],
+      "curriculum": {
+        "area": "llengua-castellana",
+        "block": "alfabetitzacio-informacional"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "¿Para qué sirve anotar de dónde sacas la información de un trabajo?",
+      "options": [
+        "Alargar el trabajo",
+        "Que parezca más difícil",
+        "No leerla otra vez",
+        "Poder citar la fuente"
+      ],
+      "correct": 3,
+      "explanation": "Anotar la fuente permite citarla y que otros comprueben que la información es fiable.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Fuente_de_informaci%C3%B3n"
+      ]
+    },
+    {
       "id": "general-10",
       "lang": "en",
       "subject": "english",
@@ -4200,6 +4284,90 @@
       ]
     },
     {
+      "id": "english-en-016",
+      "lang": "en",
+      "subject": "english",
+      "topics": [
+        "idiomas-ingles"
+      ],
+      "curriculum": {
+        "area": "llengua-estrangera",
+        "block": "les-llengues-i-els-seus-parlants"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "«Bonjour» is a greeting in which language?",
+      "options": [
+        "Italian",
+        "German",
+        "French",
+        "Portuguese"
+      ],
+      "correct": 2,
+      "explanation": "«Bonjour» ({buenos días}) is French. People speak French in France.",
+      "references": [
+        "https://en.wikipedia.org/wiki/French_language"
+      ]
+    },
+    {
+      "id": "english-en-017",
+      "lang": "en",
+      "subject": "english",
+      "topics": [
+        "conversacion-ingles"
+      ],
+      "curriculum": {
+        "area": "llengua-estrangera",
+        "block": "comunicacio-oral"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "What do you say when you meet someone for the first time?",
+      "options": [
+        "See you later.",
+        "Nice to meet you.",
+        "Good night.",
+        "You're welcome."
+      ],
+      "correct": 1,
+      "explanation": "«Nice to meet you» ({encantado de conocerte}) is a polite first greeting.",
+      "references": [
+        "https://en.wikipedia.org/wiki/Greeting"
+      ]
+    },
+    {
+      "id": "english-en-018",
+      "lang": "en",
+      "subject": "english",
+      "topics": [
+        "escritura-ingles"
+      ],
+      "curriculum": {
+        "area": "llengua-estrangera",
+        "block": "expressio-escrita"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Which sentence ends with the correct punctuation?",
+      "options": [
+        "Where do you live?",
+        "Where do you live.",
+        "Where do you live,",
+        "Where do you live:"
+      ],
+      "correct": 0,
+      "explanation": "A question ends with a question mark ({signo de interrogación}).",
+      "references": [
+        "https://en.wikipedia.org/wiki/Question_mark"
+      ]
+    },
+    {
       "id": "catalan-ca-001",
       "lang": "ca",
       "subject": "catalan",
@@ -4676,6 +4844,90 @@
       ]
     },
     {
+      "id": "catalan-ca-018",
+      "lang": "ca",
+      "subject": "catalan",
+      "topics": [
+        "comprension-lectora-catalana"
+      ],
+      "curriculum": {
+        "area": "llengua-catalana",
+        "block": "comprensio-lectora"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Abans de llegir un text, què t'ajuda a entendre'l millor?",
+      "options": [
+        "Saltar-te el títol",
+        "Llegir només el final",
+        "Mirar títol i imatges",
+        "Copiar-lo a la llibreta"
+      ],
+      "correct": 2,
+      "explanation": "El títol i les imatges avancen de què parlarà el text i ajuden a entendre'l.",
+      "references": [
+        "https://ca.wikipedia.org/wiki/Lectura"
+      ]
+    },
+    {
+      "id": "catalan-ca-019",
+      "lang": "ca",
+      "subject": "catalan",
+      "topics": [
+        "alfabetizacion-informacional-catalana"
+      ],
+      "curriculum": {
+        "area": "llengua-catalana",
+        "block": "alfabetitzacio-informacional"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Per saber qui ha escrit un text d'una pàgina web, què has de buscar?",
+      "options": [
+        "L'autoria o la signatura",
+        "El color de la pàgina",
+        "Els anuncis",
+        "El nombre de fotos"
+      ],
+      "correct": 0,
+      "explanation": "Saber qui signa la informació ajuda a decidir si és fiable.",
+      "references": [
+        "https://ca.wikipedia.org/wiki/Autor"
+      ]
+    },
+    {
+      "id": "catalan-ca-020",
+      "lang": "ca",
+      "subject": "catalan",
+      "topics": [
+        "literatura-catalana"
+      ],
+      "curriculum": {
+        "area": "llengua-catalana",
+        "block": "educacio-literaria"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "En un poema, com es diu un grup de versos que formen una unitat?",
+      "options": [
+        "Capítol",
+        "Paràgraf",
+        "Escena",
+        "Estrofa"
+      ],
+      "correct": 3,
+      "explanation": "Els versos d'un poema s'agrupen en estrofes, com els paràgrafs d'un text.",
+      "references": [
+        "https://ca.wikipedia.org/wiki/Estrofa"
+      ]
+    },
+    {
       "id": "citizenship-es-001",
       "lang": "es",
       "subject": "citizenship",
@@ -4925,6 +5177,34 @@
       "explanation": "Dar una segunda vida a la ropa reduce residuos y el consumo de recursos para fabricar prendas nuevas.",
       "references": [
         "https://es.wikipedia.org/wiki/Econom%C3%ADa_circular"
+      ]
+    },
+    {
+      "id": "citizenship-es-010",
+      "lang": "es",
+      "subject": "citizenship",
+      "topics": [
+        "drets-i-democracia"
+      ],
+      "curriculum": {
+        "area": "valors-civics",
+        "block": "societat-justicia-i-democracia"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "En una democracia, ¿cómo eligen los ciudadanos a quienes los representan?",
+      "options": [
+        "Por sorteo entre vecinos",
+        "Por herencia",
+        "Votando en elecciones",
+        "Por la fuerza"
+      ],
+      "correct": 2,
+      "explanation": "En una democracia la ciudadanía elige a sus representantes votando en elecciones libres.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Democracia"
       ]
     }
   ];
