@@ -1,13 +1,23 @@
 # Ayudante de Papá Noel
 
-*Santa's Helper*: a small browser quiz game for children aged 10 to 12. Santa flies across Spain
-and the player helps him deliver a gift in each city by answering a question.
+**Juega aquí · Juga-hi · Play it:** <https://tiny.cc/ayudante-de-papa-noel/>
 
-**Play it:** <https://tiny.cc/ayudante-de-papa-noel/>
+Un pequeño juego de preguntas para niños de 10 a 12 años: Papá Noel vuela por España y el jugador
+le ayuda a entregar un regalo en cada ciudad.
+
+Un petit joc de preguntes per a nens i nenes de 10 a 12 anys: el Pare Noel vola per Espanya i el
+jugador l'ajuda a lliurar un regal a cada ciutat.
+
+---
+
+*Santa's Helper*: a small browser quiz game for children aged 10 to 12. Santa flies across Spain
+and the player helps him deliver a gift in each city by answering a question. **The documentation
+below is in English**, for whoever works on the game.
 
 ![Santa flying over Barcelona while the player answers a question](docs/screenshot.png)
 
-The code is in English. The game itself (screens, questions, explanations) is in Spanish.
+The code is in English. The game's screens are in Spanish, and its questions are in Spanish,
+Catalan and English.
 
 ## How to play
 
