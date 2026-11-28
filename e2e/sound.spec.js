@@ -317,7 +317,7 @@ test('a wrong answer sounds like its mishap, never like a delivery', async ({ pa
   await answer(page, false);
   await expect(page.locator('#button-next')).toBeVisible();
   const mishapTexts = await page.evaluate(() =>
-    Object.fromEntries(globalThis.APN.MISHAPS.map((m) => [m.id, m.text])));
+    Object.fromEntries(globalThis.APN.MISHAPS.map((m) => [m.id, globalThis.APN.t('mishap-' + m.id)])));
   const notice = await page.locator('.notice-bad').textContent();
   const recorded = await calls(page);
   const mishapCalls = recorded.filter((call) => call[0] === 'play' && call[1] in mishapTexts);

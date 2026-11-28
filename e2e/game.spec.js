@@ -1,6 +1,8 @@
 // Drives the real game in desktop Chromium, at the window sizes that used to break the layout.
 const { test, expect } = require('@playwright/test');
-const { openGame, startGame, answer } = require('./helpers');
+const {
+  openGame, startGame, answer, waitForArrival, startGameWithClock, playGame, playWithClock,
+} = require('./helpers');
 
 test.describe('on a small phone (360x640)', () => {
   test.use({ viewport: { width: 360, height: 640 } });
@@ -93,46 +95,6 @@ test.describe('on a small laptop window (900x645)', () => {
   });
 });
 
-// Advances the fake clock until Santa circles over the city (the waiting notice is shown).
-async function waitForArrival(page) {
-  const waiting = page.locator('#notice .notice-waiting');
-  for (let i = 0; i < 6 && !(await waiting.isVisible()); i++) {
-    await page.clock.runFor(10_000);
-  }
-  await expect(waiting).toBeVisible();
-}
-
-// Long enough for the 1.5 s boost and the 2.5 s notice of a right answer.
-const ADVANCE_MS = 4_200;
-
-// Starts a game with the fake clock, so the pauses between cities do not run in real time.
-async function startGameWithClock(page) {
-  await page.clock.install();
-  await startGame(page);
-}
-
-// Plays the six cities: a right answer is given at once (an express delivery), a wrong one is
-// followed by "Seguir".
-// With `lates` (needs the fake clock), the answer of a city whose entry is true waits until Santa
-// has reached the city (not an express delivery); the flight is made fast by advancing the clock.
-// With `clock`, the pause after every answer is fast-forwarded too.
-async function playGame(page, rights, lates = [], { clock = false } = {}) {
-  for (let city = 1; city <= rights.length; city++) {
-    await expect(page.locator('#scoreboard-city')).toContainText('Ciudad ' + city + '/6');
-    await expect(page.locator('#options button:enabled')).toHaveCount(4);
-    if (lates[city - 1]) {
-      await waitForArrival(page);
-    }
-    await answer(page, rights[city - 1]);
-    if (!rights[city - 1]) {
-      await page.locator('#button-next').click();
-    }
-    if (clock) {
-      await page.clock.runFor(ADVANCE_MS);
-    }
-  }
-}
-
 const SIX_RIGHT = [true, true, true, true, true, true];
 
 test('a game with six express deliveries ends with five stars and no script errors', async ({ page }) => {
@@ -192,14 +154,6 @@ test('a failed game after a passed one shows five empty stars and the gifts miss
   await expect(page.locator('#result-next-star')).toBeVisible();
   await expect(page.locator('#result-next-star')).toHaveText('Te han faltado 3 regalos.');
 });
-
-// The late answers need the fake clock, installed before the page loads. The pauses and notices
-// after an answer are fast-forwarded too.
-async function playWithClock(page, rights, lates) {
-  await startGameWithClock(page);
-  await playGame(page, rights, lates, { clock: true });
-  await expect(page.locator('#screen-result')).toBeVisible();
-}
 
 test('a full run with no express deliveries ends with four stars and the way to the fifth', async ({ page }) => {
   await playWithClock(page, SIX_RIGHT, SIX_RIGHT);

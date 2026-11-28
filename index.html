@@ -13,11 +13,12 @@
   <main id="app">
 
     <section id="screen-start" class="screen">
+      <button type="button" class="lang-toggle" aria-label="Idioma">CA</button>
       <button type="button" class="sound-toggle" aria-pressed="true" aria-label="Sonido">🔊</button>
       <div class="cover">
         <div class="cover-sleigh" id="cover-sleigh" aria-hidden="true"></div>
-        <h1>Ayudante de Papá Noel</h1>
-        <p class="cover-text">Ayuda a Papá Noel a repartir los regalos por España.</p>
+        <h1 id="cover-title">Ayudante de Papá Noel</h1>
+        <p id="cover-text" class="cover-text">Ayuda a Papá Noel a repartir los regalos por España.</p>
         <button id="button-start" class="button button-primary" type="button">¡A repartir!</button>
       </div>
       <p id="version" class="version" aria-hidden="true" hidden></p>
@@ -59,6 +60,7 @@
     </section>
 
     <section id="screen-result" class="screen" hidden>
+      <button type="button" class="lang-toggle" aria-label="Idioma">CA</button>
       <button type="button" class="sound-toggle" aria-pressed="true" aria-label="Sonido">🔊</button>
       <div class="cover">
         <h2 id="result-title" class="result-title"></h2>
@@ -75,6 +77,7 @@
   <script src="js/data-level-1.js"></script>
   <script src="js/questions.js"></script>
   <script src="js/game-logic.js"></script>
+  <script src="js/text.js"></script>
   <script src="js/sound.js"></script>
   <script src="js/ui.js"></script>
 </body>

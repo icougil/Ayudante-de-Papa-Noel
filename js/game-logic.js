@@ -24,9 +24,9 @@
   };
 
   APN.MISHAPS = [
-    { id: 'storm', emoji: '🌨️', text: '¡Tormenta de nieve! El regalo se ha perdido.' },
-    { id: 'reindeer', emoji: '🤧', text: '¡Un reno se ha resfriado! El regalo no llega a tiempo.' },
-    { id: 'drop', emoji: '📦', text: '¡El regalo se ha caído del trineo!' },
+    { id: 'storm', emoji: '🌨️' },
+    { id: 'reindeer', emoji: '🤧' },
+    { id: 'drop', emoji: '📦' },
   ];
 
   const NOT_ENOUGH_MESSAGE = 'Not enough questions for this level and age';

@@ -80,7 +80,8 @@ button { -webkit-user-select: none; user-select: none; }
 
 #screen-start, #screen-result { position: relative; }
 
-.sound-toggle {
+.sound-toggle,
+.lang-toggle {
   position: absolute;
   top: 8px;
   right: 8px;
@@ -97,9 +98,19 @@ button { -webkit-user-select: none; user-select: none; }
   cursor: pointer;
 }
 
-.sound-toggle:hover { filter: brightness(0.96); }
-.sound-toggle:active { transform: translateY(2px); box-shadow: 0 1px 0 var(--snow-shadow); }
-.sound-toggle:focus-visible { outline: 4px solid var(--gold); outline-offset: 2px; }
+/* The language switch sits left of the sound switch, on the cover and the result. */
+.lang-toggle {
+  right: 60px;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.sound-toggle:hover,
+.lang-toggle:hover { filter: brightness(0.96); }
+.sound-toggle:active,
+.lang-toggle:active { transform: translateY(2px); box-shadow: 0 1px 0 var(--snow-shadow); }
+.sound-toggle:focus-visible,
+.lang-toggle:focus-visible { outline: 4px solid var(--gold); outline-offset: 2px; }
 
 /* On the trip the switch is a pill at the right end of the scoreboard; the transparent
    ::after keeps its tappable area at 44x44. */

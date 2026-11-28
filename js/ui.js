@@ -69,7 +69,7 @@
       '<span class="santa-sleigh">' + SLEIGH_SVG + '</span>' +
       '<span class="santa-reins"></span>' +
       '<span class="santa-reindeer">🦌</span>' +
-      '<span class="santa-bubble">¡Achús!</span>' +
+      '<span class="santa-bubble">' + APN.t('sneeze') + '</span>' +
       '</div>'
     );
   }
@@ -149,14 +149,27 @@
   function resultLineText(r) {
     if (!r.passed) {
       return r.missing === 1
-        ? '¡Casi! Te ha faltado ' + r.missing + ' regalo.'
-        : 'Te han faltado ' + r.missing + ' regalos.';
+        ? APN.t('result-close-one')
+        : APN.t('result-close-many', { n: r.missing });
     }
-    if (r.stars === r.maxStars) return '¡Puntuación perfecta!';
+    if (r.stars === r.maxStars) return APN.t('result-perfect');
     if (r.stars === r.maxStars - 1) {
-      return 'Última estrella: ¡las ' + APN.EXPRESS_FOR_FIFTH_STAR + ' entregas exprés ⚡!';
+      return APN.t('result-last-star', { n: APN.EXPRESS_FOR_FIFTH_STAR });
     }
-    return 'Siguiente estrella: entrega un regalo más.';
+    return APN.t('result-next-star');
+  }
+
+  // Every string of the result screen. Safe to call again when the language changes.
+  function renderResult() {
+    const r = APN.result(state);
+    $('result-title').textContent = r.passed ? APN.t('result-passed') : APN.t('result-failed');
+    const stars = $('result-stars');
+    stars.textContent = '⭐'.repeat(r.stars) + '☆'.repeat(r.maxStars - r.stars);
+    stars.setAttribute('aria-label', APN.t('stars', { stars: r.stars, max: r.maxStars }));
+    $('result-next-star').textContent = resultLineText(r);
+    $('result-gifts').textContent = APN.t('result-gifts', { delivered: r.delivered, total: r.total });
+    $('result-express').textContent = APN.t('result-express', { n: r.express });
+    $('button-again').textContent = r.passed ? APN.t('again') : APN.t('retry');
   }
 
   function showResult() {
@@ -164,19 +177,9 @@
     const r = APN.result(state);
     APN.sound.stopMusic();
     APN.sound.play(r.passed ? 'pass' : 'notPassed');
-    $('result-title').textContent = r.passed
-      ? '¡Nivel superado!'
-      : 'A Papá Noel le han faltado regalos. ¡Inténtalo otra vez!';
-    const stars = $('result-stars');
-    stars.textContent = '⭐'.repeat(r.stars) + '☆'.repeat(r.maxStars - r.stars);
-    stars.setAttribute('aria-label', r.stars + ' de ' + r.maxStars + ' estrellas');
-    $('result-next-star').textContent = resultLineText(r);
-    $('result-gifts').textContent = 'Has entregado ' + r.delivered + ' de ' + r.total + ' regalos.';
-    $('result-express').textContent = 'Entregas exprés: ' + r.express + ' ⚡';
-    const button = $('button-again');
-    button.textContent = r.passed ? 'Jugar otra vez' : 'Reintentar';
+    renderResult();
     showScreen('screen-result');
-    button.focus({ preventScroll: true });
+    $('button-again').focus({ preventScroll: true });
   }
 
   // ---------- Game ----------
@@ -242,9 +245,13 @@
   }
 
   function renderScoreboard() {
-    el.gifts.textContent = 'Regalos entregados: ' + state.delivered + ' ' + '🎁'.repeat(state.delivered);
+    el.gifts.textContent = APN.t('gifts', { n: state.delivered }) + '🎁'.repeat(state.delivered);
     el.express.textContent = '⚡ ' + state.express;
-    el.city.textContent = 'Ciudad ' + (leg + 1) + '/' + level.stops.length + ': ' + level.stops[leg].name;
+    el.city.textContent = APN.t('city', {
+      n: leg + 1,
+      total: level.stops.length,
+      name: level.stops[leg].name,
+    });
   }
 
   function renderQuestion() {
@@ -354,9 +361,9 @@
       APN.sound.play('turbo', APN.TURBO_SOUND_DELAY_SECONDS);
     }
     renderScoreboard();
-    const lines = [['notice-good', r.express ? '¡Correcto! Entrega exprés ⚡🎁' : '¡Correcto! Regalo entregado 🎁']];
+    const lines = [['notice-good', APN.t(r.express ? 'correct-express' : 'correct')]];
     if (r.turbo) {
-      lines.push(['notice-turbo', '¡Turbo! 3 aciertos seguidos ✨']);
+      lines.push(['notice-turbo', APN.t('turbo')]);
     }
     notify(lines);
     noticeSeconds = NOTICE_SECONDS;
@@ -378,8 +385,8 @@
       effect('gift-lost', '🎁');
     }
     notify([
-      ['notice-bad', mishap.emoji + ' ' + mishap.text],
-      ['notice-normal', ['La respuesta correcta era: ', [question.options[question.correct], question.lang], '.']],
+      ['notice-bad', mishap.emoji + ' ' + APN.t('mishap-' + mishap.id)],
+      ['notice-normal', [APN.t('wrong-prefix'), [question.options[question.correct], question.lang], '.']],
       ['notice-normal', APN.splitSpanish(question.explanation), question.lang],
     ]);
     el.next.hidden = false;
@@ -434,7 +441,7 @@
         el.santa.classList.add('circling');
         notify([[
           'notice-waiting',
-          'Papá Noel da vueltas sobre ' + level.stops[leg].name + '... ¡piénsalo con calma!',
+          APN.t('waiting', { city: level.stops[leg].name }),
         ]]);
       }
     } else if (phase === 'boosting') {
@@ -528,6 +535,38 @@
     }
   }
 
+  // ---------- Language switch ----------
+
+  const langToggles = Array.from(document.querySelectorAll('.lang-toggle'));
+
+  // Every fixed string of the page, in the current language.
+  function applyText() {
+    document.title = APN.t('title');
+    $('cover-title').textContent = APN.t('title');
+    $('cover-text').textContent = APN.t('cover-text');
+    $('button-start').textContent = APN.t('start');
+    el.next.textContent = APN.t('next');
+    el.express.title = APN.t('express');
+    for (const button of soundToggles) {
+      button.setAttribute('aria-label', APN.t('sound'));
+    }
+    const toCatalan = APN.getLang() === 'es';
+    for (const button of langToggles) {
+      button.textContent = toCatalan ? 'CA' : 'ES';
+      button.setAttribute('aria-label', APN.t(toCatalan ? 'switch-to-catalan' : 'switch-to-spanish'));
+      button.title = button.getAttribute('aria-label');
+    }
+  }
+
+  function onLangToggle() {
+    APN.setLang(APN.getLang() === 'es' ? 'ca' : 'es');
+    APN.writeLang(storage(), APN.getLang());
+    applyText();
+    if (!$('screen-result').hidden) {
+      renderResult();
+    }
+  }
+
   // ---------- Start-up ----------
 
   // The deploy job writes "YYYY-MM-DD HH:MM · commit" into the version meta tag; opened from the
@@ -541,6 +580,8 @@
     $('version').hidden = false;
   }
 
+  APN.setLang(APN.readLang(storage(), typeof navigator !== 'undefined' ? navigator.language : ''));
+  applyText();
   $('cover-sleigh').innerHTML = santaHTML();
   el.santa.innerHTML = santaHTML();
   $('button-start').addEventListener('click', startGame);
@@ -548,6 +589,9 @@
   el.next.addEventListener('click', onNext);
   for (const button of soundToggles) {
     button.addEventListener('click', onSoundToggle);
+  }
+  for (const button of langToggles) {
+    button.addEventListener('click', onLangToggle);
   }
   renderSoundToggles();
   showVersion();

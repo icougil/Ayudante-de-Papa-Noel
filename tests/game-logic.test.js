@@ -266,11 +266,9 @@ test('pickMishap covers all three', () => {
   assert.equal(APN.pickMishap(() => 0).id, 'storm');
   assert.equal(APN.pickMishap(() => 0.34).id, 'reindeer');
   assert.equal(APN.pickMishap(() => 0.99).id, 'drop');
-  assert.deepEqual(APN.MISHAPS.map((m) => m.text), [
-    '¡Tormenta de nieve! El regalo se ha perdido.',
-    '¡Un reno se ha resfriado! El regalo no llega a tiempo.',
-    '¡El regalo se ha caído del trineo!',
-  ]);
+  assert.deepEqual(APN.MISHAPS.map((m) => m.emoji), ['🌨️', '🤧', '📦']);
+  // The text of each mishap is screen text, so it lives in js/text.js (see tests/text.test.js).
+  assert.deepEqual(APN.MISHAPS.map((m) => m.text), [undefined, undefined, undefined]);
 });
 
 test('the game constants match the design', () => {

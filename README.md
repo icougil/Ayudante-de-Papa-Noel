@@ -20,8 +20,8 @@ below is in English**, for whoever works on the game.
 
 ![Santa flying over Barcelona while the player answers a question](docs/screenshot.png)
 
-The code is in English. The game's screens are in Spanish, and its questions are in Spanish,
-Catalan and English.
+The code is in English. The game's screens come in Spanish and Catalan, and its questions in
+Spanish, Catalan and English.
 
 ## How to play
 
@@ -38,6 +38,9 @@ Catalan and English.
   corner of the cover and the result screen, and at the right end of the scoreboard during the
   trip. The choice is remembered. The music is the chorus of Jingle Bells (James Pierpont, 1857),
   in the public domain; no sound file is used.
+- The screens come in Spanish and Catalan. The CA / ES button, next to the sound one on the cover
+  and the result, switches the language; a browser in Catalan starts in Catalan and the choice is
+  remembered. The questions keep their own language (see "The interface language").
 
 Level 1 is Spain: Barcelona, Zaragoza, Madrid, Sevilla, Santiago de Compostela and Bilbao.
 
@@ -116,15 +119,33 @@ so the memory only works when the game is served over http(s).
 | `scripts/build-questions.js` | Checks `questions/*.json` and generates `js/questions.js` |
 | `scripts/question-pools.js` | Counts the questions of each pool (`npm run pools`) |
 | `scripts/curriculum-pools.js` | Counts the questions of each curriculum block (`npm run curriculum`) |
+| `scripts/sources.js` | Prints every question with its curriculum block and its reference (`npm run sources`) |
 | `.claude/skills/write-question-batch/` | The instructions of the scheduled job that adds questions |
 | `docs/curriculum/` | The curriculum reference for question writers: the sabers and the facts that are out |
 | `js/game-logic.js` | The rules, as pure functions that never touch the page |
+| `js/text.js` | The screen text in Spanish and Catalan, the language choice, and the `t()` lookup |
 | `js/sound.js` | The music and the sound effects, generated in the browser, and the sound switch |
 | `js/ui.js` | Draws the scene, moves it and wires the rules to the page |
 | `tests/` | Unit tests for the data, the rules, the tune, the sound choice and the version stamp |
 | `scripts/` | Release tooling run by CI (the version stamp) |
 | `e2e/` | Browser tests for the screens |
 | `BACKLOG.md` | Work agreed but not started |
+
+## The interface language
+
+The screen text (the cover, the scoreboard, the notices and the result) lives in `js/text.js`, in
+`APN.TEXT.es` and `APN.TEXT.ca`. The game uses the `ca` strings when `navigator.language` starts
+with `ca` and the `es` ones otherwise, and the CA / ES button on the cover and the result switches
+them; the choice is stored under `apn.lang`. A string is asked for with `APN.t(key)` and its
+placeholders, e.g. `APN.t('city', { n: 1, total: 6, name: 'Madrid' })`.
+
+The two dictionaries must hold the same keys and no blank value: a test checks both, and `t()`
+throws on a key that does not exist. A new screen string is written in both languages in the same
+change. Catalan writes exclamations and questions with a single `!` or `?`, never `¡` or `¿`.
+
+The questions are not translated: each one carries its own language (`lang`) and keeps it whatever
+the interface says. The glosses of the English questions stay in Spanish in both languages; the
+reasons are in `docs/specs/2026-11-28-interface-language-design.md`.
 
 ## Adding a question
 
