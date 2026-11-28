@@ -173,6 +173,16 @@
       "name": "Instrumentos musicales"
     },
     {
+      "id": "flamenco",
+      "subject": "culture",
+      "name": "Flamenco"
+    },
+    {
+      "id": "teatros-y-artes-escenicas",
+      "subject": "culture",
+      "name": "Teatros y artes escénicas"
+    },
+    {
       "id": "operaciones",
       "subject": "maths",
       "name": "Operaciones"
@@ -261,6 +271,16 @@
       "id": "seguridad-digital",
       "subject": "science",
       "name": "Seguridad digital"
+    },
+    {
+      "id": "pensamiento-computacional",
+      "subject": "science",
+      "name": "Pensamiento computacional"
+    },
+    {
+      "id": "huella-ecologica",
+      "subject": "science",
+      "name": "Huella ecológica"
     },
     {
       "id": "categorias-gramaticales",
@@ -2218,6 +2238,62 @@
       ]
     },
     {
+      "id": "culture-es-013",
+      "lang": "es",
+      "subject": "culture",
+      "topics": [
+        "flamenco"
+      ],
+      "curriculum": {
+        "area": "educacio-artistica",
+        "block": "arts-esceniques"
+      },
+      "difficulty": 1,
+      "place": "sevilla",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "En el flamenco, ¿cómo se llaman las palmadas que marcan el ritmo?",
+      "options": [
+        "Palmas",
+        "Castañuelas",
+        "Rasgueo",
+        "Zapateado"
+      ],
+      "correct": 0,
+      "explanation": "Las palmas son palmadas con las manos que marcan el compás; el flamenco también usa cante, guitarra y baile.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Flamenco"
+      ]
+    },
+    {
+      "id": "culture-es-014",
+      "lang": "es",
+      "subject": "culture",
+      "topics": [
+        "teatros-y-artes-escenicas"
+      ],
+      "curriculum": {
+        "area": "educacio-artistica",
+        "block": "arts-esceniques"
+      },
+      "difficulty": 1,
+      "place": "bilbao",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "El Teatro Arriaga de Bilbao es un lugar para ver…",
+      "options": [
+        "Obras de teatro y ópera",
+        "Partidos de fútbol",
+        "Carreras de bicicleta",
+        "Exposiciones de pintura"
+      ],
+      "correct": 0,
+      "explanation": "El Teatro Arriaga es un teatro de Bilbao donde se ven artes escénicas, como el teatro, la ópera y la danza.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Teatro_Arriaga"
+      ]
+    },
+    {
       "id": "general-1",
       "lang": "es",
       "subject": "maths",
@@ -2610,6 +2686,62 @@
       ]
     },
     {
+      "id": "maths-es-009",
+      "lang": "es",
+      "subject": "maths",
+      "topics": [
+        "medidas"
+      ],
+      "curriculum": {
+        "area": "matematiques",
+        "block": "sentit-de-la-mesura"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Una película empieza a las 17:40 y dura 1 h 50 min. ¿A qué hora termina?",
+      "options": [
+        "19:30",
+        "19:20",
+        "18:50",
+        "20:10"
+      ],
+      "correct": 0,
+      "explanation": "17:40 + 1 h es 18:40, y +50 min llega a 19:30.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Hora"
+      ]
+    },
+    {
+      "id": "maths-es-010",
+      "lang": "es",
+      "subject": "maths",
+      "topics": [
+        "algebra-y-patrones"
+      ],
+      "curriculum": {
+        "area": "matematiques",
+        "block": "sentit-algebraic"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "En la serie 3, 6, 12, 24, … ¿qué número sigue?",
+      "options": [
+        "48",
+        "36",
+        "30",
+        "27"
+      ],
+      "correct": 0,
+      "explanation": "Cada número es el doble del anterior, así que después de 24 viene 48.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Progresi%C3%B3n_geom%C3%A9trica"
+      ]
+    },
+    {
       "id": "general-5",
       "lang": "es",
       "subject": "science",
@@ -2915,6 +3047,62 @@
       "explanation": "Una contraseña larga y mezclada es difícil de adivinar. Tu nombre o fecha son fáciles de averiguar.",
       "references": [
         "https://es.wikipedia.org/wiki/Contrase%C3%B1a"
+      ]
+    },
+    {
+      "id": "science-es-007",
+      "lang": "es",
+      "subject": "science",
+      "topics": [
+        "pensamiento-computacional"
+      ],
+      "curriculum": {
+        "area": "medi",
+        "block": "tecnologia-i-digitalitzacio"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "¿Cómo se llama una lista ordenada de pasos para resolver una tarea?",
+      "options": [
+        "Algoritmo",
+        "Contraseña",
+        "Navegador",
+        "Archivo"
+      ],
+      "correct": 0,
+      "explanation": "Un algoritmo es una secuencia ordenada de pasos; así se «programa» a un robot para que haga una tarea.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Algoritmo"
+      ]
+    },
+    {
+      "id": "science-es-008",
+      "lang": "es",
+      "subject": "science",
+      "topics": [
+        "huella-ecologica"
+      ],
+      "curriculum": {
+        "area": "medi",
+        "block": "consciencia-ecosocial"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "¿Qué forma de ir al colegio reduce más tu huella ecológica?",
+      "options": [
+        "Andando o en bici",
+        "En coche, solo tú",
+        "En moto",
+        "En taxi"
+      ],
+      "correct": 0,
+      "explanation": "Andar o ir en bici no emite gases contaminantes, así que reduce la huella ecológica de cada día.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Huella_ecol%C3%B3gica"
       ]
     },
     {
@@ -3339,6 +3527,34 @@
       ]
     },
     {
+      "id": "language-es-014",
+      "lang": "es",
+      "subject": "language",
+      "topics": [
+        "literatura"
+      ],
+      "curriculum": {
+        "area": "llengua-castellana",
+        "block": "educacio-literaria"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "En un poema, ¿cómo se llama cada una de sus líneas?",
+      "options": [
+        "Verso",
+        "Párrafo",
+        "Capítulo",
+        "Título"
+      ],
+      "correct": 0,
+      "explanation": "Cada línea de un poema es un verso; varios versos juntos forman una estrofa.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Verso"
+      ]
+    },
+    {
       "id": "general-10",
       "lang": "en",
       "subject": "english",
@@ -3757,6 +3973,34 @@
       "explanation": "An «encyclopedia» ({enciclopedia}) is a «reliable» ({fiable}) source: it names its authors.",
       "references": [
         "https://en.wikipedia.org/wiki/Encyclopedia"
+      ]
+    },
+    {
+      "id": "english-en-013",
+      "lang": "en",
+      "subject": "english",
+      "topics": [
+        "comprension-lectora-ingles"
+      ],
+      "curriculum": {
+        "area": "llengua-estrangera",
+        "block": "comprensio-lectora"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Leo likes football but he does not like swimming. Which sport does Leo like?",
+      "options": [
+        "Football",
+        "Swimming",
+        "Tennis",
+        "Basketball"
+      ],
+      "correct": 0,
+      "explanation": "«Likes» ({le gusta}) football; «does not like» ({no le gusta}) swimming ({natación}). So Leo likes football.",
+      "references": [
+        "https://learnenglish.britishcouncil.org/skills/reading"
       ]
     },
     {
@@ -4345,6 +4589,62 @@
       "explanation": "La empatía, escuchar sin juzgar, ayuda a que se sienta acompañada.",
       "references": [
         "https://es.wikipedia.org/wiki/Empat%C3%ADa"
+      ]
+    },
+    {
+      "id": "citizenship-es-007",
+      "lang": "es",
+      "subject": "citizenship",
+      "topics": [
+        "identidad-y-autonomia"
+      ],
+      "curriculum": {
+        "area": "valors-civics",
+        "block": "autoconeixement-i-autonomia-moral"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Llevas dos horas seguidas con la tablet. ¿Qué es lo más sensato hacer?",
+      "options": [
+        "Hacer una pausa y moverme",
+        "Seguir hasta cansarme",
+        "Pedir una más grande",
+        "Jugar también con el móvil"
+      ],
+      "correct": 0,
+      "explanation": "Usar pantallas mucho rato cansa; conviene hacer pausas y alternarlas con juego, deporte y descanso.",
+      "references": [
+        "https://www.who.int/news-room/fact-sheets/detail/physical-activity"
+      ]
+    },
+    {
+      "id": "citizenship-ca-001",
+      "lang": "ca",
+      "subject": "citizenship",
+      "topics": [
+        "sostenibilidad"
+      ],
+      "curriculum": {
+        "area": "valors-civics",
+        "block": "sostenibilitat-i-etica-ambiental"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Quin gest ajuda més a estalviar aigua a casa?",
+      "options": [
+        "Tancar l'aixeta si no cal",
+        "Deixar l'aixeta oberta",
+        "Fer banys més llargs",
+        "Rentar el cotxe cada dia"
+      ],
+      "correct": 0,
+      "explanation": "Tancar l'aixeta quan no cal evita malbaratar aigua, un recurs limitat que hem de cuidar.",
+      "references": [
+        "https://www.un.org/sustainabledevelopment/water-and-sanitation/"
       ]
     }
   ];

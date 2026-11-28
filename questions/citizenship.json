@@ -179,6 +179,60 @@
       "references": [
         "https://es.wikipedia.org/wiki/Empat%C3%ADa"
       ]
+    },
+    {
+      "id": "citizenship-es-007",
+      "lang": "es",
+      "topics": [
+        "identidad-y-autonomia"
+      ],
+      "curriculum": {
+        "area": "valors-civics",
+        "block": "autoconeixement-i-autonomia-moral"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Llevas dos horas seguidas con la tablet. ¿Qué es lo más sensato hacer?",
+      "options": [
+        "Hacer una pausa y moverme",
+        "Seguir hasta cansarme",
+        "Pedir una más grande",
+        "Jugar también con el móvil"
+      ],
+      "correct": 0,
+      "explanation": "Usar pantallas mucho rato cansa; conviene hacer pausas y alternarlas con juego, deporte y descanso.",
+      "references": [
+        "https://www.who.int/news-room/fact-sheets/detail/physical-activity"
+      ]
+    },
+    {
+      "id": "citizenship-ca-001",
+      "lang": "ca",
+      "topics": [
+        "sostenibilidad"
+      ],
+      "curriculum": {
+        "area": "valors-civics",
+        "block": "sostenibilitat-i-etica-ambiental"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Quin gest ajuda més a estalviar aigua a casa?",
+      "options": [
+        "Tancar l'aixeta si no cal",
+        "Deixar l'aixeta oberta",
+        "Fer banys més llargs",
+        "Rentar el cotxe cada dia"
+      ],
+      "correct": 0,
+      "explanation": "Tancar l'aixeta quan no cal evita malbaratar aigua, un recurs limitat que hem de cuidar.",
+      "references": [
+        "https://www.un.org/sustainabledevelopment/water-and-sanitation/"
+      ]
     }
   ]
 }

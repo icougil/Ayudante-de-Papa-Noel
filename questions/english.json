@@ -447,6 +447,33 @@
       "references": [
         "https://en.wikipedia.org/wiki/Encyclopedia"
       ]
+    },
+    {
+      "id": "english-en-013",
+      "lang": "en",
+      "topics": [
+        "comprension-lectora-ingles"
+      ],
+      "curriculum": {
+        "area": "llengua-estrangera",
+        "block": "comprensio-lectora"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Leo likes football but he does not like swimming. Which sport does Leo like?",
+      "options": [
+        "Football",
+        "Swimming",
+        "Tennis",
+        "Basketball"
+      ],
+      "correct": 0,
+      "explanation": "«Likes» ({le gusta}) football; «does not like» ({no le gusta}) swimming ({natación}). So Leo likes football.",
+      "references": [
+        "https://learnenglish.britishcouncil.org/skills/reading"
+      ]
     }
   ]
 }

@@ -39,6 +39,14 @@
     {
       "id": "instrumentos-musicales",
       "name": "Instrumentos musicales"
+    },
+    {
+      "id": "flamenco",
+      "name": "Flamenco"
+    },
+    {
+      "id": "teatros-y-artes-escenicas",
+      "name": "Teatros y artes escénicas"
     }
   ],
   "questions": [
@@ -554,6 +562,60 @@
       "explanation": "El aire hace sonar el txistu al soplar, así que pertenece a la familia del viento.",
       "references": [
         "https://es.wikipedia.org/wiki/Txistu"
+      ]
+    },
+    {
+      "id": "culture-es-013",
+      "lang": "es",
+      "topics": [
+        "flamenco"
+      ],
+      "curriculum": {
+        "area": "educacio-artistica",
+        "block": "arts-esceniques"
+      },
+      "difficulty": 1,
+      "place": "sevilla",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "En el flamenco, ¿cómo se llaman las palmadas que marcan el ritmo?",
+      "options": [
+        "Palmas",
+        "Castañuelas",
+        "Rasgueo",
+        "Zapateado"
+      ],
+      "correct": 0,
+      "explanation": "Las palmas son palmadas con las manos que marcan el compás; el flamenco también usa cante, guitarra y baile.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Flamenco"
+      ]
+    },
+    {
+      "id": "culture-es-014",
+      "lang": "es",
+      "topics": [
+        "teatros-y-artes-escenicas"
+      ],
+      "curriculum": {
+        "area": "educacio-artistica",
+        "block": "arts-esceniques"
+      },
+      "difficulty": 1,
+      "place": "bilbao",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "El Teatro Arriaga de Bilbao es un lugar para ver…",
+      "options": [
+        "Obras de teatro y ópera",
+        "Partidos de fútbol",
+        "Carreras de bicicleta",
+        "Exposiciones de pintura"
+      ],
+      "correct": 0,
+      "explanation": "El Teatro Arriaga es un teatro de Bilbao donde se ven artes escénicas, como el teatro, la ópera y la danza.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Teatro_Arriaga"
       ]
     }
   ]
