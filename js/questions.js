@@ -1705,6 +1705,62 @@
       ]
     },
     {
+      "id": "sports-es-020",
+      "lang": "es",
+      "subject": "sports",
+      "topics": [
+        "cuerpo-y-movimiento"
+      ],
+      "curriculum": {
+        "area": "educacio-fisica",
+        "block": "resolucio-de-problemes-motrius"
+      },
+      "difficulty": 1,
+      "place": "madrid",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Antes de correr en el Retiro de Madrid, ¿qué conviene hacer?",
+      "options": [
+        "Calentar los músculos",
+        "Comer muchísimo",
+        "Quedarte quieto",
+        "Dormir una siesta"
+      ],
+      "correct": 0,
+      "explanation": "Calentar prepara músculos y articulaciones para el esfuerzo y ayuda a evitar lesiones.",
+      "references": [
+        "https://en.wikipedia.org/wiki/Warming_up"
+      ]
+    },
+    {
+      "id": "sports-es-021",
+      "lang": "es",
+      "subject": "sports",
+      "topics": [
+        "trabajo-en-equipo"
+      ],
+      "curriculum": {
+        "area": "educacio-fisica",
+        "block": "autoregulacio-emocional"
+      },
+      "difficulty": 2,
+      "place": "zaragoza",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Tu equipo pierde un partido en Zaragoza. ¿Qué actitud ayuda más al grupo?",
+      "options": [
+        "Felicitar y animar a todos",
+        "Culpar a un compañero",
+        "Dejar el equipo",
+        "Gritar y patalear"
+      ],
+      "correct": 0,
+      "explanation": "Aceptar la derrota con deportividad y animar al grupo mantiene el equipo unido.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Deportividad"
+      ]
+    },
+    {
       "id": "barcelona-2",
       "lang": "es",
       "subject": "culture",
@@ -2291,6 +2347,34 @@
       "explanation": "El Teatro Arriaga es un teatro de Bilbao donde se ven artes escénicas, como el teatro, la ópera y la danza.",
       "references": [
         "https://es.wikipedia.org/wiki/Teatro_Arriaga"
+      ]
+    },
+    {
+      "id": "culture-es-015",
+      "lang": "es",
+      "subject": "culture",
+      "topics": [
+        "cine-y-audiovisual"
+      ],
+      "curriculum": {
+        "area": "educacio-artistica",
+        "block": "audiovisual"
+      },
+      "difficulty": 2,
+      "place": "santiago",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Para grabar entera la fachada de la catedral de Santiago, ¿qué plano usas?",
+      "options": [
+        "Plano general",
+        "Primer plano",
+        "Plano detalle",
+        "Plano medio"
+      ],
+      "correct": 0,
+      "explanation": "El plano general muestra todo el lugar o el edificio; el primer plano enseña solo un rostro o un objeto.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Plano_(cine)"
       ]
     },
     {
@@ -3555,6 +3639,62 @@
       ]
     },
     {
+      "id": "language-es-015",
+      "lang": "es",
+      "subject": "language",
+      "topics": [
+        "comprension-lectora"
+      ],
+      "curriculum": {
+        "area": "llengua-castellana",
+        "block": "comprensio-lectora"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Ana mira el reloj, coge la mochila y corre a la puerta. ¿Qué le pasa?",
+      "options": [
+        "Que llega tarde",
+        "Que tiene sueño",
+        "Que está de vacaciones",
+        "Que ha ganado un premio"
+      ],
+      "correct": 0,
+      "explanation": "El texto no lo dice, pero se deduce de sus acciones: mira la hora y corre, así que tiene prisa.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Comprensi%C3%B3n_lectora"
+      ]
+    },
+    {
+      "id": "language-es-016",
+      "lang": "es",
+      "subject": "language",
+      "topics": [
+        "expresion-escrita"
+      ],
+      "curriculum": {
+        "area": "llengua-castellana",
+        "block": "expressio-escrita"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "¿Qué frase lleva bien las comas de una enumeración?",
+      "options": [
+        "Compré pan, leche y té.",
+        "Compré, pan leche y té.",
+        "Compré pan leche, y té.",
+        "Compré pan, leche, y, té."
+      ],
+      "correct": 0,
+      "explanation": "Los elementos de una enumeración se separan con comas, salvo los dos últimos, que van unidos por «y».",
+      "references": [
+        "https://es.wikipedia.org/wiki/Coma_(puntuaci%C3%B3n)"
+      ]
+    },
+    {
       "id": "general-10",
       "lang": "en",
       "subject": "english",
@@ -4004,6 +4144,62 @@
       ]
     },
     {
+      "id": "english-en-014",
+      "lang": "en",
+      "subject": "english",
+      "topics": [
+        "alfabetizacion-informacional-ingles"
+      ],
+      "curriculum": {
+        "area": "llengua-estrangera",
+        "block": "alfabetitzacio-informacional"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Which book helps you find the meaning of a word?",
+      "options": [
+        "A dictionary",
+        "An atlas",
+        "A calendar",
+        "A recipe book"
+      ],
+      "correct": 0,
+      "explanation": "A «dictionary» ({diccionario}) explains what words mean; an «atlas» ({atlas}) shows maps.",
+      "references": [
+        "https://en.wikipedia.org/wiki/Dictionary"
+      ]
+    },
+    {
+      "id": "english-en-015",
+      "lang": "en",
+      "subject": "english",
+      "topics": [
+        "literatura-ingles"
+      ],
+      "curriculum": {
+        "area": "llengua-estrangera",
+        "block": "educacio-literaria"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "In a story, what is the «setting»?",
+      "options": [
+        "The time and place",
+        "The main character",
+        "The title",
+        "The last page"
+      ],
+      "correct": 0,
+      "explanation": "The «setting» ({escenario}) is where and when a story happens, like a forest at night.",
+      "references": [
+        "https://en.wikipedia.org/wiki/Setting_(narrative)"
+      ]
+    },
+    {
       "id": "catalan-ca-001",
       "lang": "ca",
       "subject": "catalan",
@@ -4424,6 +4620,62 @@
       ]
     },
     {
+      "id": "catalan-ca-016",
+      "lang": "ca",
+      "subject": "catalan",
+      "topics": [
+        "comunicacion-oral-catalana"
+      ],
+      "curriculum": {
+        "area": "llengua-catalana",
+        "block": "comunicacio-oral"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Vols demanar un favor a la directora. Quina frase és la més adequada?",
+      "options": [
+        "Directora, em pot ajudar?",
+        "Ei, ajuda'm ara!",
+        "Tu, vine aquí!",
+        "Ajuda'm, que tinc pressa!"
+      ],
+      "correct": 0,
+      "explanation": "Amb una persona gran o en un lloc formal fem servir un registre educat i el tractament de vostè.",
+      "references": [
+        "https://ca.wikipedia.org/wiki/Registre_ling%C3%BC%C3%ADstic"
+      ]
+    },
+    {
+      "id": "catalan-ca-017",
+      "lang": "ca",
+      "subject": "catalan",
+      "topics": [
+        "expresion-escrita-catalana"
+      ],
+      "curriculum": {
+        "area": "llengua-catalana",
+        "block": "expressio-escrita"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "En una carta, com es diu la part «Estimat Pere,» del començament?",
+      "options": [
+        "Salutació",
+        "Comiat",
+        "Signatura",
+        "Postdata"
+      ],
+      "correct": 0,
+      "explanation": "La salutació és la fórmula amb què comença una carta i diu a qui va adreçada.",
+      "references": [
+        "https://ca.wikipedia.org/wiki/Carta"
+      ]
+    },
+    {
       "id": "citizenship-es-001",
       "lang": "es",
       "subject": "citizenship",
@@ -4645,6 +4897,34 @@
       "explanation": "Tancar l'aixeta quan no cal evita malbaratar aigua, un recurs limitat que hem de cuidar.",
       "references": [
         "https://www.un.org/sustainabledevelopment/water-and-sanitation/"
+      ]
+    },
+    {
+      "id": "citizenship-es-009",
+      "lang": "es",
+      "subject": "citizenship",
+      "topics": [
+        "sostenibilidad"
+      ],
+      "curriculum": {
+        "area": "valors-civics",
+        "block": "sostenibilitat-i-etica-ambiental"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Tu ropa aún sirve, pero ya no la usas. ¿Qué opción es más sostenible?",
+      "options": [
+        "Donarla o reutilizarla",
+        "Tirarla a la basura",
+        "Quemarla",
+        "Comprar más ropa"
+      ],
+      "correct": 0,
+      "explanation": "Dar una segunda vida a la ropa reduce residuos y el consumo de recursos para fabricar prendas nuevas.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Econom%C3%ADa_circular"
       ]
     }
   ];

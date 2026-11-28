@@ -617,6 +617,33 @@
       "references": [
         "https://es.wikipedia.org/wiki/Teatro_Arriaga"
       ]
+    },
+    {
+      "id": "culture-es-015",
+      "lang": "es",
+      "topics": [
+        "cine-y-audiovisual"
+      ],
+      "curriculum": {
+        "area": "educacio-artistica",
+        "block": "audiovisual"
+      },
+      "difficulty": 2,
+      "place": "santiago",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Para grabar entera la fachada de la catedral de Santiago, ¿qué plano usas?",
+      "options": [
+        "Plano general",
+        "Primer plano",
+        "Plano detalle",
+        "Plano medio"
+      ],
+      "correct": 0,
+      "explanation": "El plano general muestra todo el lugar o el edificio; el primer plano enseña solo un rostro o un objeto.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Plano_(cine)"
+      ]
     }
   ]
 }
