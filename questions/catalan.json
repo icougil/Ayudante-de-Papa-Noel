@@ -496,6 +496,87 @@
       "references": [
         "https://ca.wikipedia.org/wiki/Carta"
       ]
+    },
+    {
+      "id": "catalan-ca-018",
+      "lang": "ca",
+      "topics": [
+        "comprension-lectora-catalana"
+      ],
+      "curriculum": {
+        "area": "llengua-catalana",
+        "block": "comprensio-lectora"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Abans de llegir un text, què t'ajuda a entendre'l millor?",
+      "options": [
+        "Saltar-te el títol",
+        "Llegir només el final",
+        "Mirar títol i imatges",
+        "Copiar-lo a la llibreta"
+      ],
+      "correct": 2,
+      "explanation": "El títol i les imatges avancen de què parlarà el text i ajuden a entendre'l.",
+      "references": [
+        "https://ca.wikipedia.org/wiki/Lectura"
+      ]
+    },
+    {
+      "id": "catalan-ca-019",
+      "lang": "ca",
+      "topics": [
+        "alfabetizacion-informacional-catalana"
+      ],
+      "curriculum": {
+        "area": "llengua-catalana",
+        "block": "alfabetitzacio-informacional"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Per saber qui ha escrit un text d'una pàgina web, què has de buscar?",
+      "options": [
+        "L'autoria o la signatura",
+        "El color de la pàgina",
+        "Els anuncis",
+        "El nombre de fotos"
+      ],
+      "correct": 0,
+      "explanation": "Saber qui signa la informació ajuda a decidir si és fiable.",
+      "references": [
+        "https://ca.wikipedia.org/wiki/Autor"
+      ]
+    },
+    {
+      "id": "catalan-ca-020",
+      "lang": "ca",
+      "topics": [
+        "literatura-catalana"
+      ],
+      "curriculum": {
+        "area": "llengua-catalana",
+        "block": "educacio-literaria"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "En un poema, com es diu un grup de versos que formen una unitat?",
+      "options": [
+        "Capítol",
+        "Paràgraf",
+        "Escena",
+        "Estrofa"
+      ],
+      "correct": 3,
+      "explanation": "Els versos d'un poema s'agrupen en estrofes, com els paràgrafs d'un text.",
+      "references": [
+        "https://ca.wikipedia.org/wiki/Estrofa"
+      ]
     }
   ]
 }
