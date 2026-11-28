@@ -61,12 +61,12 @@
       "maxAge": 12,
       "prompt": "En España, ¿en qué contenedor se echan las latas y los envases de plástico?",
       "options": [
-        "Amarillo",
         "Azul",
         "Verde",
+        "Amarillo",
         "Marrón"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "El contenedor amarillo es para envases de plástico, latas y briks; así se pueden reciclar.",
       "references": [
         "https://es.wikipedia.org/wiki/Reciclaje"
@@ -88,12 +88,12 @@
       "maxAge": 12,
       "prompt": "Un alumno se burla de otro una y otra vez y le hace sentir mal. ¿Qué es eso?",
       "options": [
-        "Acoso escolar",
         "Una broma puntual",
+        "Acoso escolar",
         "Un debate",
         "Un juego de equipo"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "Si las burlas se repiten y hacen daño, es acoso escolar (bullying). Hay que contarlo a un adulto.",
       "references": [
         "https://es.wikipedia.org/wiki/Acoso_escolar"
@@ -115,12 +115,12 @@
       "maxAge": 12,
       "prompt": "¿Qué debes hacer antes de publicar una foto de otra persona en internet?",
       "options": [
-        "Pedirle permiso",
         "Comprobar que sale bien",
         "Esperar a que sea de noche",
+        "Pedirle permiso",
         "Ponerle un apodo"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "Cada persona decide sobre su imagen. Antes de compartir su foto en la red, hay que pedirle permiso.",
       "references": [
         "https://es.wikipedia.org/wiki/Derechos_personal%C3%ADsimos"
@@ -142,12 +142,12 @@
       "maxAge": 12,
       "prompt": "¿Qué es una ONG, como Cruz Roja o Médicos Sin Fronteras?",
       "options": [
-        "Asociación solidaria",
         "Un banco",
         "Un partido político",
-        "Una tienda de ropa"
+        "Una tienda de ropa",
+        "Asociación solidaria"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "Una ONG es una organización no gubernamental que ayuda a otras personas sin buscar beneficio.",
       "references": [
         "https://es.wikipedia.org/wiki/Organizaci%C3%B3n_no_gubernamental"
@@ -169,12 +169,12 @@
       "maxAge": 12,
       "prompt": "Tu amiga está triste y no quiere hablar. ¿Qué es mejor hacer?",
       "options": [
-        "Escucharla con calma",
         "Reírte de ella",
         "Ignorarla",
-        "Gritarle que se calle"
+        "Gritarle que se calle",
+        "Escucharla con calma"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "La empatía, escuchar sin juzgar, ayuda a que se sienta acompañada.",
       "references": [
         "https://es.wikipedia.org/wiki/Empat%C3%ADa"
@@ -223,12 +223,12 @@
       "maxAge": 12,
       "prompt": "Quin gest ajuda més a estalviar aigua a casa?",
       "options": [
-        "Tancar l'aixeta si no cal",
         "Deixar l'aixeta oberta",
+        "Tancar l'aixeta si no cal",
         "Fer banys més llargs",
         "Rentar el cotxe cada dia"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "Tancar l'aixeta quan no cal evita malbaratar aigua, un recurs limitat que hem de cuidar.",
       "references": [
         "https://www.un.org/sustainabledevelopment/water-and-sanitation/"

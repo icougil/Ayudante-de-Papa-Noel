@@ -81,6 +81,13 @@ first. The design of this job is `docs/specs/2026-11-24-question-batch-job-desig
   simple chance), `proporcionalidad` (rule of three, scales) and `medidas` (units, time, angles).
   Drop an item from this list once its topic has 2 questions. Negative numbers are not a cicle
   superior saber: do not add `numeros-enteros` as a target.
+- Vary where the right answer sits. Take the batch's ten positions as a shuffled list of `0 1 2 3`
+  repeated two or three times (three of one index, two of the others; e.g.
+  `2 0 3 1 0 3 2 1 0 2`), and write each question with its right option at its position, `correct`
+  being that index. Never leave a whole batch at `0`. The player never sees the stored order,
+  because the game shuffles the options in every game, but the file is read as data by the owner,
+  the coverage reports and anyone reusing the bank, and a fixed position turns the answer into a
+  giveaway. The plan already asks for it (`docs/plans/2026-11-15-iteration-1-spain-level.md`).
 - A pool's Catalan share stays at or below a third, except the `catalan` pool, which is all Catalan.
 - Place questions are only geography, history, sports or culture. General turns are maths, science,
   language, english, catalan and citizenship.
@@ -110,6 +117,9 @@ Fix or replace any question that fails, then check again:
   read every prompt. A question the owner removed or replaced (for example for being too hard) must
   not come back, nor any question about the same fact.
 - **Wrong options:** the three wrong options are plausible and clearly wrong, never a trick.
+- **Answer position:** reading the batch's `correct` values, no index may take more than three of
+  the ten questions, and each of the four indexes appears at least twice. A batch that answers `0`
+  ten times is not ready.
 - **Fits a small phone:** the browser tests put every question of the bank on a 360×640 screen.
   Keep every new prompt **at most 90 characters**, every option **at most 26** and the explanation
   **at most 140**: the build now rejects longer text. A prompt of 85 characters or more can take

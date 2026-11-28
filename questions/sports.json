@@ -70,12 +70,12 @@
       "maxAge": 12,
       "prompt": "¿En qué año se celebraron los Juegos Olímpicos de Barcelona?",
       "options": [
-        "1992",
         "1982",
         "1996",
-        "2000"
+        "2000",
+        "1992"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "Barcelona fue la sede de los Juegos Olímpicos de verano de 1992.",
       "references": [
         "https://es.wikipedia.org/wiki/Juegos_Ol%C3%ADmpicos_de_Barcelona_1992"
@@ -98,11 +98,11 @@
       "prompt": "¿Qué deporte tradicional vasco se juega lanzando una pelota contra un frontón?",
       "options": [
         "Petanca",
-        "Bádminton",
         "Pelota vasca",
+        "Bádminton",
         "Críquet"
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": "En la pelota vasca se golpea la pelota contra la pared del frontón.",
       "references": [
         "https://es.wikipedia.org/wiki/Pelota_vasca"
@@ -124,12 +124,12 @@
       "maxAge": 12,
       "prompt": "¿Qué equipo juega como local en el estadio Santiago Bernabéu?",
       "options": [
-        "Real Madrid",
         "Atlético de Madrid",
         "FC Barcelona",
-        "Sevilla FC"
+        "Sevilla FC",
+        "Real Madrid"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "El estadio Santiago Bernabéu, en Madrid, es el campo del Real Madrid.",
       "references": [
         "https://es.wikipedia.org/wiki/Estadio_Santiago_Bernabéu"
@@ -151,12 +151,12 @@
       "maxAge": 12,
       "prompt": "¿En qué deporte juega en la liga ACB el Obradoiro, el equipo de Santiago de Compostela?",
       "options": [
-        "Baloncesto",
         "Balonmano",
         "Voleibol",
-        "Hockey sobre patines"
+        "Hockey sobre patines",
+        "Baloncesto"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "El Obradoiro es el equipo de baloncesto de Santiago de Compostela y juega en la liga ACB, la máxima categoría de España.",
       "references": [
         "https://es.wikipedia.org/wiki/Obradoiro_CAB"
@@ -178,12 +178,12 @@
       "maxAge": 12,
       "prompt": "El derbi de Sevilla enfrenta al Sevilla FC con otro equipo de la ciudad. ¿Cuál?",
       "options": [
-        "Real Betis",
         "Real Sociedad",
+        "Real Betis",
         "Valencia CF",
         "Cádiz CF"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "El derbi sevillano se juega entre el Sevilla FC y el Real Betis, los dos equipos de la ciudad.",
       "references": [
         "https://es.wikipedia.org/wiki/Derbi_sevillano"
@@ -259,12 +259,12 @@
       "maxAge": 12,
       "prompt": "¿En qué montaña de Barcelona está el Estadio Olímpico de los Juegos de 1992?",
       "options": [
-        "Montjuïc",
         "Tibidabo",
         "Montserrat",
+        "Montjuïc",
         "El Carmel"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "El Estadio Olímpico y el anillo olímpico de 1992 están en la montaña de Montjuïc, con vistas a toda la ciudad.",
       "references": [
         "https://es.wikipedia.org/wiki/Montjuïc"
@@ -313,12 +313,12 @@
       "maxAge": 12,
       "prompt": "¿De qué colores es la camiseta del Real Betis, uno de los equipos de Sevilla?",
       "options": [
-        "Verde y blanca",
         "Roja y blanca",
         "Azul y amarilla",
-        "Negra y naranja"
+        "Negra y naranja",
+        "Verde y blanca"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "El Real Betis viste de verde y blanco, por eso a sus aficionados se les llama «verdiblancos». Juega en el estadio Benito Villamarín.",
       "references": [
         "https://es.wikipedia.org/wiki/Real_Betis_Balompi%C3%A9"
@@ -340,12 +340,12 @@
       "maxAge": 12,
       "prompt": "¿En qué deporte compite el Bilbao Basket, un equipo de la liga ACB?",
       "options": [
-        "Baloncesto",
         "Balonmano",
         "Voleibol",
+        "Baloncesto",
         "Rugby"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "El Bilbao Basket es un club de baloncesto de Bilbao que juega en la liga ACB, la máxima categoría del baloncesto español.",
       "references": [
         "https://es.wikipedia.org/wiki/Bilbao_Basket"
@@ -394,12 +394,12 @@
       "maxAge": 12,
       "prompt": "David Cal, deportista gallego, ganó cinco medallas olímpicas. ¿En qué deporte compitió?",
       "options": [
-        "Piragüismo",
         "Natación",
         "Atletismo",
+        "Piragüismo",
         "Judo"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "David Cal, de Galicia, ganó oro y plata en piragüismo en los Juegos Olímpicos, remando en una piragua sobre el agua.",
       "references": [
         "https://es.wikipedia.org/wiki/David_Cal"
@@ -448,12 +448,12 @@
       "maxAge": 12,
       "prompt": "¿Qué nadadora de Badalona ganó el oro olímpico en 200 m mariposa en Río 2016?",
       "options": [
-        "Mireia Belmonte",
         "Carolina Marín",
+        "Mireia Belmonte",
         "Alexia Putellas",
         "Lydia Valentín"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "Mireia Belmonte, de Badalona, ganó el oro en 200 m mariposa en los Juegos de Río de Janeiro de 2016.",
       "references": [
         "https://es.wikipedia.org/wiki/Mireia_Belmonte"
@@ -475,12 +475,12 @@
       "maxAge": 12,
       "prompt": "Marc Márquez, nacido en Cervera, ¿en qué deporte es campeón del mundo?",
       "options": [
-        "Motociclismo",
         "Fórmula 1",
         "Ciclismo",
+        "Motociclismo",
         "Tenis"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "Marc Márquez compite en motociclismo y ha ganado varios campeonatos del mundo de MotoGP.",
       "references": [
         "https://es.wikipedia.org/wiki/Marc_M%C3%A1rquez"
@@ -502,12 +502,12 @@
       "maxAge": 12,
       "prompt": "La histórica regata Sevilla-Betis se celebra en el Guadalquivir. ¿Qué deporte es?",
       "options": [
-        "Remo",
         "Esquí",
         "Ciclismo",
-        "Atletismo"
+        "Atletismo",
+        "Remo"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "La regata Sevilla-Betis es una competición de remo en el río Guadalquivir.",
       "references": [
         "https://es.wikipedia.org/wiki/Regata_Sevilla-Betis"
@@ -528,11 +528,11 @@
       "prompt": "Has corrido un buen rato por el Retiro de Madrid. ¿Qué es mejor beber después?",
       "options": [
         "Un refresco azucarado",
-        "Agua",
         "Un café muy cargado",
+        "Agua",
         "Nada, hasta la cena"
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": "Al sudar perdemos agua y sales. Beber agua repone lo perdido; el refresco azucarado hidrata peor.",
       "references": [
         "https://es.wikipedia.org/wiki/Deshidrataci%C3%B3n"
@@ -555,11 +555,11 @@
       "prompt": "Los peregrinos caminan hasta Santiago. ¿Qué articulación se dobla entre muslo y pierna?",
       "options": [
         "El codo",
-        "La muñeca",
         "La rodilla",
+        "La muñeca",
         "El hombro"
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": "La rodilla une el hueso del muslo con los de la pierna y se dobla en cada paso al caminar.",
       "references": [
         "https://es.wikipedia.org/wiki/Rodilla"
@@ -581,12 +581,12 @@
       "place": "barcelona",
       "prompt": "En los castells de la Mercè de Barcelona, ¿qué evita que caigan?",
       "options": [
+        "Trabajo en equipo",
         "Ir muy deprisa",
         "Gritar muy fuerte",
-        "Pesar mucho",
-        "Trabajo en equipo"
+        "Pesar mucho"
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": "Cada persona tiene su puesto y confía en las demás: sin cooperación, la torre humana no se sostiene.",
       "references": [
         "https://es.wikipedia.org/wiki/Castells"
@@ -610,12 +610,12 @@
       "maxAge": 12,
       "prompt": "En verano hace mucho calor en Zaragoza. ¿Cuándo es más sano hacer deporte fuera?",
       "options": [
-        "Por la mañana temprano",
         "A las tres de la tarde",
+        "Por la mañana temprano",
         "Con el sol más fuerte",
         "Sin beber agua"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "Con calor intenso conviene hacer ejercicio a primera hora o al caer la tarde, y beber agua.",
       "references": [
         "https://es.wikipedia.org/wiki/Golpe_de_calor"

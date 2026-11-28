@@ -59,11 +59,11 @@
       "prompt": "¿Qué planeta se conoce como el planeta rojo?",
       "options": [
         "Venus",
-        "Marte",
         "Júpiter",
+        "Marte",
         "Saturno"
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": "Marte se ve rojizo porque su suelo tiene mucho óxido de hierro.",
       "references": [
         "https://es.wikipedia.org/wiki/Marte_(planeta)"
@@ -112,12 +112,12 @@
       "maxAge": 12,
       "prompt": "¿Qué órgano bombea la sangre por todo el cuerpo?",
       "options": [
-        "El corazón",
         "Los pulmones",
+        "El corazón",
         "El hígado",
         "El estómago"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "El corazón es un músculo que impulsa la sangre por todo el cuerpo.",
       "references": [
         "https://es.wikipedia.org/wiki/Coraz%C3%B3n"
@@ -139,12 +139,12 @@
       "maxAge": 12,
       "prompt": "¿Cómo se llama el proceso con el que las plantas fabrican alimento con luz solar?",
       "options": [
-        "Fotosíntesis",
         "Respiración",
         "Digestión",
-        "Germinación"
+        "Germinación",
+        "Fotosíntesis"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "En la fotosíntesis las plantas aprovechan la luz solar para fabricar su alimento.",
       "references": [
         "https://es.wikipedia.org/wiki/Fotosíntesis"
@@ -166,12 +166,12 @@
       "maxAge": 12,
       "prompt": "¿Qué causa las estaciones del año en la Tierra?",
       "options": [
-        "La inclinación del eje",
         "La distancia al Sol",
+        "La inclinación del eje",
         "Las fases de la Luna",
         "La velocidad del viento"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "Las estaciones se deben a la inclinación del eje terrestre mientras la Tierra gira alrededor del Sol, no a que esté más cerca o más lejos.",
       "references": [
         "https://es.wikipedia.org/wiki/Estación_del_año"
@@ -193,12 +193,12 @@
       "maxAge": 12,
       "prompt": "¿Cuántos huesos tiene aproximadamente el esqueleto de una persona adulta?",
       "options": [
-        "206",
         "106",
         "306",
+        "206",
         "406"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "El esqueleto de una persona adulta tiene 206 huesos.",
       "references": [
         "https://es.wikipedia.org/wiki/Esqueleto_humano"
@@ -274,12 +274,12 @@
       "maxAge": 12,
       "prompt": "Un balón rueda por el suelo. ¿Qué tipo de energía tiene por estar en movimiento?",
       "options": [
-        "Energía cinética",
         "Energía potencial",
+        "Energía cinética",
         "Energía térmica",
         "Energía química"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "La energía que tiene un cuerpo por moverse se llama energía cinética: cuanto más rápido va, más tiene.",
       "references": [
         "https://es.wikipedia.org/wiki/Energía_cinética"
@@ -301,12 +301,12 @@
       "maxAge": 12,
       "prompt": "Al quemar petróleo y carbón se libera un gas que refuerza el efecto invernadero. ¿Cuál?",
       "options": [
-        "Dióxido de carbono",
         "Oxígeno",
         "Nitrógeno",
+        "Dióxido de carbono",
         "Helio"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "El dióxido de carbono (CO₂) retiene calor en la atmósfera y es una causa del cambio climático.",
       "references": [
         "https://es.wikipedia.org/wiki/Di%C3%B3xido_de_carbono"
@@ -382,12 +382,12 @@
       "maxAge": 12,
       "prompt": "¿Qué forma de ir al colegio reduce más tu huella ecológica?",
       "options": [
-        "Andando o en bici",
         "En coche, solo tú",
         "En moto",
-        "En taxi"
+        "En taxi",
+        "Andando o en bici"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "Andar o ir en bici no emite gases contaminantes, así que reduce la huella ecológica de cada día.",
       "references": [
         "https://es.wikipedia.org/wiki/Huella_ecol%C3%B3gica"

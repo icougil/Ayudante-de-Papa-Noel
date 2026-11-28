@@ -462,11 +462,11 @@
       "prompt": "¿Qué mar baña la costa de Barcelona?",
       "options": [
         "Mar Cantábrico",
-        "Mar Mediterráneo",
         "Océano Atlántico",
+        "Mar Mediterráneo",
         "Mar Negro"
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": "Barcelona está a orillas del mar Mediterráneo.",
       "references": [
         "https://es.wikipedia.org/wiki/Barcelona"
@@ -517,12 +517,12 @@
       "maxAge": 12,
       "prompt": "¿De qué comunidad autónoma es capital Zaragoza?",
       "options": [
-        "Aragón",
         "Navarra",
+        "Aragón",
         "La Rioja",
         "Castilla y León"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "Zaragoza es la capital de Aragón.",
       "references": [
         "https://es.wikipedia.org/wiki/Zaragoza"
@@ -573,12 +573,12 @@
       "maxAge": 12,
       "prompt": "¿Qué río pasa por Sevilla?",
       "options": [
-        "Guadiana",
         "Guadalquivir",
+        "Guadiana",
         "Tajo",
         "Segura"
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": "El Guadalquivir pasa por Sevilla, junto a la Torre del Oro.",
       "references": [
         "https://es.wikipedia.org/wiki/Guadalquivir"
@@ -603,10 +603,10 @@
       "options": [
         "Extremadura",
         "Región de Murcia",
-        "Andalucía",
-        "Castilla-La Mancha"
+        "Castilla-La Mancha",
+        "Andalucía"
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": "Sevilla es la capital de Andalucía.",
       "references": [
         "https://es.wikipedia.org/wiki/Sevilla"
@@ -629,12 +629,12 @@
       "maxAge": 12,
       "prompt": "¿En qué comunidad autónoma está Santiago de Compostela?",
       "options": [
+        "Galicia",
         "Asturias",
         "Cantabria",
-        "Galicia",
         "País Vasco"
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": "Santiago de Compostela es la capital de Galicia.",
       "references": [
         "https://es.wikipedia.org/wiki/Santiago_de_Compostela"
@@ -657,12 +657,12 @@
       "maxAge": 12,
       "prompt": "¿Qué mar baña la costa del País Vasco?",
       "options": [
+        "Mar Cantábrico",
         "Mar Mediterráneo",
         "Mar del Norte",
-        "Mar Báltico",
-        "Mar Cantábrico"
+        "Mar Báltico"
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": "El mar Cantábrico baña toda la costa norte de España.",
       "references": [
         "https://es.wikipedia.org/wiki/Mar_Cant%C3%A1brico"
@@ -685,12 +685,12 @@
       "maxAge": 12,
       "prompt": "Quina serra separa Barcelona del Vallès i té el Tibidabo al cim?",
       "options": [
-        "Collserola",
         "Montseny",
+        "Collserola",
         "Montserrat",
         "Garraf"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "La serra de Collserola s'alça entre la ciutat de Barcelona i el Vallès; el Tibidabo n'és el punt més alt.",
       "references": [
         "https://ca.wikipedia.org/wiki/Serra_de_Collserola"
@@ -713,12 +713,12 @@
       "maxAge": 12,
       "prompt": "¿Qué gran sistema montañoso cruza el centro de España, al norte de Madrid?",
       "options": [
-        "Sistema Central",
         "Pirineos",
         "Sistema Ibérico",
+        "Sistema Central",
         "Cordillera Bética"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "El Sistema Central cruza el centro de la península; la sierra de Guadarrama, al norte de Madrid, es una de sus partes.",
       "references": [
         "https://es.wikipedia.org/wiki/Sistema_Central"
@@ -741,12 +741,12 @@
       "maxAge": 12,
       "prompt": "¿En qué mar desemboca la ría de Bilbao?",
       "options": [
-        "Mar Cantábrico",
         "Mar Mediterráneo",
+        "Mar Cantábrico",
         "Mar del Norte",
         "Mar Negro"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "La ría de Bilbao desemboca en el mar Cantábrico, el mar que baña toda la costa norte de España.",
       "references": [
         "https://es.wikipedia.org/wiki/Ría_de_Bilbao"
@@ -770,11 +770,11 @@
       "prompt": "Zaragoza se llamó Caesaraugusta. ¿Qué pueblo le puso ese nombre?",
       "options": [
         "Los griegos",
-        "Los romanos",
         "Los visigodos",
+        "Los romanos",
         "Los fenicios"
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": "Los romanos la llamaron así en honor al emperador César Augusto.",
       "references": [
         "https://es.wikipedia.org/wiki/Caesaraugusta"
@@ -825,12 +825,12 @@
       "maxAge": 12,
       "prompt": "¿Quién construyó el palacio de la Aljafería de Zaragoza?",
       "options": [
-        "Musulmanes de al-Ándalus",
         "Los romanos",
+        "Musulmanes de al-Ándalus",
         "Los vikingos",
         "Los egipcios"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "La construyeron los musulmanes cuando Zaragoza formaba parte de al-Ándalus; después la usaron los reyes cristianos de Aragón.",
       "references": [
         "https://es.wikipedia.org/wiki/Palacio_de_la_Aljafería"
@@ -853,12 +853,12 @@
       "maxAge": 12,
       "prompt": "¿En qué año se celebró la Exposición Universal de Sevilla?",
       "options": [
-        "1992",
         "1975",
         "1982",
-        "2000"
+        "2000",
+        "1992"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "La Expo de 1992 tuvo en Sevilla el tema de la Era de los Descubrimientos.",
       "references": [
         "https://es.wikipedia.org/wiki/Exposición_Universal_de_Sevilla_de_1992"
@@ -881,12 +881,12 @@
       "maxAge": 12,
       "prompt": "Según la tradición, ¿qué apóstol está enterrado en la catedral de Santiago de Compostela?",
       "options": [
-        "Santiago",
         "San Pedro",
+        "Santiago",
         "San Pablo",
         "San Juan"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "Según una antigua creencia, la catedral guarda los restos del apóstol Santiago, y por eso llegan peregrinos de muchos lugares.",
       "references": [
         "https://es.wikipedia.org/wiki/Catedral_de_Santiago_de_Compostela"
@@ -909,12 +909,12 @@
       "maxAge": 12,
       "prompt": "¿Cómo se llama el gran palacio de Madrid que fue la casa de los reyes de España?",
       "options": [
-        "Palacio Real",
         "La Alhambra",
         "La Aljafería",
+        "Palacio Real",
         "Catedral de la Almudena"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "El Palacio Real de Madrid es un enorme palacio donde vivieron los reyes de España. Hoy se usa para actos oficiales y se puede visitar.",
       "references": [
         "https://es.wikipedia.org/wiki/Palacio_Real_de_Madrid"
@@ -993,12 +993,12 @@
       "maxAge": 12,
       "prompt": "¿Quién completó la primera vuelta al mundo, que terminó en Sevilla en 1522?",
       "options": [
-        "Juan Sebastián Elcano",
         "Cristóbal Colón",
+        "Juan Sebastián Elcano",
         "Hernán Cortés",
         "Vasco da Gama"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "Magallanes murió en el viaje. Elcano tomó el mando y regresó a España con la nave Victoria, tres años después de salir de Sevilla.",
       "references": [
         "https://es.wikipedia.org/wiki/Juan_Sebasti%C3%A1n_Elcano"
@@ -1021,12 +1021,12 @@
       "maxAge": 12,
       "prompt": "¿Cómo se llama el año en que la catedral de Santiago abre su Puerta Santa?",
       "options": [
-        "Año Santo Xacobeo",
         "Año Bisiesto",
         "Año Mariano",
+        "Año Santo Xacobeo",
         "Año Olímpico"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "Es el Año Santo Xacobeo, que se celebra cuando el 25 de julio, día de Santiago, cae en domingo. Muchos peregrinos viajan ese año.",
       "references": [
         "https://es.wikipedia.org/wiki/A%C3%B1o_Santo_Compostelano"
@@ -1105,12 +1105,12 @@
       "maxAge": 12,
       "prompt": "Los diputados se reúnen en Madrid. ¿Cómo se llama el edificio donde trabajan?",
       "options": [
-        "Congreso de los Diputados",
         "Palacio Real",
         "Museo del Prado",
-        "Teatro Real"
+        "Teatro Real",
+        "Congreso de los Diputados"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "Los diputados se reúnen en el Congreso de los Diputados, en Madrid, donde debaten y aprueban las leyes de España.",
       "references": [
         "https://es.wikipedia.org/wiki/Congreso_de_los_Diputados_(España)"
@@ -1133,12 +1133,12 @@
       "maxAge": 12,
       "prompt": "¿En qué año se celebraron los Juegos Olímpicos de Barcelona?",
       "options": [
-        "1992",
         "1982",
         "1996",
-        "2000"
+        "2000",
+        "1992"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "Barcelona fue la sede de los Juegos Olímpicos de verano de 1992.",
       "references": [
         "https://es.wikipedia.org/wiki/Juegos_Ol%C3%ADmpicos_de_Barcelona_1992"
@@ -1162,11 +1162,11 @@
       "prompt": "¿Qué deporte tradicional vasco se juega lanzando una pelota contra un frontón?",
       "options": [
         "Petanca",
-        "Bádminton",
         "Pelota vasca",
+        "Bádminton",
         "Críquet"
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": "En la pelota vasca se golpea la pelota contra la pared del frontón.",
       "references": [
         "https://es.wikipedia.org/wiki/Pelota_vasca"
@@ -1189,12 +1189,12 @@
       "maxAge": 12,
       "prompt": "¿Qué equipo juega como local en el estadio Santiago Bernabéu?",
       "options": [
-        "Real Madrid",
         "Atlético de Madrid",
         "FC Barcelona",
-        "Sevilla FC"
+        "Sevilla FC",
+        "Real Madrid"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "El estadio Santiago Bernabéu, en Madrid, es el campo del Real Madrid.",
       "references": [
         "https://es.wikipedia.org/wiki/Estadio_Santiago_Bernabéu"
@@ -1217,12 +1217,12 @@
       "maxAge": 12,
       "prompt": "¿En qué deporte juega en la liga ACB el Obradoiro, el equipo de Santiago de Compostela?",
       "options": [
-        "Baloncesto",
         "Balonmano",
         "Voleibol",
-        "Hockey sobre patines"
+        "Hockey sobre patines",
+        "Baloncesto"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "El Obradoiro es el equipo de baloncesto de Santiago de Compostela y juega en la liga ACB, la máxima categoría de España.",
       "references": [
         "https://es.wikipedia.org/wiki/Obradoiro_CAB"
@@ -1245,12 +1245,12 @@
       "maxAge": 12,
       "prompt": "El derbi de Sevilla enfrenta al Sevilla FC con otro equipo de la ciudad. ¿Cuál?",
       "options": [
-        "Real Betis",
         "Real Sociedad",
+        "Real Betis",
         "Valencia CF",
         "Cádiz CF"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "El derbi sevillano se juega entre el Sevilla FC y el Real Betis, los dos equipos de la ciudad.",
       "references": [
         "https://es.wikipedia.org/wiki/Derbi_sevillano"
@@ -1329,12 +1329,12 @@
       "maxAge": 12,
       "prompt": "¿En qué montaña de Barcelona está el Estadio Olímpico de los Juegos de 1992?",
       "options": [
-        "Montjuïc",
         "Tibidabo",
         "Montserrat",
+        "Montjuïc",
         "El Carmel"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "El Estadio Olímpico y el anillo olímpico de 1992 están en la montaña de Montjuïc, con vistas a toda la ciudad.",
       "references": [
         "https://es.wikipedia.org/wiki/Montjuïc"
@@ -1385,12 +1385,12 @@
       "maxAge": 12,
       "prompt": "¿De qué colores es la camiseta del Real Betis, uno de los equipos de Sevilla?",
       "options": [
-        "Verde y blanca",
         "Roja y blanca",
         "Azul y amarilla",
-        "Negra y naranja"
+        "Negra y naranja",
+        "Verde y blanca"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "El Real Betis viste de verde y blanco, por eso a sus aficionados se les llama «verdiblancos». Juega en el estadio Benito Villamarín.",
       "references": [
         "https://es.wikipedia.org/wiki/Real_Betis_Balompi%C3%A9"
@@ -1413,12 +1413,12 @@
       "maxAge": 12,
       "prompt": "¿En qué deporte compite el Bilbao Basket, un equipo de la liga ACB?",
       "options": [
-        "Baloncesto",
         "Balonmano",
         "Voleibol",
+        "Baloncesto",
         "Rugby"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "El Bilbao Basket es un club de baloncesto de Bilbao que juega en la liga ACB, la máxima categoría del baloncesto español.",
       "references": [
         "https://es.wikipedia.org/wiki/Bilbao_Basket"
@@ -1469,12 +1469,12 @@
       "maxAge": 12,
       "prompt": "David Cal, deportista gallego, ganó cinco medallas olímpicas. ¿En qué deporte compitió?",
       "options": [
-        "Piragüismo",
         "Natación",
         "Atletismo",
+        "Piragüismo",
         "Judo"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "David Cal, de Galicia, ganó oro y plata en piragüismo en los Juegos Olímpicos, remando en una piragua sobre el agua.",
       "references": [
         "https://es.wikipedia.org/wiki/David_Cal"
@@ -1525,12 +1525,12 @@
       "maxAge": 12,
       "prompt": "¿Qué nadadora de Badalona ganó el oro olímpico en 200 m mariposa en Río 2016?",
       "options": [
-        "Mireia Belmonte",
         "Carolina Marín",
+        "Mireia Belmonte",
         "Alexia Putellas",
         "Lydia Valentín"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "Mireia Belmonte, de Badalona, ganó el oro en 200 m mariposa en los Juegos de Río de Janeiro de 2016.",
       "references": [
         "https://es.wikipedia.org/wiki/Mireia_Belmonte"
@@ -1553,12 +1553,12 @@
       "maxAge": 12,
       "prompt": "Marc Márquez, nacido en Cervera, ¿en qué deporte es campeón del mundo?",
       "options": [
-        "Motociclismo",
         "Fórmula 1",
         "Ciclismo",
+        "Motociclismo",
         "Tenis"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "Marc Márquez compite en motociclismo y ha ganado varios campeonatos del mundo de MotoGP.",
       "references": [
         "https://es.wikipedia.org/wiki/Marc_M%C3%A1rquez"
@@ -1581,12 +1581,12 @@
       "maxAge": 12,
       "prompt": "La histórica regata Sevilla-Betis se celebra en el Guadalquivir. ¿Qué deporte es?",
       "options": [
-        "Remo",
         "Esquí",
         "Ciclismo",
-        "Atletismo"
+        "Atletismo",
+        "Remo"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "La regata Sevilla-Betis es una competición de remo en el río Guadalquivir.",
       "references": [
         "https://es.wikipedia.org/wiki/Regata_Sevilla-Betis"
@@ -1610,11 +1610,11 @@
       "prompt": "Has corrido un buen rato por el Retiro de Madrid. ¿Qué es mejor beber después?",
       "options": [
         "Un refresco azucarado",
-        "Agua",
         "Un café muy cargado",
+        "Agua",
         "Nada, hasta la cena"
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": "Al sudar perdemos agua y sales. Beber agua repone lo perdido; el refresco azucarado hidrata peor.",
       "references": [
         "https://es.wikipedia.org/wiki/Deshidrataci%C3%B3n"
@@ -1638,11 +1638,11 @@
       "prompt": "Los peregrinos caminan hasta Santiago. ¿Qué articulación se dobla entre muslo y pierna?",
       "options": [
         "El codo",
-        "La muñeca",
         "La rodilla",
+        "La muñeca",
         "El hombro"
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": "La rodilla une el hueso del muslo con los de la pierna y se dobla en cada paso al caminar.",
       "references": [
         "https://es.wikipedia.org/wiki/Rodilla"
@@ -1665,12 +1665,12 @@
       "maxAge": 12,
       "prompt": "En los castells de la Mercè de Barcelona, ¿qué evita que caigan?",
       "options": [
+        "Trabajo en equipo",
         "Ir muy deprisa",
         "Gritar muy fuerte",
-        "Pesar mucho",
-        "Trabajo en equipo"
+        "Pesar mucho"
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": "Cada persona tiene su puesto y confía en las demás: sin cooperación, la torre humana no se sostiene.",
       "references": [
         "https://es.wikipedia.org/wiki/Castells"
@@ -1693,12 +1693,12 @@
       "maxAge": 12,
       "prompt": "En verano hace mucho calor en Zaragoza. ¿Cuándo es más sano hacer deporte fuera?",
       "options": [
-        "Por la mañana temprano",
         "A las tres de la tarde",
+        "Por la mañana temprano",
         "Con el sol más fuerte",
         "Sin beber agua"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "Con calor intenso conviene hacer ejercicio a primera hora o al caer la tarde, y beber agua.",
       "references": [
         "https://es.wikipedia.org/wiki/Golpe_de_calor"
@@ -1723,10 +1723,10 @@
       "options": [
         "Pablo Picasso",
         "Salvador Dalí",
-        "Antoni Gaudí",
-        "Joan Miró"
+        "Joan Miró",
+        "Antoni Gaudí"
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": "Antoni Gaudí dedicó más de 40 años de su vida a la Sagrada Família.",
       "references": [
         "https://es.wikipedia.org/wiki/Templo_Expiatorio_de_la_Sagrada_Familia"
@@ -1750,11 +1750,11 @@
       "prompt": "¿Cuál de estos museos está en Madrid?",
       "options": [
         "Museo del Louvre",
+        "Museo del Prado",
         "Museo Británico",
-        "Museo Guggenheim",
-        "Museo del Prado"
+        "Museo Guggenheim"
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": "El Museo del Prado guarda cuadros de Velázquez, Goya y muchos otros pintores.",
       "references": [
         "https://es.wikipedia.org/wiki/Museo_del_Prado"
@@ -1777,12 +1777,12 @@
       "maxAge": 12,
       "prompt": "¿Qué animal aparece junto a un madroño en el escudo de Madrid?",
       "options": [
-        "Un oso",
         "Un león",
         "Un águila",
-        "Un toro"
+        "Un toro",
+        "Un oso"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "El oso y el madroño son el símbolo de Madrid y tienen una estatua en la Puerta del Sol.",
       "references": [
         "https://es.wikipedia.org/wiki/Escudo_de_Madrid",
@@ -1806,12 +1806,12 @@
       "maxAge": 12,
       "prompt": "¿Cómo se llama la ruta que siguen los peregrinos hasta Santiago de Compostela?",
       "options": [
-        "El Camino de Santiago",
         "La Ruta de la Seda",
         "La Senda del Oso",
-        "El Camino del Inca"
+        "El Camino del Inca",
+        "El Camino de Santiago"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "Cada año recorren el Camino de Santiago muchísimos peregrinos que llegan a pie hasta la tumba del apóstol.",
       "references": [
         "https://es.wikipedia.org/wiki/Camino_de_Santiago"
@@ -1918,12 +1918,12 @@
       "maxAge": 12,
       "prompt": "Quin pintor va néixer a Fuendetodos, un poble de la província de Saragossa?",
       "options": [
-        "Goya",
         "Velázquez",
         "Picasso",
+        "Goya",
         "Dalí"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "Francisco de Goya va néixer el 1746 a Fuendetodos, a la província de Saragossa.",
       "references": [
         "https://ca.wikipedia.org/wiki/Francisco_de_Goya"
@@ -1974,12 +1974,12 @@
       "maxAge": 12,
       "prompt": "¿Cómo se llama el enorme incensario que se balancea en la catedral de Santiago?",
       "options": [
-        "Botafumeiro",
         "Relicario",
         "Pebetero",
-        "Cirial"
+        "Cirial",
+        "Botafumeiro"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "En la catedral de Santiago, el botafumeiro, un enorme recipiente de plata para quemar incienso, oscila colgado de una cuerda.",
       "references": [
         "https://es.wikipedia.org/wiki/Botafumeiro"
@@ -2002,12 +2002,12 @@
       "maxAge": 12,
       "prompt": "¿Qué figura gigante cubierta de flores hay a la entrada del Museo Guggenheim de Bilbao?",
       "options": [
-        "Un perro",
         "Un gato",
         "Un oso",
+        "Un perro",
         "Un caballo"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "Es «Puppy», un perro de más de 12 metros cubierto de miles de flores de verdad, obra del artista Jeff Koons.",
       "references": [
         "https://es.wikipedia.org/wiki/Museo_Guggenheim_Bilbao"
@@ -2058,12 +2058,12 @@
       "maxAge": 12,
       "prompt": "¿Qué arco se levantó en Barcelona para la Exposición Universal de 1888?",
       "options": [
-        "El Arco de Triunfo",
         "La Puerta de Alcalá",
         "El Arco de Santa María",
+        "El Arco de Triunfo",
         "El Arco de la Rosa"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "El Arco de Triunfo de Barcelona fue la entrada a la Exposición Universal de 1888 y es de ladrillo rojo.",
       "references": [
         "https://es.wikipedia.org/wiki/Arco_de_Triunfo_(Barcelona)"
@@ -2114,12 +2114,12 @@
       "maxAge": 12,
       "prompt": "¿Cómo se llaman los pequeños bocados que se comen en los bares del País Vasco?",
       "options": [
-        "Pintxos",
         "Churros",
+        "Pintxos",
         "Croquetas",
         "Empanadillas"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "Los pintxos son bocados típicos del País Vasco. En Bilbao es muy habitual ir de bar en bar probando pintxos.",
       "references": [
         "https://es.wikipedia.org/wiki/Pintxo"
@@ -2142,12 +2142,12 @@
       "maxAge": 12,
       "prompt": "¿Qué baile tradicional de Aragón se baila en las fiestas del Pilar?",
       "options": [
-        "La jota",
         "La sardana",
         "La muñeira",
+        "La jota",
         "Las sevillanas"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "La jota aragonesa es un baile y un canto tradicionales de Aragón, muy presentes en las fiestas del Pilar.",
       "references": [
         "https://es.wikipedia.org/wiki/Jota_aragonesa"
@@ -2170,12 +2170,12 @@
       "maxAge": 12,
       "prompt": "La gaita gallega, ¿a qué familia de instrumentos pertenece?",
       "options": [
-        "Viento",
         "Cuerda",
         "Percusión",
-        "Teclado"
+        "Teclado",
+        "Viento"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "La gaita es un instrumento de viento: el aire de la bolsa hace sonar sus tubos.",
       "references": [
         "https://es.wikipedia.org/wiki/Gaita_gallega"
@@ -2198,12 +2198,12 @@
       "maxAge": 12,
       "prompt": "El festival de cine de Sitges, cerca de Barcelona, es famoso por el cine de…",
       "options": [
-        "terror",
         "documentales",
         "telenovelas",
+        "terror",
         "anuncios"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "Sitges es el festival de cine fantástico de Cataluña: sus películas más famosas son de terror, fantasía y ciencia ficción.",
       "references": [
         "https://es.wikipedia.org/wiki/Festival_de_Cine_de_Sitges"
@@ -2226,12 +2226,12 @@
       "maxAge": 12,
       "prompt": "El txistu es una flauta típica vasca. ¿A qué familia de instrumentos pertenece?",
       "options": [
-        "Viento",
         "Percusión",
+        "Viento",
         "Cuerda",
         "Teclado"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "El aire hace sonar el txistu al soplar, así que pertenece a la familia del viento.",
       "references": [
         "https://es.wikipedia.org/wiki/Txistu"
@@ -2282,12 +2282,12 @@
       "maxAge": 12,
       "prompt": "El Teatro Arriaga de Bilbao es un lugar para ver…",
       "options": [
-        "Obras de teatro y ópera",
         "Partidos de fútbol",
+        "Obras de teatro y ópera",
         "Carreras de bicicleta",
         "Exposiciones de pintura"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "El Teatro Arriaga es un teatro de Bilbao donde se ven artes escénicas, como el teatro, la ópera y la danza.",
       "references": [
         "https://es.wikipedia.org/wiki/Teatro_Arriaga"
@@ -2310,12 +2310,12 @@
       "maxAge": 12,
       "prompt": "Papá Noel reparte 240 regalos a partes iguales entre 6 trineos. ¿Cuántos lleva cada uno?",
       "options": [
-        "30",
         "40",
+        "30",
         "46",
         "60"
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": "240 entre 6 son 40, porque 6 × 40 = 240.",
       "references": [
         "https://es.wikipedia.org/wiki/Divisi%C3%B3n_(matem%C3%A1tica)"
@@ -2338,12 +2338,12 @@
       "maxAge": 12,
       "prompt": "¿Cuánto son tres cuartos (3/4) de 100?",
       "options": [
+        "75",
         "25",
         "34",
-        "70",
-        "75"
+        "70"
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": "Un cuarto de 100 es 25, así que tres cuartos son 3 × 25 = 75.",
       "references": [
         "https://es.wikipedia.org/wiki/N%C3%BAmero_fraccionario"
@@ -2366,12 +2366,12 @@
       "maxAge": 12,
       "prompt": "Un rectángulo mide 8 cm de largo y 5 cm de ancho. ¿Cuál es su área?",
       "options": [
-        "40 cm²",
         "26 cm²",
         "13 cm²",
-        "45 cm²"
+        "45 cm²",
+        "40 cm²"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "El área de un rectángulo es largo por ancho: 8 × 5 = 40 cm².",
       "references": [
         "https://es.wikipedia.org/wiki/Rect%C3%A1ngulo"
@@ -2396,10 +2396,10 @@
       "options": [
         "15",
         "21",
-        "17",
-        "27"
+        "27",
+        "17"
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": "17 solo se puede dividir entre 1 y entre 17; los otros tres se pueden dividir entre 3.",
       "references": [
         "https://es.wikipedia.org/wiki/N%C3%BAmero_primo"
@@ -2422,12 +2422,12 @@
       "maxAge": 12,
       "prompt": "Un trineo recorre 45 km cada hora. ¿Cuántos kilómetros recorre en 4 horas?",
       "options": [
-        "180 km",
         "90 km",
+        "180 km",
         "160 km",
         "200 km"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "45 × 4 = 180 km: multiplicar es sumar 45 cuatro veces.",
       "references": [
         "https://es.wikipedia.org/wiki/Multiplicación"
@@ -2450,12 +2450,12 @@
       "maxAge": 12,
       "prompt": "El perímetro de un cuadrado mide 36 cm. ¿Cuál es su área?",
       "options": [
-        "81 cm²",
         "36 cm²",
         "144 cm²",
+        "81 cm²",
         "9 cm²"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "Cada lado mide 36 : 4 = 9 cm, y el área es lado por lado: 9 × 9 = 81 cm².",
       "references": [
         "https://es.wikipedia.org/wiki/Cuadrado"
@@ -2478,12 +2478,12 @@
       "maxAge": 12,
       "prompt": "Quin és el 25 % de 80?",
       "options": [
-        "20",
         "25",
         "32",
+        "20",
         "55"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "Si reparteixes 80 en quatre parts iguals i te'n quedes una, tens el 25 %: 80 : 4 = 20.",
       "references": [
         "https://ca.wikipedia.org/wiki/Percentatge"
@@ -2506,12 +2506,12 @@
       "maxAge": 12,
       "prompt": "Un far s'encén cada 4 segons i un altre cada 6. Quan tornaran a coincidir?",
       "options": [
-        "D'aquí a 12 segons",
         "D'aquí a 10 segons",
+        "D'aquí a 12 segons",
         "D'aquí a 24 segons",
         "D'aquí a 6 segons"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "Cal el mínim comú múltiple de 4 i 6. Múltiples de 4: 4, 8, 12. De 6: 6, 12. El primer que tenen igual és el 12.",
       "references": [
         "https://ca.wikipedia.org/wiki/Mínim_comú_múltiple"
@@ -2534,12 +2534,12 @@
       "maxAge": 12,
       "prompt": "¿Cuál es el máximo común divisor de 12 y 18?",
       "options": [
-        "6",
         "3",
         "9",
-        "36"
+        "36",
+        "6"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "Los divisores de 12 son 1, 2, 3, 4, 6 y 12; los de 18, 1, 2, 3, 6, 9 y 18. El mayor que comparten es 6.",
       "references": [
         "https://es.wikipedia.org/wiki/Máximo_común_divisor"
@@ -2562,12 +2562,12 @@
       "maxAge": 12,
       "prompt": "Si 3 cuadernos cuestan 6 €, ¿cuánto cuestan 5 cuadernos iguales?",
       "options": [
-        "10 €",
         "8 €",
+        "10 €",
         "12 €",
         "15 €"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "Un cuaderno cuesta 6 € : 3 = 2 €. Cinco cuadernos cuestan 5 × 2 € = 10 €.",
       "references": [
         "https://es.wikipedia.org/wiki/Regla_de_tres"
@@ -2646,12 +2646,12 @@
       "maxAge": 12,
       "prompt": "Si 2 × n + 3 = 17, ¿cuánto vale n?",
       "options": [
-        "7",
         "14",
+        "7",
         "10",
         "5"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "Si 2 × n + 3 = 17, entonces 2 × n = 14, y n = 14 ÷ 2 = 7.",
       "references": [
         "https://es.wikipedia.org/wiki/%C3%81lgebra"
@@ -2674,12 +2674,12 @@
       "maxAge": 12,
       "prompt": "Una bolsa tiene 3 bolas rojas y 1 azul. ¿Qué probabilidad hay de sacar la azul?",
       "options": [
-        "1/4",
         "1/3",
         "3/4",
-        "1/2"
+        "1/2",
+        "1/4"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "Hay 1 bola azul entre 4 en total, así que la probabilidad es 1/4.",
       "references": [
         "https://es.wikipedia.org/wiki/Probabilidad"
@@ -2702,12 +2702,12 @@
       "maxAge": 12,
       "prompt": "Una película empieza a las 17:40 y dura 1 h 50 min. ¿A qué hora termina?",
       "options": [
-        "19:30",
         "19:20",
         "18:50",
+        "19:30",
         "20:10"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "17:40 + 1 h es 18:40, y +50 min llega a 19:30.",
       "references": [
         "https://es.wikipedia.org/wiki/Hora"
@@ -2730,12 +2730,12 @@
       "maxAge": 12,
       "prompt": "En la serie 3, 6, 12, 24, … ¿qué número sigue?",
       "options": [
-        "48",
         "36",
         "30",
+        "48",
         "27"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "Cada número es el doble del anterior, así que después de 24 viene 48.",
       "references": [
         "https://es.wikipedia.org/wiki/Progresi%C3%B3n_geom%C3%A9trica"
@@ -2759,11 +2759,11 @@
       "prompt": "¿Qué planeta se conoce como el planeta rojo?",
       "options": [
         "Venus",
-        "Marte",
         "Júpiter",
+        "Marte",
         "Saturno"
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": "Marte se ve rojizo porque su suelo tiene mucho óxido de hierro.",
       "references": [
         "https://es.wikipedia.org/wiki/Marte_(planeta)"
@@ -2814,12 +2814,12 @@
       "maxAge": 12,
       "prompt": "¿Qué órgano bombea la sangre por todo el cuerpo?",
       "options": [
-        "El corazón",
         "Los pulmones",
+        "El corazón",
         "El hígado",
         "El estómago"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "El corazón es un músculo que impulsa la sangre por todo el cuerpo.",
       "references": [
         "https://es.wikipedia.org/wiki/Coraz%C3%B3n"
@@ -2842,12 +2842,12 @@
       "maxAge": 12,
       "prompt": "¿Cómo se llama el proceso con el que las plantas fabrican alimento con luz solar?",
       "options": [
-        "Fotosíntesis",
         "Respiración",
         "Digestión",
-        "Germinación"
+        "Germinación",
+        "Fotosíntesis"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "En la fotosíntesis las plantas aprovechan la luz solar para fabricar su alimento.",
       "references": [
         "https://es.wikipedia.org/wiki/Fotosíntesis"
@@ -2870,12 +2870,12 @@
       "maxAge": 12,
       "prompt": "¿Qué causa las estaciones del año en la Tierra?",
       "options": [
-        "La inclinación del eje",
         "La distancia al Sol",
+        "La inclinación del eje",
         "Las fases de la Luna",
         "La velocidad del viento"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "Las estaciones se deben a la inclinación del eje terrestre mientras la Tierra gira alrededor del Sol, no a que esté más cerca o más lejos.",
       "references": [
         "https://es.wikipedia.org/wiki/Estación_del_año"
@@ -2898,12 +2898,12 @@
       "maxAge": 12,
       "prompt": "¿Cuántos huesos tiene aproximadamente el esqueleto de una persona adulta?",
       "options": [
-        "206",
         "106",
         "306",
+        "206",
         "406"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "El esqueleto de una persona adulta tiene 206 huesos.",
       "references": [
         "https://es.wikipedia.org/wiki/Esqueleto_humano"
@@ -2982,12 +2982,12 @@
       "maxAge": 12,
       "prompt": "Un balón rueda por el suelo. ¿Qué tipo de energía tiene por estar en movimiento?",
       "options": [
-        "Energía cinética",
         "Energía potencial",
+        "Energía cinética",
         "Energía térmica",
         "Energía química"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "La energía que tiene un cuerpo por moverse se llama energía cinética: cuanto más rápido va, más tiene.",
       "references": [
         "https://es.wikipedia.org/wiki/Energía_cinética"
@@ -3010,12 +3010,12 @@
       "maxAge": 12,
       "prompt": "Al quemar petróleo y carbón se libera un gas que refuerza el efecto invernadero. ¿Cuál?",
       "options": [
-        "Dióxido de carbono",
         "Oxígeno",
         "Nitrógeno",
+        "Dióxido de carbono",
         "Helio"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "El dióxido de carbono (CO₂) retiene calor en la atmósfera y es una causa del cambio climático.",
       "references": [
         "https://es.wikipedia.org/wiki/Di%C3%B3xido_de_carbono"
@@ -3094,12 +3094,12 @@
       "maxAge": 12,
       "prompt": "¿Qué forma de ir al colegio reduce más tu huella ecológica?",
       "options": [
-        "Andando o en bici",
         "En coche, solo tú",
         "En moto",
-        "En taxi"
+        "En taxi",
+        "Andando o en bici"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "Andar o ir en bici no emite gases contaminantes, así que reduce la huella ecológica de cada día.",
       "references": [
         "https://es.wikipedia.org/wiki/Huella_ecol%C3%B3gica"
@@ -3122,12 +3122,12 @@
       "maxAge": 12,
       "prompt": "¿Qué tipo de palabra es «rápidamente»?",
       "options": [
+        "Adverbio",
         "Adjetivo",
         "Sustantivo",
-        "Adverbio",
         "Verbo"
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": "Es un adverbio de modo: dice cómo se hace la acción.",
       "references": [
         "https://es.wikipedia.org/wiki/Adverbio"
@@ -3150,12 +3150,12 @@
       "maxAge": 12,
       "prompt": "¿Cuál de estas palabras es esdrújula?",
       "options": [
-        "Camión",
         "Música",
+        "Camión",
         "Árbol",
         "Reloj"
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": "«Música» lleva la sílaba tónica en la antepenúltima sílaba: MÚ-si-ca.",
       "references": [
         "https://es.wikipedia.org/wiki/Palabra_esdr%C3%BAjula"
@@ -3178,12 +3178,12 @@
       "maxAge": 12,
       "prompt": "En «un cielo azul», ¿qué tipo de palabra es «azul»?",
       "options": [
-        "Adjetivo",
         "Verbo",
         "Sustantivo",
-        "Adverbio"
+        "Adverbio",
+        "Adjetivo"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "«Azul» es un adjetivo: dice cómo es el cielo, que es el sustantivo al que acompaña.",
       "references": [
         "https://es.wikipedia.org/wiki/Adjetivo"
@@ -3206,12 +3206,12 @@
       "maxAge": 12,
       "prompt": "¿Cuál de estas palabras está bien escrita?",
       "options": [
-        "Hacer",
         "Acer",
         "Hazer",
-        "Haser"
+        "Haser",
+        "Hacer"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "Se escribe «hacer»: empieza por una h que no suena y sigue con c.",
       "references": [
         "https://es.wiktionary.org/wiki/hacer",
@@ -3235,12 +3235,12 @@
       "maxAge": 12,
       "prompt": "¿Qué frase está bien escrita?",
       "options": [
-        "Me gusta el té con limón",
         "Me gusta el te con limón",
+        "Me gusta el té con limón",
         "Me gusta él té con limón",
         "Me gusta el tè con limón"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "«Té», la bebida, lleva tilde diacrítica; «te» sin tilde es otra palabra, como en «te llamo».",
       "references": [
         "https://es.wikipedia.org/wiki/Tilde_diacrítica"
@@ -3263,12 +3263,12 @@
       "maxAge": 12,
       "prompt": "¿Qué tipo de palabra es «correr»?",
       "options": [
-        "Verbo",
         "Sustantivo",
         "Adjetivo",
+        "Verbo",
         "Adverbio"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "«Correr» dice una acción y está en infinitivo, así que es un verbo.",
       "references": [
         "https://es.wikipedia.org/wiki/Verbo"
@@ -3291,12 +3291,12 @@
       "maxAge": 12,
       "prompt": "¿Cuál de estas palabras es aguda?",
       "options": [
-        "Canción",
         "Árbol",
         "Mesa",
+        "Canción",
         "Teléfono"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "«Canción» tiene la fuerza en la última sílaba (can-CIÓN), por eso es aguda.",
       "references": [
         "https://es.wikipedia.org/wiki/Acento_ortogr%C3%A1fico"
@@ -3319,12 +3319,12 @@
       "maxAge": 12,
       "prompt": "Completa: «¡___, qué daño me he hecho!»",
       "options": [
-        "Ay",
         "Ahí",
+        "Ay",
         "Hay",
         "Ahy"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "«Ay» expresa dolor o sorpresa. «Ahí» señala un lugar y «hay» es del verbo haber.",
       "references": [
         "https://es.wikipedia.org/wiki/Interjecci%C3%B3n"
@@ -3347,12 +3347,12 @@
       "maxAge": 12,
       "prompt": "¿Cuál de estas palabras se escribe con «g» y suena como «j»?",
       "options": [
-        "Gente",
         "Gato",
         "Gusano",
-        "Globo"
+        "Globo",
+        "Gente"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "En «gente» la «g» delante de «e» suena como «j». En gato, gusano y globo suena fuerte, como en «ga», «gu» y «gl».",
       "references": [
         "https://es.wikipedia.org/wiki/Ortografía_española"
@@ -3375,12 +3375,12 @@
       "maxAge": 12,
       "prompt": "En un cuento, ¿cómo se llama la parte en que aparece el problema de los personajes?",
       "options": [
-        "El nudo",
         "El título",
+        "El nudo",
         "El autor",
         "La portada"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "En un cuento hay planteamiento, nudo y desenlace. En el nudo surge el conflicto.",
       "references": [
         "https://es.wikipedia.org/wiki/Cuento"
@@ -3431,12 +3431,12 @@
       "maxAge": 12,
       "prompt": "¿Cuál de estas frases es un hecho y no una opinión?",
       "options": [
+        "El Teide está en Tenerife.",
         "El Teide es muy bonito.",
         "Subir al Teide aburre.",
-        "El Teide está en Tenerife.",
         "Tenerife es la mejor isla."
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": "Un hecho se puede comprobar. Las opiniones dependen de lo que piensa cada persona.",
       "references": [
         "https://es.wikipedia.org/wiki/Opini%C3%B3n"
@@ -3460,11 +3460,11 @@
       "prompt": "Al saludar a la directora del colegio, ¿qué frase es la más adecuada?",
       "options": [
         "¡Ey, qué pasa, tía!",
+        "Buenos días, ¿cómo está?",
         "Hola, colega, ¿qué tal?",
-        "¡Buenas, majo!",
-        "Buenos días, ¿cómo está?"
+        "¡Buenas, majo!"
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": "Con una persona mayor o con autoridad usamos un registro formal, no el tuteo de las otras frases.",
       "references": [
         "https://es.wikipedia.org/wiki/Registro_(socioling%C3%BCística)"
@@ -3487,12 +3487,12 @@
       "maxAge": 12,
       "prompt": "Un compañero habla en euskera con su abuela. ¿Qué actitud es la más respetuosa?",
       "options": [
-        "Respetar su lengua",
         "Reírse de su acento",
         "Pedirle que no la hable",
-        "Decir que no sirve"
+        "Decir que no sirve",
+        "Respetar su lengua"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "Todas las lenguas son valiosas y merecen respeto; en España conviven varias.",
       "references": [
         "https://es.wikipedia.org/wiki/Lenguas_de_Espa%C3%B1a"
@@ -3515,12 +3515,12 @@
       "maxAge": 12,
       "prompt": "Lucas se pone gorro y guantes y sopla en sus manos. ¿Qué siente?",
       "options": [
-        "Frío",
         "Calor",
         "Sueño",
+        "Frío",
         "Hambre"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "El texto no lo dice, pero se deduce: se abriga y se calienta las manos porque tiene frío.",
       "references": [
         "https://es.wikipedia.org/wiki/Comprensi%C3%B3n_lectora"
@@ -3543,12 +3543,12 @@
       "maxAge": 12,
       "prompt": "En un poema, ¿cómo se llama cada una de sus líneas?",
       "options": [
-        "Verso",
         "Párrafo",
         "Capítulo",
+        "Verso",
         "Título"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "Cada línea de un poema es un verso; varios versos juntos forman una estrofa.",
       "references": [
         "https://es.wikipedia.org/wiki/Verso"
@@ -3571,12 +3571,12 @@
       "maxAge": 12,
       "prompt": "What is the opposite of «cold»?",
       "options": [
+        "Hot",
         "Big",
         "Slow",
-        "Wet",
-        "Hot"
+        "Wet"
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": "«Hot» ({caliente}) is the opposite of «cold» ({frío}): one is a high temperature, the other a low one.",
       "references": [
         "https://en.wiktionary.org/wiki/cold"
@@ -3630,10 +3630,10 @@
       "options": [
         "Goed",
         "Gone",
-        "Went",
-        "Going"
+        "Going",
+        "Went"
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": "«Go» ({ir}) is an irregular verb, so its past simple is «went» ({fue}), not «goed».",
       "references": [
         "https://en.wiktionary.org/wiki/go"
@@ -3656,12 +3656,12 @@
       "maxAge": 12,
       "prompt": "Which English word means «{hermano}»?",
       "options": [
-        "Brother",
         "Sister",
         "Father",
-        "Uncle"
+        "Uncle",
+        "Brother"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "«Brother» ({hermano}) is a male «sibling» ({hermano o hermana}); «sister» ({hermana}) is a female one.",
       "references": [
         "https://en.wikipedia.org/wiki/Sibling"
@@ -3684,12 +3684,12 @@
       "maxAge": 12,
       "prompt": "What is the past simple of the verb «buy»?",
       "options": [
-        "Bought",
         "Buyed",
+        "Bought",
         "Boughten",
         "Buied"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "«Buy» ({comprar}) is an irregular verb: its past simple is «bought» ({compró}), not «buyed».",
       "references": [
         "https://en.wikipedia.org/wiki/English_irregular_verbs"
@@ -3712,12 +3712,12 @@
       "maxAge": 12,
       "prompt": "Which sentence is correct?",
       "options": [
-        "He doesn't like milk",
         "He doesn't likes milk",
         "He don't like milk",
+        "He doesn't like milk",
         "He not likes milk"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "After «doesn't», short for «does not» ({no}), the verb stays in its base form: «like» ({gustar}), without -s.",
       "references": [
         "https://en.wikipedia.org/wiki/Do-support"
@@ -3740,12 +3740,12 @@
       "maxAge": 12,
       "prompt": "What is the plural of «child»?",
       "options": [
-        "Children",
         "Childs",
         "Childes",
+        "Children",
         "Childrens"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "«Child» ({niño}) has an irregular plural: «children» ({niños}). We do not add -s to it.",
       "references": [
         "https://en.wikipedia.org/wiki/English_plurals"
@@ -3768,12 +3768,12 @@
       "maxAge": 12,
       "prompt": "What is the comparative of «good»?",
       "options": [
-        "Better",
         "Gooder",
+        "Better",
         "More good",
         "Best"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "«Good» ({bueno}) is irregular: its comparative is «better» ({mejor}). «Best» ({el mejor}) is the superlative.",
       "references": [
         "https://en.wikipedia.org/wiki/Comparison_(grammar)"
@@ -3796,12 +3796,12 @@
       "maxAge": 12,
       "prompt": "Which day comes between Monday and Wednesday?",
       "options": [
-        "Tuesday",
         "Thursday",
         "Friday",
-        "Sunday"
+        "Sunday",
+        "Tuesday"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "«Tuesday» ({martes}) comes after «Monday» ({lunes}) and before «Wednesday» ({miércoles}).",
       "references": [
         "https://en.wikipedia.org/wiki/Tuesday"
@@ -3824,12 +3824,12 @@
       "maxAge": 12,
       "prompt": "It is raining. Tom takes his umbrella. Why does Tom take it?",
       "options": [
-        "Because it is raining",
         "Because it is sunny",
+        "Because it is raining",
         "Because he is hungry",
         "Because he is late"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "«It is raining» ({está lloviendo}), so «Tom takes» ({Tom coge}) his umbrella «because» ({porque}) he does not want to get wet ({mojarse}).",
       "references": [
         "https://learnenglish.britishcouncil.org/skills/reading"
@@ -3909,11 +3909,11 @@
       "prompt": "Which sentence uses capital letters correctly?",
       "options": [
         "my friend lives in spain.",
-        "My Friend lives in spain.",
         "My friend lives in Spain.",
+        "My Friend lives in spain.",
         "my friend Lives in Spain."
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": "A sentence starts with a «capital letter» ({mayúscula}), and so does «Spain» ({España}), the name of a country.",
       "references": [
         "https://en.wikipedia.org/wiki/Capitalization"
@@ -3938,10 +3938,10 @@
       "options": [
         "The last page",
         "The title of the book",
-        "The main character",
-        "The writer's best friend"
+        "The writer's best friend",
+        "The main character"
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": "The «protagonist» ({protagonista}) is the main character of a story: the one it is mostly about.",
       "references": [
         "https://en.wikipedia.org/wiki/Protagonist"
@@ -3964,12 +3964,12 @@
       "maxAge": 12,
       "prompt": "Which is the best place to check a fact?",
       "options": [
-        "A school encyclopedia",
         "A funny meme",
         "A rumour from a friend",
+        "A school encyclopedia",
         "An unsigned post"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "An «encyclopedia» ({enciclopedia}) is a «reliable» ({fiable}) source: it names its authors.",
       "references": [
         "https://en.wikipedia.org/wiki/Encyclopedia"
@@ -3992,12 +3992,12 @@
       "maxAge": 12,
       "prompt": "Leo likes football but he does not like swimming. Which sport does Leo like?",
       "options": [
-        "Football",
         "Swimming",
         "Tennis",
+        "Football",
         "Basketball"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "«Likes» ({le gusta}) football; «does not like» ({no le gusta}) swimming ({natación}). So Leo likes football.",
       "references": [
         "https://learnenglish.britishcouncil.org/skills/reading"
@@ -4020,12 +4020,12 @@
       "maxAge": 12,
       "prompt": "Quina paraula està ben escrita?",
       "options": [
-        "Col·legi",
         "Col.legi",
         "Collegi",
-        "Col-legi"
+        "Col-legi",
+        "Col·legi"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "La «l·l» porta un punt volat entre les dues eles: col·legi.",
       "references": [
         "https://ca.wikipedia.org/wiki/L·l"
@@ -4048,12 +4048,12 @@
       "maxAge": 12,
       "prompt": "Si canviem «les cireres» per un pronom a «Menjo les cireres», quina frase és correcta?",
       "options": [
-        "Les menjo",
         "Els menjo",
         "Li menjo",
+        "Les menjo",
         "Hi menjo"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "El complement directe femení plural se substitueix per «les»: Les menjo.",
       "references": [
         "https://ca.wikipedia.org/wiki/Pronom_feble"
@@ -4076,12 +4076,12 @@
       "maxAge": 12,
       "prompt": "Com es diu en català l'estri de taula amb pues per punxar el menjar?",
       "options": [
-        "Forquilla",
         "Cullera",
+        "Forquilla",
         "Ganivet",
         "Cassola"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "La forquilla és l'estri amb pues que serveix per punxar el menjar i portar-lo a la boca.",
       "references": [
         "https://ca.wikipedia.org/wiki/Forquilla"
@@ -4132,12 +4132,12 @@
       "maxAge": 12,
       "prompt": "Completa: «Ahir jo ___ al parc.»",
       "options": [
-        "vaig anar",
         "vaig anat",
+        "vaig anar",
         "vaig ir",
         "anaré"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "El passat amb «vaig» porta el verb en infinitiu: «vaig anar». «Anaré» és futur.",
       "references": [
         "https://ca.wikipedia.org/wiki/Passat_perifr%C3%A0stic"
@@ -4160,12 +4160,12 @@
       "maxAge": 12,
       "prompt": "Quina frase és correcta?",
       "options": [
-        "Sé que vindràs demà",
         "Se que vindràs demà",
         "Sé què vindràs demà",
-        "Sè que vindràs demà"
+        "Sè que vindràs demà",
+        "Sé que vindràs demà"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "El verb «saber» en primera persona porta accent: «sé». La conjunció «que» no en porta.",
       "references": [
         "https://ca.wikipedia.org/wiki/Accent_diacr%C3%ADtic"
@@ -4216,12 +4216,12 @@
       "maxAge": 12,
       "prompt": "Quin és el contrari de «amunt»?",
       "options": [
-        "Avall",
         "Enrere",
         "Lluny",
+        "Avall",
         "Endins"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "«Amunt» vol dir cap a dalt i el seu contrari és «avall», cap a baix. Per exemple: «Pujo amunt» i «baixo avall».",
       "references": [
         "https://ca.wikipedia.org/wiki/Antonimia"
@@ -4272,12 +4272,12 @@
       "maxAge": 12,
       "prompt": "Quina llengua és oficial a Catalunya, a més del català i el castellà?",
       "options": [
-        "L'aranès",
         "El basc",
         "El gallec",
+        "L'aranès",
         "L'asturià"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "L'aranès, una varietat de l'occità que es parla a la Vall d'Aran, és oficial a tot Catalunya.",
       "references": [
         "https://ca.wikipedia.org/wiki/Aran%C3%A8s"
@@ -4300,12 +4300,12 @@
       "maxAge": 12,
       "prompt": "Quin gènere literari està escrit per ser representat per actors?",
       "options": [
-        "Teatre",
         "Poesia",
         "Novel·la",
+        "Teatre",
         "Conte"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "El teatre s'escriu en forma de diàleg perquè uns actors el representin en un escenari.",
       "references": [
         "https://ca.wikipedia.org/wiki/Teatre"
@@ -4328,12 +4328,12 @@
       "maxAge": 12,
       "prompt": "El cel s'omple de núvols i la Marta agafa el paraigua. Què creu que passarà?",
       "options": [
-        "Que farà molta calor",
         "Que plourà",
+        "Que farà molta calor",
         "Que es farà de nit",
         "Que sortirà la lluna"
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": "Els núvols fan pensar en pluja: deduïm el que el text no diu a partir de les pistes que dona.",
       "references": [
         "https://es.wikipedia.org/wiki/Comprensi%C3%B3n_lectora"
@@ -4357,11 +4357,11 @@
       "prompt": "Quina frase té la puntuació ben posada?",
       "options": [
         "Maria vols, venir a jugar?",
-        "Maria vols venir, a jugar?",
         "Maria, vols venir a jugar?",
+        "Maria vols venir, a jugar?",
         "Maria vols venir a jugar,?"
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": "El nom de qui parlem, «Maria», se separa amb una coma, i la pregunta acaba amb «?».",
       "references": [
         "https://es.wikipedia.org/wiki/Coma_(puntuaci%C3%B3n)"
@@ -4384,12 +4384,12 @@
       "maxAge": 12,
       "prompt": "Mentre algú t'explica una cosa, què mostra que l'escoltes amb atenció?",
       "options": [
-        "Mirar-lo i assentir",
         "Mirar el mòbil",
+        "Mirar-lo i assentir",
         "Parlar a la vegada",
         "Mirar cap a un altre lloc"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "Mirar qui parla i assentir amb el cap és comunicació no verbal que mostra atenció.",
       "references": [
         "https://ca.wikipedia.org/wiki/Comunicaci%C3%B3_no_verbal"
@@ -4412,12 +4412,12 @@
       "maxAge": 12,
       "prompt": "Per saber si una notícia d'internet és fiable, què és millor fer?",
       "options": [
-        "Comparar-la amb més fonts",
         "Creure-la si té fotos",
         "Mirar els «m'agrada»",
-        "Compartir-la de pressa"
+        "Compartir-la de pressa",
+        "Comparar-la amb més fonts"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "Contrastar la notícia amb altres fonts fiables ajuda a detectar-ne de falses.",
       "references": [
         "https://es.wikipedia.org/wiki/Verificaci%C3%B3n_de_hechos"
@@ -4468,12 +4468,12 @@
       "maxAge": 12,
       "prompt": "En España, ¿en qué contenedor se echan las latas y los envases de plástico?",
       "options": [
-        "Amarillo",
         "Azul",
         "Verde",
+        "Amarillo",
         "Marrón"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "El contenedor amarillo es para envases de plástico, latas y briks; así se pueden reciclar.",
       "references": [
         "https://es.wikipedia.org/wiki/Reciclaje"
@@ -4496,12 +4496,12 @@
       "maxAge": 12,
       "prompt": "Un alumno se burla de otro una y otra vez y le hace sentir mal. ¿Qué es eso?",
       "options": [
-        "Acoso escolar",
         "Una broma puntual",
+        "Acoso escolar",
         "Un debate",
         "Un juego de equipo"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "Si las burlas se repiten y hacen daño, es acoso escolar (bullying). Hay que contarlo a un adulto.",
       "references": [
         "https://es.wikipedia.org/wiki/Acoso_escolar"
@@ -4524,12 +4524,12 @@
       "maxAge": 12,
       "prompt": "¿Qué debes hacer antes de publicar una foto de otra persona en internet?",
       "options": [
-        "Pedirle permiso",
         "Comprobar que sale bien",
         "Esperar a que sea de noche",
+        "Pedirle permiso",
         "Ponerle un apodo"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "Cada persona decide sobre su imagen. Antes de compartir su foto en la red, hay que pedirle permiso.",
       "references": [
         "https://es.wikipedia.org/wiki/Derechos_personal%C3%ADsimos"
@@ -4552,12 +4552,12 @@
       "maxAge": 12,
       "prompt": "¿Qué es una ONG, como Cruz Roja o Médicos Sin Fronteras?",
       "options": [
-        "Asociación solidaria",
         "Un banco",
         "Un partido político",
-        "Una tienda de ropa"
+        "Una tienda de ropa",
+        "Asociación solidaria"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "Una ONG es una organización no gubernamental que ayuda a otras personas sin buscar beneficio.",
       "references": [
         "https://es.wikipedia.org/wiki/Organizaci%C3%B3n_no_gubernamental"
@@ -4580,12 +4580,12 @@
       "maxAge": 12,
       "prompt": "Tu amiga está triste y no quiere hablar. ¿Qué es mejor hacer?",
       "options": [
-        "Escucharla con calma",
         "Reírte de ella",
         "Ignorarla",
-        "Gritarle que se calle"
+        "Gritarle que se calle",
+        "Escucharla con calma"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "La empatía, escuchar sin juzgar, ayuda a que se sienta acompañada.",
       "references": [
         "https://es.wikipedia.org/wiki/Empat%C3%ADa"
@@ -4636,12 +4636,12 @@
       "maxAge": 12,
       "prompt": "Quin gest ajuda més a estalviar aigua a casa?",
       "options": [
-        "Tancar l'aixeta si no cal",
         "Deixar l'aixeta oberta",
+        "Tancar l'aixeta si no cal",
         "Fer banys més llargs",
         "Rentar el cotxe cada dia"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "Tancar l'aixeta quan no cal evita malbaratar aigua, un recurs limitat que hem de cuidar.",
       "references": [
         "https://www.un.org/sustainabledevelopment/water-and-sanitation/"

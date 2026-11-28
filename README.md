@@ -158,7 +158,9 @@ copying text; put the page where the fact can be checked in `references`.
 
 After editing, run `npm run build:questions`: it checks every file, prints each problem and
 regenerates `js/questions.js`. The tests fail if the build was forgotten. Options are shuffled in
-every game, so the position of the right answer does not matter.
+every game, so the player never sees the stored order; keep the position of the right answer varied
+anyway (see "Question batches"), because the file is read as data and an answer always in the same
+place gives itself away.
 
 ## Question batches
 

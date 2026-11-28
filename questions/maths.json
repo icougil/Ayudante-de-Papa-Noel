@@ -58,12 +58,12 @@
       "maxAge": 12,
       "prompt": "Papá Noel reparte 240 regalos a partes iguales entre 6 trineos. ¿Cuántos lleva cada uno?",
       "options": [
-        "30",
         "40",
+        "30",
         "46",
         "60"
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": "240 entre 6 son 40, porque 6 × 40 = 240.",
       "references": [
         "https://es.wikipedia.org/wiki/Divisi%C3%B3n_(matem%C3%A1tica)"
@@ -85,12 +85,12 @@
       "maxAge": 12,
       "prompt": "¿Cuánto son tres cuartos (3/4) de 100?",
       "options": [
+        "75",
         "25",
         "34",
-        "70",
-        "75"
+        "70"
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": "Un cuarto de 100 es 25, así que tres cuartos son 3 × 25 = 75.",
       "references": [
         "https://es.wikipedia.org/wiki/N%C3%BAmero_fraccionario"
@@ -112,12 +112,12 @@
       "maxAge": 12,
       "prompt": "Un rectángulo mide 8 cm de largo y 5 cm de ancho. ¿Cuál es su área?",
       "options": [
-        "40 cm²",
         "26 cm²",
         "13 cm²",
-        "45 cm²"
+        "45 cm²",
+        "40 cm²"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "El área de un rectángulo es largo por ancho: 8 × 5 = 40 cm².",
       "references": [
         "https://es.wikipedia.org/wiki/Rect%C3%A1ngulo"
@@ -141,10 +141,10 @@
       "options": [
         "15",
         "21",
-        "17",
-        "27"
+        "27",
+        "17"
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": "17 solo se puede dividir entre 1 y entre 17; los otros tres se pueden dividir entre 3.",
       "references": [
         "https://es.wikipedia.org/wiki/N%C3%BAmero_primo"
@@ -166,12 +166,12 @@
       "maxAge": 12,
       "prompt": "Un trineo recorre 45 km cada hora. ¿Cuántos kilómetros recorre en 4 horas?",
       "options": [
-        "180 km",
         "90 km",
+        "180 km",
         "160 km",
         "200 km"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "45 × 4 = 180 km: multiplicar es sumar 45 cuatro veces.",
       "references": [
         "https://es.wikipedia.org/wiki/Multiplicación"
@@ -193,12 +193,12 @@
       "maxAge": 12,
       "prompt": "El perímetro de un cuadrado mide 36 cm. ¿Cuál es su área?",
       "options": [
-        "81 cm²",
         "36 cm²",
         "144 cm²",
+        "81 cm²",
         "9 cm²"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "Cada lado mide 36 : 4 = 9 cm, y el área es lado por lado: 9 × 9 = 81 cm².",
       "references": [
         "https://es.wikipedia.org/wiki/Cuadrado"
@@ -220,12 +220,12 @@
       "maxAge": 12,
       "prompt": "Quin és el 25 % de 80?",
       "options": [
-        "20",
         "25",
         "32",
+        "20",
         "55"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "Si reparteixes 80 en quatre parts iguals i te'n quedes una, tens el 25 %: 80 : 4 = 20.",
       "references": [
         "https://ca.wikipedia.org/wiki/Percentatge"
@@ -247,12 +247,12 @@
       "maxAge": 12,
       "prompt": "Un far s'encén cada 4 segons i un altre cada 6. Quan tornaran a coincidir?",
       "options": [
-        "D'aquí a 12 segons",
         "D'aquí a 10 segons",
+        "D'aquí a 12 segons",
         "D'aquí a 24 segons",
         "D'aquí a 6 segons"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "Cal el mínim comú múltiple de 4 i 6. Múltiples de 4: 4, 8, 12. De 6: 6, 12. El primer que tenen igual és el 12.",
       "references": [
         "https://ca.wikipedia.org/wiki/Mínim_comú_múltiple"
@@ -274,12 +274,12 @@
       "maxAge": 12,
       "prompt": "¿Cuál es el máximo común divisor de 12 y 18?",
       "options": [
-        "6",
         "3",
         "9",
-        "36"
+        "36",
+        "6"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "Los divisores de 12 son 1, 2, 3, 4, 6 y 12; los de 18, 1, 2, 3, 6, 9 y 18. El mayor que comparten es 6.",
       "references": [
         "https://es.wikipedia.org/wiki/Máximo_común_divisor"
@@ -301,12 +301,12 @@
       "maxAge": 12,
       "prompt": "Si 3 cuadernos cuestan 6 €, ¿cuánto cuestan 5 cuadernos iguales?",
       "options": [
-        "10 €",
         "8 €",
+        "10 €",
         "12 €",
         "15 €"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "Un cuaderno cuesta 6 € : 3 = 2 €. Cinco cuadernos cuestan 5 × 2 € = 10 €.",
       "references": [
         "https://es.wikipedia.org/wiki/Regla_de_tres"
@@ -382,12 +382,12 @@
       "maxAge": 12,
       "prompt": "Si 2 × n + 3 = 17, ¿cuánto vale n?",
       "options": [
-        "7",
         "14",
+        "7",
         "10",
         "5"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "Si 2 × n + 3 = 17, entonces 2 × n = 14, y n = 14 ÷ 2 = 7.",
       "references": [
         "https://es.wikipedia.org/wiki/%C3%81lgebra"
@@ -409,12 +409,12 @@
       "maxAge": 12,
       "prompt": "Una bolsa tiene 3 bolas rojas y 1 azul. ¿Qué probabilidad hay de sacar la azul?",
       "options": [
-        "1/4",
         "1/3",
         "3/4",
-        "1/2"
+        "1/2",
+        "1/4"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "Hay 1 bola azul entre 4 en total, así que la probabilidad es 1/4.",
       "references": [
         "https://es.wikipedia.org/wiki/Probabilidad"
@@ -436,12 +436,12 @@
       "maxAge": 12,
       "prompt": "Una película empieza a las 17:40 y dura 1 h 50 min. ¿A qué hora termina?",
       "options": [
-        "19:30",
         "19:20",
         "18:50",
+        "19:30",
         "20:10"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "17:40 + 1 h es 18:40, y +50 min llega a 19:30.",
       "references": [
         "https://es.wikipedia.org/wiki/Hora"
@@ -463,12 +463,12 @@
       "maxAge": 12,
       "prompt": "En la serie 3, 6, 12, 24, … ¿qué número sigue?",
       "options": [
-        "48",
         "36",
         "30",
+        "48",
         "27"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "Cada número es el doble del anterior, así que después de 24 viene 48.",
       "references": [
         "https://es.wikipedia.org/wiki/Progresi%C3%B3n_geom%C3%A9trica"

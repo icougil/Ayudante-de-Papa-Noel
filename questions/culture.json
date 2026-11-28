@@ -68,10 +68,10 @@
       "options": [
         "Pablo Picasso",
         "Salvador Dalí",
-        "Antoni Gaudí",
-        "Joan Miró"
+        "Joan Miró",
+        "Antoni Gaudí"
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": "Antoni Gaudí dedicó más de 40 años de su vida a la Sagrada Família.",
       "references": [
         "https://es.wikipedia.org/wiki/Templo_Expiatorio_de_la_Sagrada_Familia"
@@ -94,11 +94,11 @@
       "prompt": "¿Cuál de estos museos está en Madrid?",
       "options": [
         "Museo del Louvre",
+        "Museo del Prado",
         "Museo Británico",
-        "Museo Guggenheim",
-        "Museo del Prado"
+        "Museo Guggenheim"
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": "El Museo del Prado guarda cuadros de Velázquez, Goya y muchos otros pintores.",
       "references": [
         "https://es.wikipedia.org/wiki/Museo_del_Prado"
@@ -120,12 +120,12 @@
       "maxAge": 12,
       "prompt": "¿Qué animal aparece junto a un madroño en el escudo de Madrid?",
       "options": [
-        "Un oso",
         "Un león",
         "Un águila",
-        "Un toro"
+        "Un toro",
+        "Un oso"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "El oso y el madroño son el símbolo de Madrid y tienen una estatua en la Puerta del Sol.",
       "references": [
         "https://es.wikipedia.org/wiki/Escudo_de_Madrid",
@@ -148,12 +148,12 @@
       "maxAge": 12,
       "prompt": "¿Cómo se llama la ruta que siguen los peregrinos hasta Santiago de Compostela?",
       "options": [
-        "El Camino de Santiago",
         "La Ruta de la Seda",
         "La Senda del Oso",
-        "El Camino del Inca"
+        "El Camino del Inca",
+        "El Camino de Santiago"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "Cada año recorren el Camino de Santiago muchísimos peregrinos que llegan a pie hasta la tumba del apóstol.",
       "references": [
         "https://es.wikipedia.org/wiki/Camino_de_Santiago"
@@ -256,12 +256,12 @@
       "maxAge": 12,
       "prompt": "Quin pintor va néixer a Fuendetodos, un poble de la província de Saragossa?",
       "options": [
-        "Goya",
         "Velázquez",
         "Picasso",
+        "Goya",
         "Dalí"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "Francisco de Goya va néixer el 1746 a Fuendetodos, a la província de Saragossa.",
       "references": [
         "https://ca.wikipedia.org/wiki/Francisco_de_Goya"
@@ -310,12 +310,12 @@
       "maxAge": 12,
       "prompt": "¿Cómo se llama el enorme incensario que se balancea en la catedral de Santiago?",
       "options": [
-        "Botafumeiro",
         "Relicario",
         "Pebetero",
-        "Cirial"
+        "Cirial",
+        "Botafumeiro"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "En la catedral de Santiago, el botafumeiro, un enorme recipiente de plata para quemar incienso, oscila colgado de una cuerda.",
       "references": [
         "https://es.wikipedia.org/wiki/Botafumeiro"
@@ -337,12 +337,12 @@
       "maxAge": 12,
       "prompt": "¿Qué figura gigante cubierta de flores hay a la entrada del Museo Guggenheim de Bilbao?",
       "options": [
-        "Un perro",
         "Un gato",
         "Un oso",
+        "Un perro",
         "Un caballo"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "Es «Puppy», un perro de más de 12 metros cubierto de miles de flores de verdad, obra del artista Jeff Koons.",
       "references": [
         "https://es.wikipedia.org/wiki/Museo_Guggenheim_Bilbao"
@@ -391,12 +391,12 @@
       "maxAge": 12,
       "prompt": "¿Qué arco se levantó en Barcelona para la Exposición Universal de 1888?",
       "options": [
-        "El Arco de Triunfo",
         "La Puerta de Alcalá",
         "El Arco de Santa María",
+        "El Arco de Triunfo",
         "El Arco de la Rosa"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "El Arco de Triunfo de Barcelona fue la entrada a la Exposición Universal de 1888 y es de ladrillo rojo.",
       "references": [
         "https://es.wikipedia.org/wiki/Arco_de_Triunfo_(Barcelona)"
@@ -445,12 +445,12 @@
       "maxAge": 12,
       "prompt": "¿Cómo se llaman los pequeños bocados que se comen en los bares del País Vasco?",
       "options": [
-        "Pintxos",
         "Churros",
+        "Pintxos",
         "Croquetas",
         "Empanadillas"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "Los pintxos son bocados típicos del País Vasco. En Bilbao es muy habitual ir de bar en bar probando pintxos.",
       "references": [
         "https://es.wikipedia.org/wiki/Pintxo"
@@ -472,12 +472,12 @@
       "maxAge": 12,
       "prompt": "¿Qué baile tradicional de Aragón se baila en las fiestas del Pilar?",
       "options": [
-        "La jota",
         "La sardana",
         "La muñeira",
+        "La jota",
         "Las sevillanas"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "La jota aragonesa es un baile y un canto tradicionales de Aragón, muy presentes en las fiestas del Pilar.",
       "references": [
         "https://es.wikipedia.org/wiki/Jota_aragonesa"
@@ -499,12 +499,12 @@
       "maxAge": 12,
       "prompt": "La gaita gallega, ¿a qué familia de instrumentos pertenece?",
       "options": [
-        "Viento",
         "Cuerda",
         "Percusión",
-        "Teclado"
+        "Teclado",
+        "Viento"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "La gaita es un instrumento de viento: el aire de la bolsa hace sonar sus tubos.",
       "references": [
         "https://es.wikipedia.org/wiki/Gaita_gallega"
@@ -524,12 +524,12 @@
       "place": "barcelona",
       "prompt": "El festival de cine de Sitges, cerca de Barcelona, es famoso por el cine de…",
       "options": [
-        "terror",
         "documentales",
         "telenovelas",
+        "terror",
         "anuncios"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "Sitges es el festival de cine fantástico de Cataluña: sus películas más famosas son de terror, fantasía y ciencia ficción.",
       "references": [
         "https://es.wikipedia.org/wiki/Festival_de_Cine_de_Sitges"
@@ -553,12 +553,12 @@
       "maxAge": 12,
       "prompt": "El txistu es una flauta típica vasca. ¿A qué familia de instrumentos pertenece?",
       "options": [
-        "Viento",
         "Percusión",
+        "Viento",
         "Cuerda",
         "Teclado"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "El aire hace sonar el txistu al soplar, así que pertenece a la familia del viento.",
       "references": [
         "https://es.wikipedia.org/wiki/Txistu"
@@ -607,12 +607,12 @@
       "maxAge": 12,
       "prompt": "El Teatro Arriaga de Bilbao es un lugar para ver…",
       "options": [
-        "Obras de teatro y ópera",
         "Partidos de fútbol",
+        "Obras de teatro y ópera",
         "Carreras de bicicleta",
         "Exposiciones de pintura"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "El Teatro Arriaga es un teatro de Bilbao donde se ven artes escénicas, como el teatro, la ópera y la danza.",
       "references": [
         "https://es.wikipedia.org/wiki/Teatro_Arriaga"

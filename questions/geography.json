@@ -35,11 +35,11 @@
       "prompt": "¿Qué mar baña la costa de Barcelona?",
       "options": [
         "Mar Cantábrico",
-        "Mar Mediterráneo",
         "Océano Atlántico",
+        "Mar Mediterráneo",
         "Mar Negro"
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": "Barcelona está a orillas del mar Mediterráneo.",
       "references": [
         "https://es.wikipedia.org/wiki/Barcelona"
@@ -88,12 +88,12 @@
       "maxAge": 12,
       "prompt": "¿De qué comunidad autónoma es capital Zaragoza?",
       "options": [
-        "Aragón",
         "Navarra",
+        "Aragón",
         "La Rioja",
         "Castilla y León"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "Zaragoza es la capital de Aragón.",
       "references": [
         "https://es.wikipedia.org/wiki/Zaragoza"
@@ -142,12 +142,12 @@
       "maxAge": 12,
       "prompt": "¿Qué río pasa por Sevilla?",
       "options": [
-        "Guadiana",
         "Guadalquivir",
+        "Guadiana",
         "Tajo",
         "Segura"
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": "El Guadalquivir pasa por Sevilla, junto a la Torre del Oro.",
       "references": [
         "https://es.wikipedia.org/wiki/Guadalquivir"
@@ -171,10 +171,10 @@
       "options": [
         "Extremadura",
         "Región de Murcia",
-        "Andalucía",
-        "Castilla-La Mancha"
+        "Castilla-La Mancha",
+        "Andalucía"
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": "Sevilla es la capital de Andalucía.",
       "references": [
         "https://es.wikipedia.org/wiki/Sevilla"
@@ -196,12 +196,12 @@
       "maxAge": 12,
       "prompt": "¿En qué comunidad autónoma está Santiago de Compostela?",
       "options": [
+        "Galicia",
         "Asturias",
         "Cantabria",
-        "Galicia",
         "País Vasco"
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": "Santiago de Compostela es la capital de Galicia.",
       "references": [
         "https://es.wikipedia.org/wiki/Santiago_de_Compostela"
@@ -223,12 +223,12 @@
       "maxAge": 12,
       "prompt": "¿Qué mar baña la costa del País Vasco?",
       "options": [
+        "Mar Cantábrico",
         "Mar Mediterráneo",
         "Mar del Norte",
-        "Mar Báltico",
-        "Mar Cantábrico"
+        "Mar Báltico"
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": "El mar Cantábrico baña toda la costa norte de España.",
       "references": [
         "https://es.wikipedia.org/wiki/Mar_Cant%C3%A1brico"
@@ -250,12 +250,12 @@
       "maxAge": 12,
       "prompt": "Quina serra separa Barcelona del Vallès i té el Tibidabo al cim?",
       "options": [
-        "Collserola",
         "Montseny",
+        "Collserola",
         "Montserrat",
         "Garraf"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "La serra de Collserola s'alça entre la ciutat de Barcelona i el Vallès; el Tibidabo n'és el punt més alt.",
       "references": [
         "https://ca.wikipedia.org/wiki/Serra_de_Collserola"
@@ -277,12 +277,12 @@
       "maxAge": 12,
       "prompt": "¿Qué gran sistema montañoso cruza el centro de España, al norte de Madrid?",
       "options": [
-        "Sistema Central",
         "Pirineos",
         "Sistema Ibérico",
+        "Sistema Central",
         "Cordillera Bética"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "El Sistema Central cruza el centro de la península; la sierra de Guadarrama, al norte de Madrid, es una de sus partes.",
       "references": [
         "https://es.wikipedia.org/wiki/Sistema_Central"
@@ -304,12 +304,12 @@
       "maxAge": 12,
       "prompt": "¿En qué mar desemboca la ría de Bilbao?",
       "options": [
-        "Mar Cantábrico",
         "Mar Mediterráneo",
+        "Mar Cantábrico",
         "Mar del Norte",
         "Mar Negro"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "La ría de Bilbao desemboca en el mar Cantábrico, el mar que baña toda la costa norte de España.",
       "references": [
         "https://es.wikipedia.org/wiki/Ría_de_Bilbao"

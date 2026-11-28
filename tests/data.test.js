@@ -36,6 +36,19 @@ test('every question has the right shape', () => {
   }
 });
 
+// A varied position is a rule of the bank (docs/plans/2026-11-15-iteration-1-spain-level.md): the
+// player never sees the stored order, because the game shuffles the options, but a file where the
+// answer always sits in the same place gives itself away to whoever reads it. Each batch keeps the
+// four positions even; this catches a drift back to one of them.
+test('the right answer is spread across the four positions', () => {
+  const total = APN.QUESTIONS.length;
+  const counts = [0, 0, 0, 0];
+  for (const q of APN.QUESTIONS) counts[q.correct]++;
+  for (const [index, count] of counts.entries()) {
+    assert.ok(count <= total * 0.35, `position ${index} holds ${count} of ${total} answers`);
+  }
+});
+
 // The braces that mark Spanish words are not shown, so they do not count, as in the build.
 test('every question respects the length limits', () => {
   for (const q of APN.QUESTIONS) {

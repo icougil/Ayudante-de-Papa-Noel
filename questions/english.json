@@ -58,12 +58,12 @@
       "maxAge": 12,
       "prompt": "What is the opposite of «cold»?",
       "options": [
+        "Hot",
         "Big",
         "Slow",
-        "Wet",
-        "Hot"
+        "Wet"
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": "«Hot» ({caliente}) is the opposite of «cold» ({frío}): one is a high temperature, the other a low one.",
       "references": [
         "https://en.wiktionary.org/wiki/cold"
@@ -115,10 +115,10 @@
       "options": [
         "Goed",
         "Gone",
-        "Went",
-        "Going"
+        "Going",
+        "Went"
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": "«Go» ({ir}) is an irregular verb, so its past simple is «went» ({fue}), not «goed».",
       "references": [
         "https://en.wiktionary.org/wiki/go"
@@ -140,12 +140,12 @@
       "maxAge": 12,
       "prompt": "Which English word means «{hermano}»?",
       "options": [
-        "Brother",
         "Sister",
         "Father",
-        "Uncle"
+        "Uncle",
+        "Brother"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "«Brother» ({hermano}) is a male «sibling» ({hermano o hermana}); «sister» ({hermana}) is a female one.",
       "references": [
         "https://en.wikipedia.org/wiki/Sibling"
@@ -167,12 +167,12 @@
       "maxAge": 12,
       "prompt": "What is the past simple of the verb «buy»?",
       "options": [
-        "Bought",
         "Buyed",
+        "Bought",
         "Boughten",
         "Buied"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "«Buy» ({comprar}) is an irregular verb: its past simple is «bought» ({compró}), not «buyed».",
       "references": [
         "https://en.wikipedia.org/wiki/English_irregular_verbs"
@@ -194,12 +194,12 @@
       "maxAge": 12,
       "prompt": "Which sentence is correct?",
       "options": [
-        "He doesn't like milk",
         "He doesn't likes milk",
         "He don't like milk",
+        "He doesn't like milk",
         "He not likes milk"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "After «doesn't», short for «does not» ({no}), the verb stays in its base form: «like» ({gustar}), without -s.",
       "references": [
         "https://en.wikipedia.org/wiki/Do-support"
@@ -221,12 +221,12 @@
       "maxAge": 12,
       "prompt": "What is the plural of «child»?",
       "options": [
-        "Children",
         "Childs",
         "Childes",
+        "Children",
         "Childrens"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "«Child» ({niño}) has an irregular plural: «children» ({niños}). We do not add -s to it.",
       "references": [
         "https://en.wikipedia.org/wiki/English_plurals"
@@ -248,12 +248,12 @@
       "maxAge": 12,
       "prompt": "What is the comparative of «good»?",
       "options": [
-        "Better",
         "Gooder",
+        "Better",
         "More good",
         "Best"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "«Good» ({bueno}) is irregular: its comparative is «better» ({mejor}). «Best» ({el mejor}) is the superlative.",
       "references": [
         "https://en.wikipedia.org/wiki/Comparison_(grammar)"
@@ -275,12 +275,12 @@
       "maxAge": 12,
       "prompt": "Which day comes between Monday and Wednesday?",
       "options": [
-        "Tuesday",
         "Thursday",
         "Friday",
-        "Sunday"
+        "Sunday",
+        "Tuesday"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "«Tuesday» ({martes}) comes after «Monday» ({lunes}) and before «Wednesday» ({miércoles}).",
       "references": [
         "https://en.wikipedia.org/wiki/Tuesday"
@@ -302,12 +302,12 @@
       "maxAge": 12,
       "prompt": "It is raining. Tom takes his umbrella. Why does Tom take it?",
       "options": [
-        "Because it is raining",
         "Because it is sunny",
+        "Because it is raining",
         "Because he is hungry",
         "Because he is late"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "«It is raining» ({está lloviendo}), so «Tom takes» ({Tom coge}) his umbrella «because» ({porque}) he does not want to get wet ({mojarse}).",
       "references": [
         "https://learnenglish.britishcouncil.org/skills/reading"
@@ -382,11 +382,11 @@
       "prompt": "Which sentence uses capital letters correctly?",
       "options": [
         "my friend lives in spain.",
-        "My Friend lives in spain.",
         "My friend lives in Spain.",
+        "My Friend lives in spain.",
         "my friend Lives in Spain."
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": "A sentence starts with a «capital letter» ({mayúscula}), and so does «Spain» ({España}), the name of a country.",
       "references": [
         "https://en.wikipedia.org/wiki/Capitalization"
@@ -410,10 +410,10 @@
       "options": [
         "The last page",
         "The title of the book",
-        "The main character",
-        "The writer's best friend"
+        "The writer's best friend",
+        "The main character"
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": "The «protagonist» ({protagonista}) is the main character of a story: the one it is mostly about.",
       "references": [
         "https://en.wikipedia.org/wiki/Protagonist"
@@ -437,12 +437,12 @@
       "maxAge": 12,
       "prompt": "Which is the best place to check a fact?",
       "options": [
-        "A school encyclopedia",
         "A funny meme",
         "A rumour from a friend",
+        "A school encyclopedia",
         "An unsigned post"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "An «encyclopedia» ({enciclopedia}) is a «reliable» ({fiable}) source: it names its authors.",
       "references": [
         "https://en.wikipedia.org/wiki/Encyclopedia"
@@ -464,12 +464,12 @@
       "maxAge": 12,
       "prompt": "Leo likes football but he does not like swimming. Which sport does Leo like?",
       "options": [
-        "Football",
         "Swimming",
         "Tennis",
+        "Football",
         "Basketball"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "«Likes» ({le gusta}) football; «does not like» ({no le gusta}) swimming ({natación}). So Leo likes football.",
       "references": [
         "https://learnenglish.britishcouncil.org/skills/reading"

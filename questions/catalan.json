@@ -54,12 +54,12 @@
       "maxAge": 12,
       "prompt": "Quina paraula està ben escrita?",
       "options": [
-        "Col·legi",
         "Col.legi",
         "Collegi",
-        "Col-legi"
+        "Col-legi",
+        "Col·legi"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "La «l·l» porta un punt volat entre les dues eles: col·legi.",
       "references": [
         "https://ca.wikipedia.org/wiki/L·l"
@@ -81,12 +81,12 @@
       "maxAge": 12,
       "prompt": "Si canviem «les cireres» per un pronom a «Menjo les cireres», quina frase és correcta?",
       "options": [
-        "Les menjo",
         "Els menjo",
         "Li menjo",
+        "Les menjo",
         "Hi menjo"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "El complement directe femení plural se substitueix per «les»: Les menjo.",
       "references": [
         "https://ca.wikipedia.org/wiki/Pronom_feble"
@@ -108,12 +108,12 @@
       "maxAge": 12,
       "prompt": "Com es diu en català l'estri de taula amb pues per punxar el menjar?",
       "options": [
-        "Forquilla",
         "Cullera",
+        "Forquilla",
         "Ganivet",
         "Cassola"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "La forquilla és l'estri amb pues que serveix per punxar el menjar i portar-lo a la boca.",
       "references": [
         "https://ca.wikipedia.org/wiki/Forquilla"
@@ -162,12 +162,12 @@
       "maxAge": 12,
       "prompt": "Completa: «Ahir jo ___ al parc.»",
       "options": [
-        "vaig anar",
         "vaig anat",
+        "vaig anar",
         "vaig ir",
         "anaré"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "El passat amb «vaig» porta el verb en infinitiu: «vaig anar». «Anaré» és futur.",
       "references": [
         "https://ca.wikipedia.org/wiki/Passat_perifr%C3%A0stic"
@@ -189,12 +189,12 @@
       "maxAge": 12,
       "prompt": "Quina frase és correcta?",
       "options": [
-        "Sé que vindràs demà",
         "Se que vindràs demà",
         "Sé què vindràs demà",
-        "Sè que vindràs demà"
+        "Sè que vindràs demà",
+        "Sé que vindràs demà"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "El verb «saber» en primera persona porta accent: «sé». La conjunció «que» no en porta.",
       "references": [
         "https://ca.wikipedia.org/wiki/Accent_diacr%C3%ADtic"
@@ -243,12 +243,12 @@
       "maxAge": 12,
       "prompt": "Quin és el contrari de «amunt»?",
       "options": [
-        "Avall",
         "Enrere",
         "Lluny",
+        "Avall",
         "Endins"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "«Amunt» vol dir cap a dalt i el seu contrari és «avall», cap a baix. Per exemple: «Pujo amunt» i «baixo avall».",
       "references": [
         "https://ca.wikipedia.org/wiki/Antonimia"
@@ -297,12 +297,12 @@
       "maxAge": 12,
       "prompt": "Quina llengua és oficial a Catalunya, a més del català i el castellà?",
       "options": [
-        "L'aranès",
         "El basc",
         "El gallec",
+        "L'aranès",
         "L'asturià"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "L'aranès, una varietat de l'occità que es parla a la Vall d'Aran, és oficial a tot Catalunya.",
       "references": [
         "https://ca.wikipedia.org/wiki/Aran%C3%A8s"
@@ -324,12 +324,12 @@
       "maxAge": 12,
       "prompt": "Quin gènere literari està escrit per ser representat per actors?",
       "options": [
-        "Teatre",
         "Poesia",
         "Novel·la",
+        "Teatre",
         "Conte"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "El teatre s'escriu en forma de diàleg perquè uns actors el representin en un escenari.",
       "references": [
         "https://ca.wikipedia.org/wiki/Teatre"
@@ -349,12 +349,12 @@
       "place": "general",
       "prompt": "El cel s'omple de núvols i la Marta agafa el paraigua. Què creu que passarà?",
       "options": [
-        "Que farà molta calor",
         "Que plourà",
+        "Que farà molta calor",
         "Que es farà de nit",
         "Que sortirà la lluna"
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": "Els núvols fan pensar en pluja: deduïm el que el text no diu a partir de les pistes que dona.",
       "references": [
         "https://es.wikipedia.org/wiki/Comprensi%C3%B3n_lectora"
@@ -377,11 +377,11 @@
       "prompt": "Quina frase té la puntuació ben posada?",
       "options": [
         "Maria vols, venir a jugar?",
-        "Maria vols venir, a jugar?",
         "Maria, vols venir a jugar?",
+        "Maria vols venir, a jugar?",
         "Maria vols venir a jugar,?"
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": "El nom de qui parlem, «Maria», se separa amb una coma, i la pregunta acaba amb «?».",
       "references": [
         "https://es.wikipedia.org/wiki/Coma_(puntuaci%C3%B3n)"
@@ -405,12 +405,12 @@
       "maxAge": 12,
       "prompt": "Mentre algú t'explica una cosa, què mostra que l'escoltes amb atenció?",
       "options": [
-        "Mirar-lo i assentir",
         "Mirar el mòbil",
+        "Mirar-lo i assentir",
         "Parlar a la vegada",
         "Mirar cap a un altre lloc"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "Mirar qui parla i assentir amb el cap és comunicació no verbal que mostra atenció.",
       "references": [
         "https://ca.wikipedia.org/wiki/Comunicaci%C3%B3_no_verbal"
@@ -432,12 +432,12 @@
       "maxAge": 12,
       "prompt": "Per saber si una notícia d'internet és fiable, què és millor fer?",
       "options": [
-        "Comparar-la amb més fonts",
         "Creure-la si té fotos",
         "Mirar els «m'agrada»",
-        "Compartir-la de pressa"
+        "Compartir-la de pressa",
+        "Comparar-la amb més fonts"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "Contrastar la notícia amb altres fonts fiables ajuda a detectar-ne de falses.",
       "references": [
         "https://es.wikipedia.org/wiki/Verificaci%C3%B3n_de_hechos"
