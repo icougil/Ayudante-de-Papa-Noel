@@ -162,6 +162,16 @@ test('shuffleOptions keeps the correct answer', () => {
   }
 });
 
+test('shuffleOptions moves the options to another order', () => {
+  // Every swap picks the first slot, which turns [a, b, c, d] into [b, c, d, a].
+  const original = bank[0];
+  const shuffled = APN.shuffleOptions(original, () => 0);
+  const [a, b, c, d] = original.options;
+  assert.deepEqual(shuffled.options, [b, c, d, a]);
+  assert.notDeepEqual(shuffled.options, original.options);
+  assert.equal(shuffled.options[shuffled.correct], original.options[original.correct]);
+});
+
 test('a right answer delivers a gift and moves on', () => {
   const r = answerRight(APN.createGame(sampleQuestions()), false);
   assert.equal(r.correct, true);
