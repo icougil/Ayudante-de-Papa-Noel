@@ -2,9 +2,11 @@
 
 - Code is in English: identifiers, file names, CSS classes, HTML ids, comments, test names,
   developer-facing error messages and the README.
-- Spanish is the game's main language: everything the player reads is in Spanish (screen text,
-  questions, explanations, city names), except the questions written in Catalan or English, whose
-  prompt, options and explanation are in their own language.
+- Spanish is the game's main language: everything the player reads is in Spanish or in Catalan,
+  except the questions written in Catalan or English, whose prompt, options and explanation are in
+  their own language.
+  The screens follow the language the player picks (CA / ES, from the browser the first time); the
+  questions keep their own, whatever the interface says.
   An English question's explanation glosses each key English word with its Spanish meaning in
   brackets, e.g. «Hot» ({caliente}). Braces mark Spanish words inside a Catalan or English
   prompt or explanation, so they are read as Spanish.
