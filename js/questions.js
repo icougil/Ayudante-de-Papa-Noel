@@ -1721,12 +1721,12 @@
       "maxAge": 12,
       "prompt": "Antes de correr en el Retiro de Madrid, ¿qué conviene hacer?",
       "options": [
-        "Calentar los músculos",
         "Comer muchísimo",
+        "Calentar los músculos",
         "Quedarte quieto",
         "Dormir una siesta"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "Calentar prepara músculos y articulaciones para el esfuerzo y ayuda a evitar lesiones.",
       "references": [
         "https://en.wikipedia.org/wiki/Warming_up"
@@ -1749,12 +1749,12 @@
       "maxAge": 12,
       "prompt": "Tu equipo pierde un partido en Zaragoza. ¿Qué actitud ayuda más al grupo?",
       "options": [
-        "Felicitar y animar a todos",
         "Culpar a un compañero",
         "Dejar el equipo",
+        "Felicitar y animar a todos",
         "Gritar y patalear"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "Aceptar la derrota con deportividad y animar al grupo mantiene el equipo unido.",
       "references": [
         "https://es.wikipedia.org/wiki/Deportividad"
@@ -2366,12 +2366,12 @@
       "maxAge": 12,
       "prompt": "Para grabar entera la fachada de la catedral de Santiago, ¿qué plano usas?",
       "options": [
-        "Plano general",
         "Primer plano",
+        "Plano general",
         "Plano detalle",
         "Plano medio"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "El plano general muestra todo el lugar o el edificio; el primer plano enseña solo un rostro o un objeto.",
       "references": [
         "https://es.wikipedia.org/wiki/Plano_(cine)"
@@ -3683,12 +3683,12 @@
       "maxAge": 12,
       "prompt": "¿Qué frase lleva bien las comas de una enumeración?",
       "options": [
-        "Compré pan, leche y té.",
         "Compré, pan leche y té.",
+        "Compré pan, leche y té.",
         "Compré pan leche, y té.",
         "Compré pan, leche, y, té."
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "Los elementos de una enumeración se separan con comas, salvo los dos últimos, que van unidos por «y».",
       "references": [
         "https://es.wikipedia.org/wiki/Coma_(puntuaci%C3%B3n)"
@@ -4188,12 +4188,12 @@
       "maxAge": 12,
       "prompt": "In a story, what is the «setting»?",
       "options": [
-        "The time and place",
         "The main character",
+        "The time and place",
         "The title",
         "The last page"
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": "The «setting» ({escenario}) is where and when a story happens, like a forest at night.",
       "references": [
         "https://en.wikipedia.org/wiki/Setting_(narrative)"
@@ -4636,12 +4636,12 @@
       "maxAge": 12,
       "prompt": "Vols demanar un favor a la directora. Quina frase és la més adequada?",
       "options": [
-        "Directora, em pot ajudar?",
         "Ei, ajuda'm ara!",
         "Tu, vine aquí!",
-        "Ajuda'm, que tinc pressa!"
+        "Ajuda'm, que tinc pressa!",
+        "Directora, em pot ajudar?"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "Amb una persona gran o en un lloc formal fem servir un registre educat i el tractament de vostè.",
       "references": [
         "https://ca.wikipedia.org/wiki/Registre_ling%C3%BC%C3%ADstic"

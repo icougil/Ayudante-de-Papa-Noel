@@ -459,12 +459,12 @@
       "maxAge": 12,
       "prompt": "Vols demanar un favor a la directora. Quina frase és la més adequada?",
       "options": [
-        "Directora, em pot ajudar?",
         "Ei, ajuda'm ara!",
         "Tu, vine aquí!",
-        "Ajuda'm, que tinc pressa!"
+        "Ajuda'm, que tinc pressa!",
+        "Directora, em pot ajudar?"
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "Amb una persona gran o en un lloc formal fem servir un registre educat i el tractament de vostè.",
       "references": [
         "https://ca.wikipedia.org/wiki/Registre_ling%C3%BC%C3%ADstic"
