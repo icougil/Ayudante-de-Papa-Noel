@@ -67,11 +67,11 @@ test('the difficulties and subjects of a pool are listed', () => {
   assert.deepEqual(madrid.difficulties, { 1: 1, 2: 0, 3: 1 });
 });
 
-test('the current bank has the twelve pools', () => {
+test('the current bank has one pool per city and per general subject', () => {
   const APN = require('../js/data-level-1.js');
   require('../js/questions.js');
   const stopIds = APN.LEVELS[0].stops.map((s) => s.id);
   const pools = countPools(APN.QUESTIONS, stopIds);
-  assert.equal(pools.length, 12);
+  assert.equal(pools.length, stopIds.length + GENERAL_SUBJECTS.length);
   assert.equal(pools.reduce((sum, p) => sum + p.count, 0), APN.QUESTIONS.length);
 });

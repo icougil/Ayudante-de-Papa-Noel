@@ -19,8 +19,10 @@ and why it landed.
   maths, science, language, english, catalan, citizenship), and 3 in every curriculum block
   (`npm run curriculum`).
   The job does not stop when they are met: it keeps adding to the pools and blocks with the fewest.
-  Fill the pools and blocks furthest below first; the skill has the balance rules. Every city now
-  has all four subjects; keep adding difficulty 2 and 3, which city pools still have few of.
+  Fill the pools and blocks furthest below first; the skill has the balance rules. The six cities
+  in play have all four subjects; the four new pools (Valencia, Granada, Tenerife and A Coruña)
+  start at 0 and the job fills them, a city joining the trips at 6 questions. Keep adding
+  difficulty 2 and 3, which city pools still have few of.
 - [ ] **Get questions from an external source instead of writing them by hand.** Part 1 is done
   (subject files, labels, about 100 questions written from the reading list in the spec, each with a
   reference). Part 2 (a scheduled job writing the questions itself, reviewed by the owner in a pull
@@ -36,19 +38,6 @@ and why it landed.
   general turn, in Spanish or Catalan, suited to ages 10 to 12. Needs a design step first:
   how they are marked (a new place like `catalunya`, or a topic), how often a game may ask them,
   and how they fit the picker's rules and the two-`ca`-questions cap.
-
-## Cities
-
-- [ ] **Rotate the cities: a pool of 10, 6 per trip.** Designed in
-  `docs/specs/2026-11-29-city-rotation-design.md`. A trip keeps 6 stops and draws them from a pool
-  of 10, Barcelona always first and the rest in a fixed ring around the peninsula; a city only
-  takes part once it has 6 questions, so it activates by itself when the bank reaches that. The
-  gate (each current city pool at about 10 questions) is met: they hold 11 or 12. One change
-  brings the rotation, `APN.pickRoute(level, bank, age, rng)`, the 10-city pool and the four new
-  landmark drawings: Valencia (Ciudad de las Artes y las Ciencias), Granada (Alhambra), Tenerife
-  (El Teide) and, optional, A Coruña (Torre de Hércules; the owner's pick over Málaga; about 70 km
-  from Santiago, so they can share a route). The four join inactive; the batch job fills their
-  pools and each is live as soon as it reaches 6 questions. Then this item is done.
 
 ## Loading and size
 

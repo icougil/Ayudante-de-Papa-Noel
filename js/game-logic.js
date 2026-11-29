@@ -35,6 +35,37 @@
     return Math.min(length - 1, Math.floor(rng() * length));
   }
 
+  // The stops of the level whose city already has enough questions for this age. A city joins a
+  // trip when the bank reaches APN.MIN_CITY_QUESTIONS, so it can wait in the pool while the batch
+  // job fills it.
+  function eligibleStops(level, bank, age) {
+    const counts = new Map();
+    for (const q of bank) {
+      if (q.place !== 'general' && q.minAge <= age && age <= q.maxAge) {
+        counts.set(q.place, (counts.get(q.place) || 0) + 1);
+      }
+    }
+    return level.stops.filter((stop) => (counts.get(stop.id) || 0) >= APN.MIN_CITY_QUESTIONS);
+  }
+
+  // Six stops: the first eligible city in ring order, then five different cities drawn at random
+  // from the rest and sorted by the ring, so a trip always makes sense on a map.
+  APN.pickRoute = function (level, bank, age, rng) {
+    const position = new Map((level.ring || []).map((id, i) => [id, i]));
+    const at = (stop) => (position.has(stop.id) ? position.get(stop.id) : Infinity);
+    const eligible = eligibleStops(level, bank, age).sort((a, b) => at(a) - at(b));
+    if (eligible.length < APN.STOPS_PER_LEVEL) {
+      throw new Error('Not enough cities for a trip');
+    }
+    const rest = eligible.slice(1);
+    const picked = [];
+    while (picked.length < APN.STOPS_PER_LEVEL - 1) {
+      picked.push(rest.splice(randomIndex(rest.length, rng), 1)[0]);
+    }
+    picked.sort((a, b) => at(a) - at(b));
+    return { id: level.id, name: level.name, stops: [eligible[0], ...picked] };
+  };
+
   const MAX_CATALAN_PER_GAME = 2;
 
   // One question per city, alternating "about the place" and "general". Among each turn's

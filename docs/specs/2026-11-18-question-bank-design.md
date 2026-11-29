@@ -115,8 +115,8 @@ Rules, enforced by the build and by `tests/data.test.js`:
 - `difficulty`: 1, 2 or 3. **1** is a direct recall of one cicle superior saber, **2** applies or
   relates two sabers, **3** is two steps, a less obvious application or a justification. Labelled
   now, unused by the game until part 3.
-- `place`: a stop id of the level, or `general`. Questions about a place keep today's subject
-  rule: `geography`, `history`, `sports` or `culture`.
+- `place`: a city of the pool (a stop id of the level), or `general`. Questions about a place keep
+  today's subject rule: `geography`, `history`, `sports` or `culture`.
 - `minAge`/`maxAge`: kept as today (10 and 12), so the picker's age filter is unchanged.
 - `prompt` at most 90 characters, each option at most 26, `explanation` at most 140 (the
   smallest limits that keep every question on a 360×640 phone). Four distinct, non-blank options;
@@ -163,7 +163,8 @@ uses Node's standard library only.
 **What the build checks (designer's call):** every per-question rule above, including an unknown
 field (an error, so a typo such as `"refrences"` cannot pass silently); unique ids across files;
 unique topic ids across files; every topic of a question existing in the same file; every file
-name being a subject and every subject having a file; `place` being a stop id or `general`;
+name being a subject and every subject having a file; `place` being a city of the pool or
+`general`;
 the `curriculum` area and block, and their agreement with the subject; the Spanish marks (see
 *Marking the language on screen*). It gets `APN.SUBJECTS` and the stop ids by requiring
 `js/data-level-1.js`, and the curriculum lists from `scripts/curriculum.js`, so each list lives in

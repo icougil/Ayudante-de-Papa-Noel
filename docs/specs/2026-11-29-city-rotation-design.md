@@ -219,9 +219,9 @@ exactly as today (same six stops, now in ring order), so nothing changes on scre
   line lists the pool; the file table says the pool and the ring.
 - `BACKLOG.md`: the *Rotate the cities* item is done with this change (delete it); the "Grow the
   question bank" item gains the four new city pools at 0, which the job fills until each activates.
-- `CHANGELOG.md`: the rotation itself gets no line, because nothing changes on screen while only
-  six cities are eligible; each new city gets its line ("New city: Valencia") in the question-batch
-  pull request that lifts it to 6 questions, which is the change a player notices.
+- `CHANGELOG.md`: one line when the rotation lands (the trip draws its 6 cities from a pool of 10
+  and follows a route), and one per city ("New city: Valencia") in the question-batch pull request
+  that lifts it to 6 questions, which is the change a player notices.
 - `docs/specs/2026-11-18-question-bank-design.md`: the `place` rule says "a city of the pool".
 - `.claude/skills/write-question-batch/SKILL.md`: "each of the six cities" becomes "each city of
   the pool"; step 2 gains the activation exception (2 per activating city, 8 of 10 at most, and

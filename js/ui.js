@@ -11,7 +11,7 @@
   const PROPS = ['🌲', '🌲', '🎄', '🏠', '🏡', '⛄', '🌲'];
 
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-  const level = APN.LEVELS[0];
+  const level = APN.LEVELS[0]; // the pool of cities; each game draws a route from it
 
   const el = {
     screens: ['screen-start', 'screen-trip', 'screen-result'].map($),
@@ -36,6 +36,7 @@
   //               | 'notice' (success message) | 'miss' (wrong answer, waiting for "Seguir")
   let phase = 'idle';
   let state = null; // game state (game-logic)
+  let route = null; // the six stops of this trip (game-logic pickRoute)
   let leg = 0; // index of the city Santa is flying to
   let question = null; // this leg's question (options already shuffled)
   let x = 0; // how much near scenery has scrolled by
@@ -84,54 +85,11 @@
     '<rect x="18" y="52" width="14" height="14" fill="#ffe08a"/>' +
     '<rect x="44" y="56" width="14" height="24" fill="#5a3d1e"/></svg>';
 
-  const WINDOW_COLOR = '#ffe08a';
-  const LANDMARKS = {
-    barcelona:
-      '<path d="M8 120V62l6-40 6 40v58zM27 120V46l7-44 7 44v74zM59 120V46l7-44 7 44v74zM80 120V62l6-40 6 40v58z" fill="#c9a66b"/>' +
-      '<rect x="38" y="72" width="24" height="48" fill="#b08a52"/>' +
-      '<path d="M44 120V98a6 6 0 0 1 12 0v22z" fill="#5a3d1e"/>' +
-      '<circle cx="34" cy="60" r="2.5" fill="' + WINDOW_COLOR + '"/><circle cx="66" cy="60" r="2.5" fill="' + WINDOW_COLOR + '"/>' +
-      '<circle cx="50" cy="84" r="4" fill="' + WINDOW_COLOR + '"/>',
-    zaragoza:
-      '<path d="M4 120V40l5-12 5 12v80zM26 120V34l5-12 5 12v86zM64 120V34l5-12 5 12v86zM86 120V40l5-12 5 12v80z" fill="#c98f5f"/>' +
-      '<rect x="6" y="80" width="88" height="40" fill="#d9a777"/>' +
-      '<path d="M34 80a16 16 0 0 1 32 0z" fill="#4f8f8a"/><rect x="48" y="56" width="4" height="10" fill="#4f8f8a"/>' +
-      '<path d="M14 80a6 6 0 0 1 12 0zM74 80a6 6 0 0 1 12 0z" fill="#4f8f8a"/>' +
-      '<rect x="18" y="94" width="8" height="12" fill="' + WINDOW_COLOR + '"/><rect x="46" y="94" width="8" height="26" fill="#5a3d1e"/>' +
-      '<rect x="74" y="94" width="8" height="12" fill="' + WINDOW_COLOR + '"/>',
-    madrid:
-      '<rect x="4" y="62" width="92" height="58" fill="#d8cdbb"/>' +
-      '<rect x="32" y="48" width="36" height="16" fill="#c7bba6"/>' +
-      '<path d="M32 48 50 38l18 10z" fill="#b8ab94"/>' +
-      '<rect x="2" y="58" width="96" height="6" fill="#b8ab94"/>' +
-      '<path d="M38 120V90a12 12 0 0 1 24 0v30zM12 120V98a8 8 0 0 1 16 0v22zM72 120V98a8 8 0 0 1 16 0v22z" fill="#27365a"/>',
-    sevilla:
-      '<rect x="36" y="40" width="28" height="80" fill="#d9a066"/>' +
-      '<rect x="41" y="24" width="18" height="16" fill="#e3b27c"/>' +
-      '<rect x="45" y="12" width="10" height="12" fill="#e3b27c"/>' +
-      '<path d="M44 12 50 2l6 10z" fill="#8a6a3a"/>' +
-      '<rect x="34" y="38" width="32" height="4" fill="#b98250"/>' +
-      '<rect x="46" y="50" width="8" height="10" fill="' + WINDOW_COLOR + '"/><rect x="46" y="70" width="8" height="10" fill="' + WINDOW_COLOR + '"/>' +
-      '<rect x="46" y="90" width="8" height="10" fill="' + WINDOW_COLOR + '"/><rect x="46" y="28" width="8" height="8" fill="#27365a"/>',
-    santiago:
-      '<path d="M10 120V34h22v86zM68 120V34h22v86z" fill="#b9b3a0"/>' +
-      '<path d="M10 34 21 6l11 28zM68 34 79 6l11 28z" fill="#9c957f"/>' +
-      '<path d="M32 120V56h36v64z" fill="#c9c3b0"/><path d="M32 56 50 28l18 28z" fill="#aaa38d"/>' +
-      '<path d="M43 120V96a7 7 0 0 1 14 0v24z" fill="#5a3d1e"/>' +
-      '<circle cx="50" cy="70" r="6" fill="' + WINDOW_COLOR + '"/>' +
-      '<rect x="17" y="50" width="8" height="12" fill="' + WINDOW_COLOR + '"/><rect x="75" y="50" width="8" height="12" fill="' + WINDOW_COLOR + '"/>',
-    bilbao:
-      '<path d="M2 120V92q12-34 30-14 6-40 26-22 8-24 22-6 12 6 18 30v40z" fill="#c8d0d8"/>' +
-      '<path d="M32 78q8 14 4 42H20zM58 56q12 26 6 64H48zM80 50q8 30 2 70H70z" fill="#a9b4c0"/>' +
-      '<path d="M2 120V100h96v20z" fill="#8d99a8"/>' +
-      '<rect x="10" y="106" width="16" height="6" fill="' + WINDOW_COLOR + '"/><rect x="40" y="106" width="16" height="6" fill="' + WINDOW_COLOR + '"/>',
-  };
-
   function cityHTML(stop) {
     return (
       '<div class="city-house">' + HOUSE_SVG + '</div>' +
       '<div class="city-landmark"><svg viewBox="0 0 100 120" xmlns="http://www.w3.org/2000/svg">' +
-      LANDMARKS[stop.id] + '</svg></div>' +
+      stop.art + '</svg></div>' +
       '<div class="city-sign"><span></span></div>'
     );
   }
@@ -196,7 +154,8 @@
   function startGame() {
     // Options are shuffled when the game is created, so the logic and the screen share one order.
     const seenIds = APN.loadSeen(storage(), APN.QUESTIONS);
-    const picked = APN.pickQuestions(level, APN.QUESTIONS, AGE, Math.random, seenIds);
+    route = APN.pickRoute(level, APN.QUESTIONS, AGE, Math.random);
+    const picked = APN.pickQuestions(route, APN.QUESTIONS, AGE, Math.random, seenIds);
     state = APN.createGame(picked.map((q) => APN.shuffleOptions(q, Math.random)));
     leg = 0;
     turboNext = false;
@@ -219,7 +178,7 @@
   }
 
   function startLeg() {
-    const stop = level.stops[leg];
+    const stop = route.stops[leg];
     const seconds = turboNext ? APN.TURBO_FLIGHT_SECONDS : APN.FLIGHT_SECONDS;
     speed = DISTANCE / seconds;
     cityX = x + sceneWidth * SANTA_X + DISTANCE;
@@ -249,8 +208,8 @@
     el.express.textContent = '⚡ ' + state.express;
     el.city.textContent = APN.t('city', {
       n: leg + 1,
-      total: level.stops.length,
-      name: level.stops[leg].name,
+      total: route.stops.length,
+      name: route.stops[leg].name,
     });
   }
 
@@ -441,7 +400,7 @@
         el.santa.classList.add('circling');
         notify([[
           'notice-waiting',
-          APN.t('waiting', { city: level.stops[leg].name }),
+          APN.t('waiting', { city: route.stops[leg].name }),
         ]]);
       }
     } else if (phase === 'boosting') {

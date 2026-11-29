@@ -2,6 +2,7 @@
 const { test, expect } = require('@playwright/test');
 const {
   openGame, startGame, answer, waitForArrival, startGameWithClock, playGame, playWithClock,
+  ADVANCE_MS,
 } = require('./helpers');
 
 test.describe('on a small phone (360x640)', () => {
@@ -96,6 +97,21 @@ test.describe('on a small laptop window (900x645)', () => {
 });
 
 const SIX_RIGHT = [true, true, true, true, true, true];
+
+test('a trip visits six different cities and the scoreboard names each one', async ({ page }) => {
+  await startGameWithClock(page);
+
+  const names = [];
+  for (let city = 1; city <= 6; city++) {
+    const text = await page.locator('#scoreboard-city').textContent();
+    expect(text).toContain(`Ciudad ${city}/6: `);
+    names.push(text.split(': ')[1].trim());
+    await answer(page, true);
+    if (city < 6) await page.clock.runFor(ADVANCE_MS);
+  }
+
+  expect(new Set(names).size).toBe(6);
+});
 
 test('a game with six express deliveries ends with five stars and no script errors', async ({ page }) => {
   const errors = [];

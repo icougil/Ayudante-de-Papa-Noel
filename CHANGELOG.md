@@ -6,6 +6,12 @@ the commit history has every detail, and each design has its own file in `docs/s
 
 Work that is not done yet lives in `BACKLOG.md`.
 
+## 2026-11-29
+
+- A trip draws its 6 cities from a pool of 10 and follows a route around the map, with Barcelona
+  always the first stop. Valencia, Granada, Tenerife and A Coruña join the pool with their
+  landmark drawings; each one enters the trips when its questions reach 6.
+
 ## 2026-11-28
 
 - The screens can be read in Spanish or Catalan: the CA / ES switch sits next to the sound one on

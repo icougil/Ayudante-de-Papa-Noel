@@ -6,15 +6,35 @@ require('../js/game-logic.js');
 
 const level = APN.LEVELS[0];
 const stopIds = level.stops.map((s) => s.id);
+const PLACE_SUBJECTS = ['geography', 'history', 'sports', 'culture'];
+const questionsAt = (id) => APN.QUESTIONS.filter((q) => q.place === id);
+// A city takes part in a trip once it has enough questions; below that it waits in the pool.
+const eligibleIds = stopIds.filter((id) => questionsAt(id).length >= APN.MIN_CITY_QUESTIONS);
 
-test('level 1 has the 6 stops in order', () => {
+test('the level lists the pool in ring order', () => {
   assert.equal(level.id, 1);
   assert.equal(level.name, 'España');
-  assert.deepEqual(stopIds, ['barcelona', 'zaragoza', 'madrid', 'sevilla', 'santiago', 'bilbao']);
+  assert.ok(level.stops.length >= 6);
+  assert.deepEqual(stopIds, level.ring);
+  assert.equal(stopIds[0], 'barcelona');
+  assert.equal(stopIds[stopIds.length - 1], 'tenerife');
+  assert.equal(new Set(level.ring).size, level.ring.length);
+  for (const s of level.stops) assert.ok(s.name.length > 0, s.id);
+});
+
+test('every stop of the pool has its art and its landmark', () => {
   for (const s of level.stops) {
-    assert.ok(s.name.length > 0);
-    assert.ok(s.landmark.length > 0);
+    assert.ok(s.landmark.trim().length > 0, s.id);
+    assert.ok(s.art.includes('<path') || s.art.includes('<rect'), s.id);
   }
+});
+
+test('Barcelona, always the first stop, has at least six questions', () => {
+  assert.ok(questionsAt('barcelona').length >= APN.MIN_CITY_QUESTIONS);
+});
+
+test('the bank feeds at least six cities', () => {
+  assert.ok(eligibleIds.length >= 6, `only ${eligibleIds.length} cities can be visited`);
 });
 
 test('question ids are unique', () => {
@@ -64,23 +84,21 @@ test('every place is a stop of the level or general', () => {
   }
 });
 
-test('every stop has at least 3 questions and there are at least 12 general ones', () => {
-  for (const id of stopIds) {
-    const aboutPlace = APN.QUESTIONS.filter((q) => q.place === id);
-    assert.ok(aboutPlace.length >= 3, id);
-    assert.ok(new Set(aboutPlace.map((q) => q.subject)).size >= 2, `${id} subjects`);
-    assert.ok(
-      aboutPlace.every((q) => ['geography', 'history', 'sports', 'culture'].includes(q.subject)),
-      id
-    );
+test('every city a trip can visit has two subjects, difficulties 1 and 2 and place subjects', () => {
+  for (const id of eligibleIds) {
+    const about = questionsAt(id);
+    assert.ok(new Set(about.map((q) => q.subject)).size >= 2, `${id} subjects`);
+    assert.ok(about.some((q) => q.difficulty === 1), `${id} difficulty 1`);
+    assert.ok(about.some((q) => q.difficulty === 2), `${id} difficulty 2`);
+    assert.ok(about.every((q) => PLACE_SUBJECTS.includes(q.subject)), id);
   }
   const general = APN.QUESTIONS.filter((q) => q.place === 'general');
   assert.ok(general.length >= 12);
 });
 
-test('every stop has at least 3 non-Catalan questions and there are at least 9 non-Catalan general ones', () => {
+test('every city a trip can visit has at least 3 non-Catalan questions, and general has 9', () => {
   const notCatalan = APN.QUESTIONS.filter((q) => q.lang !== 'ca');
-  for (const id of stopIds) {
+  for (const id of eligibleIds) {
     assert.ok(notCatalan.filter((q) => q.place === id).length >= 3, id);
   }
   assert.ok(notCatalan.filter((q) => q.place === 'general').length >= 9);

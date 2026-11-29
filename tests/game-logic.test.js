@@ -6,7 +6,13 @@ const APN = require('../js/game-logic.js');
 
 const level = APN.LEVELS[0];
 const bank = APN.QUESTIONS;
-const stopIds = level.stops.map((s) => s.id);
+// The picker takes a route, not the whole pool: six stops, as a game always has.
+const routeIds = ['barcelona', 'zaragoza', 'madrid', 'sevilla', 'santiago', 'bilbao'];
+const route = {
+  ...level,
+  stops: routeIds.map((id) => level.stops.find((stop) => stop.id === id)),
+};
+const stopIds = routeIds;
 const NOT_ENOUGH_MESSAGE = 'Not enough questions for this level and age';
 
 // Deterministic rng: returns the given values in order, then repeats the last one.
@@ -16,7 +22,7 @@ function rngOf(...values) {
 }
 
 function sampleQuestions() {
-  return APN.pickQuestions(level, bank, 11, rngOf(0.1));
+  return APN.pickQuestions(route, bank, 11, rngOf(0.1));
 }
 
 function answerRight(state, beforeArrival = true) {
@@ -37,13 +43,13 @@ function play(rightAnswers, expressAnswers = rightAnswers) {
 }
 
 test('pickQuestions returns 6, one per stop, alternating place and general', () => {
-  const placeFirst = APN.pickQuestions(level, bank, 11, rngOf(0.1));
+  const placeFirst = APN.pickQuestions(route, bank, 11, rngOf(0.1));
   assert.equal(placeFirst.length, 6);
   assert.deepEqual(
     placeFirst.map((q) => q.place),
     ['barcelona', 'general', 'madrid', 'general', 'santiago', 'general']
   );
-  const generalFirst = APN.pickQuestions(level, bank, 11, rngOf(0.9));
+  const generalFirst = APN.pickQuestions(route, bank, 11, rngOf(0.9));
   assert.deepEqual(
     generalFirst.map((q) => q.place),
     ['general', 'zaragoza', 'general', 'sevilla', 'general', 'bilbao']
@@ -52,7 +58,7 @@ test('pickQuestions returns 6, one per stop, alternating place and general', () 
 
 test('pickQuestions never repeats a question', () => {
   for (let i = 0; i < 200; i++) {
-    const ids = APN.pickQuestions(level, bank, 11, Math.random).map((q) => q.id);
+    const ids = APN.pickQuestions(route, bank, 11, Math.random).map((q) => q.id);
     assert.equal(new Set(ids).size, 6);
   }
 });
@@ -64,20 +70,20 @@ const generalIds = idsAt('general');
 const allIds = bank.map((q) => q.id);
 
 test('pickQuestions without seenIds behaves as with an empty list', () => {
-  const without = APN.pickQuestions(level, bank, 11, rngOf(0.1, 0.3, 0.6)).map((q) => q.id);
-  const withEmpty = APN.pickQuestions(level, bank, 11, rngOf(0.1, 0.3, 0.6), []).map((q) => q.id);
+  const without = APN.pickQuestions(route, bank, 11, rngOf(0.1, 0.3, 0.6)).map((q) => q.id);
+  const withEmpty = APN.pickQuestions(route, bank, 11, rngOf(0.1, 0.3, 0.6), []).map((q) => q.id);
   assert.deepEqual(withEmpty, without);
 });
 
 test('pickQuestions prefers an unseen question of the city', () => {
   const city = idsAt(stopIds[0]);
-  const picked = APN.pickQuestions(level, bank, 11, rngOf(0.1), city.slice(0, -1));
+  const picked = APN.pickQuestions(route, bank, 11, rngOf(0.1), city.slice(0, -1));
   assert.equal(picked[0].id, city[city.length - 1]);
 });
 
 test('pickQuestions takes an unseen general question at a place stop when the city has none unseen', () => {
   const city = idsAt(stopIds[0]);
-  const picked = APN.pickQuestions(level, bank, 11, rngOf(0.1), city);
+  const picked = APN.pickQuestions(route, bank, 11, rngOf(0.1), city);
   assert.equal(picked[0].place, 'general');
   assert.ok(!city.includes(picked[0].id));
 });
@@ -85,12 +91,12 @@ test('pickQuestions takes an unseen general question at a place stop when the ci
 test('pickQuestions repeats the least recently seen city question when city and general are all seen', () => {
   const city = idsAt(stopIds[0]);
   const seenOrder = [...city.slice(3), ...city.slice(0, 3)];
-  const picked = APN.pickQuestions(level, bank, 11, rngOf(0.1), [...generalIds, ...seenOrder]);
+  const picked = APN.pickQuestions(route, bank, 11, rngOf(0.1), [...generalIds, ...seenOrder]);
   assert.equal(picked[0].id, seenOrder[0]);
 });
 
 test("pickQuestions never uses another city's question", () => {
-  const picked = APN.pickQuestions(level, bank, 11, rngOf(0.1), allIds);
+  const picked = APN.pickQuestions(route, bank, 11, rngOf(0.1), allIds);
   picked.forEach((q, i) => assert.equal(q.place, i % 2 === 0 ? stopIds[i] : 'general'));
 });
 
@@ -106,7 +112,7 @@ test('pickQuestions keeps at most two Catalan questions even when the only unsee
     fake('g2', 'general', 'es'),
     fake('g3', 'general', 'es'),
   ];
-  const picked = APN.pickQuestions(level, synthetic, 11, rngOf(0.1), ['B', 'g1', 'g2', 'g3']);
+  const picked = APN.pickQuestions(route, synthetic, 11, rngOf(0.1), ['B', 'g1', 'g2', 'g3']);
   assert.equal(picked[4].id, 'B');
 });
 
@@ -118,13 +124,13 @@ test('pickQuestions does not borrow a general question that a later general stop
     fake('g1', 'general'), fake('g2', 'general'), fake('g3', 'general'),
   ];
   let picked;
-  assert.doesNotThrow(() => { picked = APN.pickQuestions(level, synthetic, 11, rngOf(0.1), ['c0']); });
+  assert.doesNotThrow(() => { picked = APN.pickQuestions(route, synthetic, 11, rngOf(0.1), ['c0']); });
   assert.deepEqual(picked.map((q) => q.id).filter((id, i) => i % 2 === 0), ['c0', 'c2', 'c4']);
 });
 
 test('pickQuestions picks the least recently seen general question when all are seen', () => {
   const seen = [...allIds].reverse();
-  const picked = APN.pickQuestions(level, bank, 11, rngOf(0.1), seen);
+  const picked = APN.pickQuestions(route, bank, 11, rngOf(0.1), seen);
   const sharesTopic = (q) => (q.topics || []).some((t) => (picked[0].topics || []).includes(t));
   const expected = seen.find((id) => {
     const q = bank.find((b) => b.id === id);
@@ -134,20 +140,20 @@ test('pickQuestions picks the least recently seen general question when all are 
 });
 
 test('pickQuestions still returns six questions when every question was seen', () => {
-  assert.equal(APN.pickQuestions(level, bank, 11, rngOf(0.1), allIds).length, 6);
+  assert.equal(APN.pickQuestions(route, bank, 11, rngOf(0.1), allIds).length, 6);
 });
 
 test('pickQuestions filters by age', () => {
-  assert.throws(() => APN.pickQuestions(level, bank, 8, Math.random), { message: NOT_ENOUGH_MESSAGE });
+  assert.throws(() => APN.pickQuestions(route, bank, 8, Math.random), { message: NOT_ENOUGH_MESSAGE });
 });
 
 test('pickQuestions throws when questions are missing', () => {
-  assert.throws(() => APN.pickQuestions(level, [], 11, Math.random), { message: NOT_ENOUGH_MESSAGE });
+  assert.throws(() => APN.pickQuestions(route, [], 11, Math.random), { message: NOT_ENOUGH_MESSAGE });
 });
 
 test('pickQuestions does not modify the bank', () => {
   const before = bank.map((q) => q.id);
-  APN.pickQuestions(level, bank, 11, Math.random);
+  APN.pickQuestions(route, bank, 11, Math.random);
   assert.deepEqual(bank.map((q) => q.id), before);
 });
 
@@ -313,6 +319,114 @@ function spreadBank(count, describe) {
   return bank;
 }
 
+// ---- the route: six cities drawn from the pool ----
+
+const TEN_CITIES = ['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j'];
+
+function tenCityLevel() {
+  return {
+    id: 1,
+    name: 'España',
+    stops: TEN_CITIES.map((id) => ({ id, name: id })),
+    ring: TEN_CITIES,
+  };
+}
+
+// `perCity` maps a city id to how many questions its pool holds.
+function cityBank(perCity) {
+  const template = bank[0];
+  return Object.entries(perCity).flatMap(([place, count]) =>
+    Array.from({ length: count }, (_, j) => ({
+      ...template,
+      id: `${place}-${j}`,
+      place,
+      lang: 'es',
+      subject: 'geography',
+      topics: [],
+      difficulty: 1,
+      minAge: 10,
+      maxAge: 12,
+    })),
+  );
+}
+
+const sixEach = () => cityBank(Object.fromEntries(TEN_CITIES.map((id) => [id, 6])));
+
+test('pickRoute returns six different stops, the first one first in the ring', () => {
+  for (let seed = 1; seed <= 200; seed++) {
+    const picked = APN.pickRoute(tenCityLevel(), sixEach(), 11, seededRng(seed));
+    assert.equal(picked.id, 1);
+    assert.equal(picked.name, 'España');
+    assert.equal(picked.stops.length, 6);
+    assert.equal(picked.stops[0].id, 'a');
+    assert.equal(new Set(picked.stops.map((s) => s.id)).size, 6);
+  }
+});
+
+test('pickRoute keeps the stops in ring order', () => {
+  for (let seed = 1; seed <= 200; seed++) {
+    const ids = APN.pickRoute(tenCityLevel(), sixEach(), 11, seededRng(seed)).stops.map((s) => s.id);
+    assert.deepEqual(ids, TEN_CITIES.filter((id) => ids.includes(id)));
+  }
+});
+
+test('pickRoute never draws a city with fewer than six questions', () => {
+  const bankWithThinCities = cityBank({ a: 6, b: 6, c: 6, d: 6, e: 6, f: 6, g: 5, h: 5, i: 0, j: 0 });
+  for (let seed = 1; seed <= 200; seed++) {
+    const ids = APN
+      .pickRoute(tenCityLevel(), bankWithThinCities, 11, seededRng(seed))
+      .stops.map((s) => s.id);
+    assert.ok(ids.every((id) => ['a', 'b', 'c', 'd', 'e', 'f'].includes(id)), ids.join(','));
+    assert.equal(ids[0], 'a');
+  }
+});
+
+test('pickRoute draws a city as soon as it has six questions', () => {
+  const nearly = cityBank({ a: 6, b: 6, c: 6, d: 6, e: 6, f: 6, g: 6, h: 5, i: 0, j: 0 });
+  const drawn = new Set();
+  for (let seed = 1; seed <= 200; seed++) {
+    for (const stop of APN.pickRoute(tenCityLevel(), nearly, 11, seededRng(seed)).stops) {
+      drawn.add(stop.id);
+    }
+  }
+  assert.ok(drawn.has('g'));
+  assert.ok(!drawn.has('h'));
+});
+
+test('pickRoute gives different routes as the rng varies', () => {
+  const routes = new Set();
+  for (let seed = 1; seed <= 20; seed++) {
+    routes.add(
+      APN.pickRoute(tenCityLevel(), sixEach(), 11, seededRng(seed)).stops.map((s) => s.id).join(','),
+    );
+  }
+  assert.ok(routes.size >= 3, `${routes.size} different routes`);
+});
+
+test('pickRoute is deterministic for the same rng values', () => {
+  const first = APN.pickRoute(tenCityLevel(), sixEach(), 11, seededRng(7));
+  const second = APN.pickRoute(tenCityLevel(), sixEach(), 11, seededRng(7));
+  assert.deepEqual(first, second);
+});
+
+test('pickRoute counts only the questions of the age being played', () => {
+  const otherAges = sixEach().map((q) => ({ ...q, minAge: 13, maxAge: 14 }));
+  assert.throws(() => APN.pickRoute(tenCityLevel(), otherAges, 11, seededRng(1)), {
+    message: 'Not enough cities for a trip',
+  });
+});
+
+test('pickRoute throws when fewer than six cities can be visited', () => {
+  const thin = cityBank({ a: 6, b: 6, c: 6, d: 6, e: 6, f: 5 });
+  assert.throws(() => APN.pickRoute(tenCityLevel(), thin, 11, seededRng(1)), {
+    message: 'Not enough cities for a trip',
+  });
+  const shortLevel = { ...tenCityLevel(), stops: tenCityLevel().stops.slice(0, 5) };
+  assert.throws(() => APN.pickRoute(shortLevel, sixEach(), 11, seededRng(1)), {
+    message: 'Not enough cities for a trip',
+  });
+});
+
 const mixedBank = spreadBank(60, (j) => ({
   lang: j % 5 === 0 ? 'es' : 'ca',
   subject: `s${j % 6}`,
@@ -321,7 +435,7 @@ const mixedBank = spreadBank(60, (j) => ({
 
 function gamesOver(bank, seeds = 200) {
   return Array.from({ length: seeds }, (_, seed) =>
-    APN.pickQuestions(level, bank, 11, seededRng(seed + 1)),
+    APN.pickQuestions(route, bank, 11, seededRng(seed + 1)),
   );
 }
 

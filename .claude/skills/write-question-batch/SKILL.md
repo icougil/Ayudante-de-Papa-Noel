@@ -32,6 +32,13 @@ first. The design of this job is `docs/specs/2026-11-24-question-batch-job-desig
 - Choose the **blocks before the pools**. Sort the blocks by `have`: every block with 0 first,
   then 1, then 2, then the rest. A block with 0 questions must be filled before any question goes
   to a block with 3 or more.
+- **Activating cities come first.** A city of the pool with fewer than 6 questions (the pool is
+  `APN.LEVELS[0].stops`, 10 cities; `npm run pools` shows each count) is not in any trip yet. Give
+  each activating city at most 2 of the 10 questions, and all of them at most 8 in total; the other
+  2 follow the block-first choice, so the block floors keep moving. An activating city's geography
+  and history questions may use `medi/societats-i-territoris` even while it is over 9, but only
+  until the city reaches 6, and its 6 questions must cover geography, history, sports and culture
+  (the skill's usual "fill its missing subjects first").
 - Do not add a question to a `high` block (more than 9) while any block is below 3. If a pool's
   only fitting block is high, skip that pool in this batch. This is what stops the block that
   already has the most from growing.
@@ -139,7 +146,9 @@ opening a pull request and say what failed.
 
 - Branch `question-batch/YYYY-MM-DD` (today's date). One commit, "Add 10 questions: <pools>", also
   the PR title. Push the branch and open the PR with `gh pr create --base main`. Only
-  `questions/*.json` and `js/questions.js` change.
+  `questions/*.json` and `js/questions.js` change, plus `CHANGELOG.md` when a city reaches 6
+  questions: that batch adds its line ("New city: Valencia"), because from then on the player can
+  land there.
 - Commit messages and the PR are in English and never contain the owner's name; write "the owner".
   They never contain a Claude session link (`claude.ai/code/session_…`) or a `Claude-Session:` line: the
   repository is public.
@@ -160,7 +169,8 @@ opening a pull request and say what failed.
 - Write a question without the `curriculum` field from `docs/curriculum/cicle-superior.md`.
 - Include more than one question from the document's amber list in a batch, or include one without
   saying in the PR that it is the review/general-culture question.
-- Touch any file other than `questions/*.json` and `js/questions.js`. A batch never edits a test: if
+- Touch any file other than `questions/*.json` and `js/questions.js`, plus `CHANGELOG.md` when a
+  city reaches 6 questions. A batch never edits a test: if
   a new question makes `npm test` fail for a reason other than the question itself being invalid,
   stop without opening a pull request and say which test failed, so the owner can fix the test first.
 - Merge, push to `main`, or change these rules.

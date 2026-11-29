@@ -32,7 +32,9 @@ Spanish, Catalan and English.
 - A wrong answer loses the gift to a mishap (a snowstorm, a reindeer with a cold, a gift falling
   off the sleigh) and shows the right answer with a short explanation.
 - Three right answers in a row turn on turbo: the next flight is faster.
-- A level has 6 cities. Delivering 3 gifts passes it; 3, 4, 5 or 6 gifts earn 1, 2, 3 or 4 stars.
+- A trip has 6 cities, drawn from a pool of 10: Barcelona is always the first stop, and the rest
+  follow a fixed geographic order, so a route makes sense on a map. Delivering 3 gifts passes it;
+  3, 4, 5 or 6 gifts earn 1, 2, 3 or 4 stars.
   The fifth star needs all 6 gifts delivered as express deliveries.
 - The game has music and sound effects. The 🔊 button switches them off: in the top-right
   corner of the cover and the result screen, and at the right end of the scoreboard during the
@@ -42,7 +44,10 @@ Spanish, Catalan and English.
   and the result, switches the language; a browser in Catalan starts in Catalan and the choice is
   remembered. The questions keep their own language (see "The interface language").
 
-Level 1 is Spain: Barcelona, Zaragoza, Madrid, Sevilla, Santiago de Compostela and Bilbao.
+Level 1 is Spain, with a pool of 10 cities: Barcelona, Zaragoza, Bilbao, A Coruña, Santiago de
+Compostela, Madrid, Sevilla, Granada, Valencia and Tenerife. A trip takes 6 of them. A city joins
+the trips once it has 6 questions; until then it waits in the pool, and the question batches fill
+it.
 
 ## Run it
 
@@ -113,7 +118,7 @@ so the memory only works when the game is served over http(s).
 |---|---|
 | `index.html` | The three screens: start, trip and result |
 | `css/styles.css` | All the styles and animations |
-| `js/data-level-1.js` | Level 1: the subjects and the cities on the route |
+| `js/data-level-1.js` | Level 1: the subjects, the pool of cities with their landmark art, and the ring their routes follow |
 | `questions/` | The question bank, one JSON file per subject: its topics and its questions |
 | `js/questions.js` | The questions and topics the game loads. Generated, do not edit |
 | `scripts/build-questions.js` | Checks `questions/*.json` and generates `js/questions.js` |
@@ -162,7 +167,7 @@ existing question and change its fields, in this order:
 | `topics` | 1 to 3 different topic ids from the `topics` list of the same file |
 | `curriculum` | The cicle superior area and block the fact applies, e.g. `{"area":"medi","block":"societats-i-territoris"}`. The ids are in `docs/curriculum/cicle-superior.md` |
 | `difficulty` | 1 (direct recall of one cicle superior saber), 2 (applies or relates two sabers), 3 (two steps, a less obvious application, or a justification) |
-| `place` | The id of a city on the route, or `general`. A city only for geography, history, sports and culture |
+| `place` | The id of a city of the pool, or `general`. A city only for geography, history, sports and culture |
 | `minAge` | 10 |
 | `maxAge` | 12 |
 | `prompt` | The question, 90 characters at most |
@@ -202,7 +207,7 @@ place gives itself away.
 ## Question batches
 
 A Claude routine called `question-batch` runs about every 3 days. It writes 10 new questions for the
-pools with the fewest (each of the six cities, and the general maths, science, language, english,
+pools with the fewest (each of the 10 cities, and the general maths, science, language, english,
 catalan and citizenship), checks them, and opens a pull request that lists only the new questions
 with their curriculum anchor (area and block), answer, explanation, reference and any doubts. It
 also runs `npm run curriculum`, starts with the blocks that have 0 questions, does not add to a
@@ -213,6 +218,10 @@ does nothing while a `question-batch/` pull request is still open, so batches ne
 minimums are 15 questions in every pool and 3 in every curriculum block; the routine does not stop
 there, it keeps adding to the pools and blocks with the fewest. `npm run pools` shows where each pool
 stands, and `npm run curriculum` shows the block counts and how many are missing to the floor of 3.
+A city with fewer than 6 questions is **activating**: it takes part in no trip yet, and each batch
+gives it up to 2 questions (at most 8 of the 10) before the block-first choice, with its geography
+and history allowed into `medi/societats` even while that block is over 9. The batch that takes a
+city to 6 adds its line to `CHANGELOG.md`.
 
 Its instructions are `.claude/skills/write-question-batch/SKILL.md`, so changing how it writes is
 a pull request. To run it now, use "Run now" on the routine at claude.ai, or ask Claude Code to use
