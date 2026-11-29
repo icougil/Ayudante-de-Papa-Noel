@@ -15,8 +15,9 @@ and why it landed.
   scheduled job that adds 10 questions every 3 days as a pull request; the first batch is merged,
   see `docs/specs/2026-11-24-question-batch-job-design.md`). Still to do: the rest of part 3
   (remembering the player); see `docs/specs/2026-11-18-question-bank-design.md`. Minimums for the
-  job: 15 questions in every pool (each of the six cities and each general subject: maths, science,
-  language, english, catalan, citizenship), and 3 in every curriculum block (`npm run curriculum`).
+  job: 15 questions in every pool (each of the 10 cities of the pool and each general subject:
+  maths, science, language, english, catalan, citizenship), and 3 in every curriculum block
+  (`npm run curriculum`).
   The job does not stop when they are met: it keeps adding to the pools and blocks with the fewest.
   Fill the pools and blocks furthest below first; the skill has the balance rules. Every city now
   has all four subjects; keep adding difficulty 2 and 3, which city pools still have few of.
@@ -28,7 +29,7 @@ and why it landed.
 - [ ] **Ask general questions about Catalonia, not only at the Barcelona stop.** The players are
   in Catalonia (cicle superior), yet Catalan places, history and traditions only come up at the
   Barcelona stop, plus the Catalan-language questions. Geography,
-  history and culture questions are always tied to one of the 6 cities, and the picker's general
+  history and culture questions are always tied to a city of the pool, and the picker's general
   turns only draw maths, science, language, english, catalan and citizenship (see *The picker* in
   `docs/specs/2026-11-18-question-bank-design.md`). Wanted: questions about Catalonia (e.g.
   Montserrat, the Pyrenees, the Ebre delta, castells, Sant Jordi, caga tió) that can come up on a
@@ -38,34 +39,16 @@ and why it landed.
 
 ## Cities
 
-- [ ] **Rotate the cities: a pool of about 10, 6 per trip.** Agreed with the owner on 2026-11-24
-  instead of adding a 7th stop. A 7th stop was turned down because the stars are built around 6
-  (3 gifts to pass, 6 express for the fifth star), it makes the game about 15% longer, and
-  "longer games" is an anti-goal in `docs/specs/2026-11-16-five-stars-design.md`. A trip keeps
-  6 stops, the "Ciudad N/6" scoreboard and the stars. Each game takes its stops from a larger
-  pool, so repeat players see new places. Wait until the 6 current city pools reach about 10
-  questions each (they are at 9). Before that, rotating would only spread the repeats
-  around. The test fix that used to block this is done.
-  Proposed, to settle in the design step:
-  - Pool: the 6 current cities plus Valencia (Ciudad de las Artes y las Ciencias), Granada
-    (Alhambra), Tenerife (El Teide; chosen by the owner over Palma for its volcanic geography
-    and the Teide national park) and, last and optional, A Coruña (Torre de Hércules, a Roman
-    lighthouse and World Heritage site; chosen by the owner over Málaga, which would have been
-    the third city in Andalusia; it is the second city in Galicia, about 70 km from Santiago,
-    so the two can share a route). The stop is
-    named `Tenerife`, not `Santa Cruz de Tenerife`: its questions cover the whole island, and a
-    long name risks the narrow-screen scoreboard wrap noted below.
-  - Route: Barcelona is always first. The other 5 are drawn at random and sorted by a fixed
-    ring order around the peninsula (Barcelona, Zaragoza, Bilbao, A Coruña, Santiago, Madrid,
-    Sevilla, Granada, Valencia, Tenerife), so every route makes sense on a map. Tenerife is off
-    the mainland, so it is last in the ring and always the last stop when drawn. A new pure
-    `APN.pickRoute(level, rng)` feeds `pickQuestions` a route in place of the level.
-  - Each new city needs a landmark SVG in `js/ui.js` and at least 6 questions (geography,
-    history, sports and culture, difficulty 1 and 2) before it joins the pool. The question
-    build checks that minimum. The city's pull request can hold those questions, then the
-    batch job grows its pool.
-  - Order: the test fix above, then the current city pools to about 10, then the rotation code
-    with the current 6 cities (same game, ring order), then one pull request per new city.
+- [ ] **Rotate the cities: a pool of 10, 6 per trip.** Designed in
+  `docs/specs/2026-11-29-city-rotation-design.md`. A trip keeps 6 stops and draws them from a pool
+  of 10, Barcelona always first and the rest in a fixed ring around the peninsula; a city only
+  takes part once it has 6 questions, so it activates by itself when the bank reaches that. The
+  gate (each current city pool at about 10 questions) is met: they hold 11 or 12. One change
+  brings the rotation, `APN.pickRoute(level, bank, age, rng)`, the 10-city pool and the four new
+  landmark drawings: Valencia (Ciudad de las Artes y las Ciencias), Granada (Alhambra), Tenerife
+  (El Teide) and, optional, A Coruña (Torre de Hércules; the owner's pick over Málaga; about 70 km
+  from Santiago, so they can share a route). The four join inactive; the batch job fills their
+  pools and each is live as soon as it reaches 6 questions. Then this item is done.
 
 ## Loading and size
 
