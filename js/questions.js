@@ -4820,15 +4820,15 @@
       "place": "general",
       "minAge": 10,
       "maxAge": 12,
-      "prompt": "En un texto teatral, ¿cómo se llaman las indicaciones sobre gestos y movimientos?",
+      "prompt": "En un guion de teatro, la nota (ríe) indica…",
       "options": [
-        "Las acotaciones",
-        "Las estrofas",
-        "Los versos",
-        "Las rimas"
+        "Lo que hace el personaje",
+        "Lo que dice el público",
+        "El nombre del autor",
+        "El título de la obra"
       ],
       "correct": 0,
-      "explanation": "Las acotaciones son notas del autor que indican gestos, movimientos o decorado; no las dicen los personajes.",
+      "explanation": "Las acotaciones son notas del autor que dicen qué hacen los personajes o cómo es el escenario.",
       "references": [
         "https://es.wikipedia.org/wiki/Acotaci%C3%B3n"
       ]
@@ -5539,27 +5539,27 @@
       "lang": "en",
       "subject": "english",
       "topics": [
-        "literatura-ingles"
+        "comprension-lectora-ingles"
       ],
       "curriculum": {
         "area": "llengua-estrangera",
-        "block": "educacio-literaria"
+        "block": "comprensio-lectora"
       },
-      "difficulty": 1,
+      "difficulty": 2,
       "place": "general",
       "minAge": 10,
       "maxAge": 12,
-      "prompt": "In a poem, «cat» and «hat» are an example of what?",
+      "prompt": "The sign says «Open at 9». It is 8 o'clock. Is the shop open?",
       "options": [
-        "Rhyme",
-        "Title",
-        "Setting",
-        "Character"
+        "No, it opens at 9",
+        "Yes, it is open",
+        "No, it opens at 8",
+        "No, it closes at 9"
       ],
       "correct": 0,
-      "explanation": "A «rhyme» ({rima}) is when words end with the same sound, like «cat» and «hat».",
+      "explanation": "The «sign» ({cartel}) says the shop opens at 9, so at 8 it is still closed.",
       "references": [
-        "https://en.wikipedia.org/wiki/Rhyme"
+        "https://learnenglish.britishcouncil.org/skills/reading"
       ]
     },
     {

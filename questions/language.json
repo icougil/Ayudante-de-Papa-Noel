@@ -674,15 +674,15 @@
       "place": "general",
       "minAge": 10,
       "maxAge": 12,
-      "prompt": "En un texto teatral, ¿cómo se llaman las indicaciones sobre gestos y movimientos?",
+      "prompt": "En un guion de teatro, la nota (ríe) indica…",
       "options": [
-        "Las acotaciones",
-        "Las estrofas",
-        "Los versos",
-        "Las rimas"
+        "Lo que hace el personaje",
+        "Lo que dice el público",
+        "El nombre del autor",
+        "El título de la obra"
       ],
       "correct": 0,
-      "explanation": "Las acotaciones son notas del autor que indican gestos, movimientos o decorado; no las dicen los personajes.",
+      "explanation": "Las acotaciones son notas del autor que dicen qué hacen los personajes o cómo es el escenario.",
       "references": [
         "https://es.wikipedia.org/wiki/Acotaci%C3%B3n"
       ]
