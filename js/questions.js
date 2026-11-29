@@ -2365,6 +2365,62 @@
       ]
     },
     {
+      "id": "sports-es-031",
+      "lang": "es",
+      "subject": "sports",
+      "topics": [
+        "deporte-en-la-naturaleza"
+      ],
+      "curriculum": {
+        "area": "educacio-fisica",
+        "block": "interaccio-amb-l-entorn"
+      },
+      "difficulty": 1,
+      "place": "tenerife",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Haces senderismo en el bosque de Anaga, en Tenerife. ¿Qué haces con tu basura?",
+      "options": [
+        "Enterrarla",
+        "Llevarla contigo",
+        "Tirarla al barranco",
+        "Quemarla"
+      ],
+      "correct": 1,
+      "explanation": "En la naturaleza no se deja nada: llévate la basura hasta una papelera para cuidar el entorno.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Parque_rural_de_Anaga"
+      ]
+    },
+    {
+      "id": "sports-es-032",
+      "lang": "es",
+      "subject": "sports",
+      "topics": [
+        "cuerpo-y-movimiento"
+      ],
+      "curriculum": {
+        "area": "educacio-fisica",
+        "block": "resolucio-de-problemes-motrius"
+      },
+      "difficulty": 2,
+      "place": "a-coruna",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "En paddle surf en A Coruña, ¿qué te ayuda a mantener el equilibrio?",
+      "options": [
+        "Flexionar las rodillas",
+        "Cerrar los ojos",
+        "Quedarte muy rígido",
+        "Saltar sin parar"
+      ],
+      "correct": 0,
+      "explanation": "Con las rodillas flexionadas bajas el centro de gravedad y corriges mejor los vaivenes.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Surf_de_remo"
+      ]
+    },
+    {
       "id": "barcelona-2",
       "lang": "es",
       "subject": "culture",
@@ -3262,6 +3318,62 @@
       "explanation": "Un documental enseña la realidad con imágenes reales; no cuenta una historia inventada.",
       "references": [
         "https://es.wikipedia.org/wiki/Documental"
+      ]
+    },
+    {
+      "id": "culture-es-024",
+      "lang": "es",
+      "subject": "culture",
+      "topics": [
+        "musica-y-danza"
+      ],
+      "curriculum": {
+        "area": "educacio-artistica",
+        "block": "musica"
+      },
+      "difficulty": 2,
+      "place": "granada",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "En Granada, una madre canta una nana para dormir al bebé. ¿Qué tempo encaja?",
+      "options": [
+        "Muy rápido",
+        "Saltarín",
+        "Con mucha fuerza",
+        "Lento y suave"
+      ],
+      "correct": 3,
+      "explanation": "Una nana busca calmar: usa un tempo lento y un carácter suave, sin prisas.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Canci%C3%B3n_de_cuna"
+      ]
+    },
+    {
+      "id": "culture-es-025",
+      "lang": "es",
+      "subject": "culture",
+      "topics": [
+        "cine-y-audiovisual"
+      ],
+      "curriculum": {
+        "area": "educacio-artistica",
+        "block": "audiovisual"
+      },
+      "difficulty": 2,
+      "place": "valencia",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Antes de rodar un corto de fallas, dibujas viñetas de cada escena. ¿Qué es?",
+      "options": [
+        "Doblaje",
+        "Banda sonora",
+        "Storyboard",
+        "Montaje"
+      ],
+      "correct": 2,
+      "explanation": "El storyboard son dibujos en orden de cada escena, para planear la historia antes de grabar.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Storyboard"
       ]
     },
     {
@@ -4386,6 +4498,34 @@
       ]
     },
     {
+      "id": "science-es-012",
+      "lang": "es",
+      "subject": "science",
+      "topics": [
+        "pensamiento-computacional"
+      ],
+      "curriculum": {
+        "area": "medi",
+        "block": "tecnologia-i-digitalitzacio"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Un programa falla. ¿Cómo se llama buscar y corregir el error?",
+      "options": [
+        "Guardar",
+        "Ejecutar",
+        "Depurar",
+        "Apagar"
+      ],
+      "correct": 2,
+      "explanation": "Depurar es encontrar los errores de un programa y corregirlos hasta que funcione bien.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Depuraci%C3%B3n_de_programas"
+      ]
+    },
+    {
       "id": "general-8",
       "lang": "es",
       "subject": "language",
@@ -5283,6 +5423,34 @@
       ]
     },
     {
+      "id": "language-es-031",
+      "lang": "es",
+      "subject": "language",
+      "topics": [
+        "alfabetizacion-informacional"
+      ],
+      "curriculum": {
+        "area": "llengua-castellana",
+        "block": "alfabetitzacio-informacional"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Buscas dónde habla un libro de los volcanes. ¿Qué parte miras primero?",
+      "options": [
+        "La dedicatoria",
+        "La editorial",
+        "El índice",
+        "La cubierta"
+      ],
+      "correct": 2,
+      "explanation": "El índice lista los temas del libro con su página, así encuentras rápido lo que buscas.",
+      "references": [
+        "https://es.wikipedia.org/wiki/%C3%8Dndice"
+      ]
+    },
+    {
       "id": "general-10",
       "lang": "en",
       "subject": "english",
@@ -6152,6 +6320,62 @@
       ]
     },
     {
+      "id": "english-en-029",
+      "lang": "en",
+      "subject": "english",
+      "topics": [
+        "alfabetizacion-informacional-ingles"
+      ],
+      "curriculum": {
+        "area": "llengua-estrangera",
+        "block": "alfabetitzacio-informacional"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "A photo online has no author or date. What should you do before using it?",
+      "options": [
+        "Use it at once",
+        "Check its source",
+        "Change its colours",
+        "Ignore the date"
+      ],
+      "correct": 1,
+      "explanation": "A «source» ({fuente}) shows who made the photo and if it is true, so check it first.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Derechos_de_autor"
+      ]
+    },
+    {
+      "id": "english-en-030",
+      "lang": "en",
+      "subject": "english",
+      "topics": [
+        "literatura-ingles"
+      ],
+      "curriculum": {
+        "area": "llengua-estrangera",
+        "block": "educacio-literaria"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "In a story, who is the «narrator»?",
+      "options": [
+        "The one who tells it",
+        "The main hero",
+        "The villain",
+        "The reader"
+      ],
+      "correct": 0,
+      "explanation": "The «narrator» ({narrador}) is the voice that tells the story to the reader ({lector}).",
+      "references": [
+        "https://en.wikipedia.org/wiki/Narrator"
+      ]
+    },
+    {
       "id": "catalan-ca-001",
       "lang": "ca",
       "subject": "catalan",
@@ -7017,6 +7241,62 @@
       "explanation": "«Perquè» uneix les dues idees i explica la causa: plovia molt, per això no vaig sortir.",
       "references": [
         "https://ca.wikipedia.org/wiki/Conjunci%C3%B3"
+      ]
+    },
+    {
+      "id": "catalan-ca-032",
+      "lang": "ca",
+      "subject": "catalan",
+      "topics": [
+        "comprension-lectora-catalana"
+      ],
+      "curriculum": {
+        "area": "llengua-catalana",
+        "block": "comprensio-lectora"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Quan acabes de llegir un text, què t'ajuda a comprovar que l'has entès?",
+      "options": [
+        "Fer-ne un resum",
+        "Tancar el llibre",
+        "Copiar-lo sencer",
+        "Comptar les paraules"
+      ],
+      "correct": 0,
+      "explanation": "Un resum amb poques frases mostra si has entès la idea principal del text.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Resumen"
+      ]
+    },
+    {
+      "id": "catalan-ca-033",
+      "lang": "ca",
+      "subject": "catalan",
+      "topics": [
+        "lenguas-de-cataluna"
+      ],
+      "curriculum": {
+        "area": "llengua-catalana",
+        "block": "les-llengues-i-els-seus-parlants"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "A la teva classe es parlen català, castellà, àrab i urdú. Què és això?",
+      "options": [
+        "Un error de l'escola",
+        "Un problema per aprendre",
+        "Una moda passatgera",
+        "Diversitat lingüística"
+      ],
+      "correct": 3,
+      "explanation": "Que es parlin moltes llengües és diversitat lingüística, una riquesa que cal respectar.",
+      "references": [
+        "https://ca.wikipedia.org/wiki/Multiling%C3%BCisme"
       ]
     },
     {

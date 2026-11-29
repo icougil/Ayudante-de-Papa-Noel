@@ -921,6 +921,60 @@
       "references": [
         "https://es.wikipedia.org/wiki/Documental"
       ]
+    },
+    {
+      "id": "culture-es-024",
+      "lang": "es",
+      "topics": [
+        "musica-y-danza"
+      ],
+      "curriculum": {
+        "area": "educacio-artistica",
+        "block": "musica"
+      },
+      "difficulty": 2,
+      "place": "granada",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "En Granada, una madre canta una nana para dormir al bebé. ¿Qué tempo encaja?",
+      "options": [
+        "Muy rápido",
+        "Saltarín",
+        "Con mucha fuerza",
+        "Lento y suave"
+      ],
+      "correct": 3,
+      "explanation": "Una nana busca calmar: usa un tempo lento y un carácter suave, sin prisas.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Canci%C3%B3n_de_cuna"
+      ]
+    },
+    {
+      "id": "culture-es-025",
+      "lang": "es",
+      "topics": [
+        "cine-y-audiovisual"
+      ],
+      "curriculum": {
+        "area": "educacio-artistica",
+        "block": "audiovisual"
+      },
+      "difficulty": 2,
+      "place": "valencia",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Antes de rodar un corto de fallas, dibujas viñetas de cada escena. ¿Qué es?",
+      "options": [
+        "Doblaje",
+        "Banda sonora",
+        "Storyboard",
+        "Montaje"
+      ],
+      "correct": 2,
+      "explanation": "El storyboard son dibujos en orden de cada escena, para planear la historia antes de grabar.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Storyboard"
+      ]
     }
   ]
 }
