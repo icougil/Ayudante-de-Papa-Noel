@@ -793,6 +793,87 @@
       "references": [
         "https://ca.wikipedia.org/wiki/Exposici%C3%B3_oral"
       ]
+    },
+    {
+      "id": "catalan-ca-029",
+      "lang": "ca",
+      "topics": [
+        "literatura-catalana"
+      ],
+      "curriculum": {
+        "area": "llengua-catalana",
+        "block": "educacio-literaria"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Quin tipus de relat breu acaba amb una moral i té animals que parlen?",
+      "options": [
+        "La crònica",
+        "L'endevinalla",
+        "La faula",
+        "L'entrevista"
+      ],
+      "correct": 2,
+      "explanation": "La faula és un relat breu amb animals que parlen i que acaba amb una moral o ensenyament.",
+      "references": [
+        "https://ca.wikipedia.org/wiki/Faula"
+      ]
+    },
+    {
+      "id": "catalan-ca-030",
+      "lang": "ca",
+      "topics": [
+        "alfabetizacion-informacional-catalana"
+      ],
+      "curriculum": {
+        "area": "llengua-catalana",
+        "block": "alfabetitzacio-informacional"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Per què cal mirar la data d'una pàgina web quan busques informació?",
+      "options": [
+        "Pot estar desfasada",
+        "Si és vella, és més fiable",
+        "La data no importa mai",
+        "Indica qui l'ha escrita"
+      ],
+      "correct": 0,
+      "explanation": "Una informació antiga pot haver canviat: la data ajuda a saber si segueix sent vàlida.",
+      "references": [
+        "https://ca.wikipedia.org/wiki/World_Wide_Web"
+      ]
+    },
+    {
+      "id": "catalan-ca-031",
+      "lang": "ca",
+      "topics": [
+        "expresion-escrita-catalana"
+      ],
+      "curriculum": {
+        "area": "llengua-catalana",
+        "block": "expressio-escrita"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Quina paraula completa la frase: «No vaig sortir ___ plovia molt»?",
+      "options": [
+        "però",
+        "sinó",
+        "o",
+        "perquè"
+      ],
+      "correct": 3,
+      "explanation": "«Perquè» uneix les dues idees i explica la causa: plovia molt, per això no vaig sortir.",
+      "references": [
+        "https://ca.wikipedia.org/wiki/Conjunci%C3%B3"
+      ]
     }
   ]
 }

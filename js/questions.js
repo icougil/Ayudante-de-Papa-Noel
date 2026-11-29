@@ -2336,6 +2336,35 @@
       ]
     },
     {
+      "id": "sports-es-030",
+      "lang": "es",
+      "subject": "sports",
+      "topics": [
+        "remo",
+        "trabajo-en-equipo"
+      ],
+      "curriculum": {
+        "area": "educacio-fisica",
+        "block": "autoregulacio-emocional"
+      },
+      "difficulty": 2,
+      "place": "a-coruna",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Tu tripulación de remo de A Coruña pierde la regata. ¿Qué actitud ayuda más?",
+      "options": [
+        "Culpar al más lento",
+        "Dejar el equipo",
+        "Animaros y mejorar juntos",
+        "Quejarse del agua"
+      ],
+      "correct": 2,
+      "explanation": "En un deporte de equipo se gana o se pierde juntos; animarse ayuda a aprender y a mejorar.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Trabajo_en_equipo"
+      ]
+    },
+    {
       "id": "barcelona-2",
       "lang": "es",
       "subject": "culture",
@@ -5170,6 +5199,90 @@
       ]
     },
     {
+      "id": "language-es-028",
+      "lang": "es",
+      "subject": "language",
+      "topics": [
+        "literatura"
+      ],
+      "curriculum": {
+        "area": "llengua-castellana",
+        "block": "educacio-literaria"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "¿Qué género cuenta una historia larga en prosa, más extensa que un cuento?",
+      "options": [
+        "El soneto",
+        "La novela",
+        "El refrán",
+        "La adivinanza"
+      ],
+      "correct": 1,
+      "explanation": "La novela es un relato en prosa largo, con muchos personajes y capítulos.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Novela"
+      ]
+    },
+    {
+      "id": "language-es-029",
+      "lang": "es",
+      "subject": "language",
+      "topics": [
+        "expresion-escrita"
+      ],
+      "curriculum": {
+        "area": "llengua-castellana",
+        "block": "expressio-escrita"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "¿Con qué signo se abre una pregunta en español?",
+      "options": [
+        "¿",
+        "¡",
+        "«",
+        "—"
+      ],
+      "correct": 0,
+      "explanation": "En español las preguntas se abren con «¿» y se cierran con «?».",
+      "references": [
+        "https://es.wikipedia.org/wiki/Signos_de_interrogaci%C3%B3n"
+      ]
+    },
+    {
+      "id": "language-es-030",
+      "lang": "es",
+      "subject": "language",
+      "topics": [
+        "diversidad-linguistica"
+      ],
+      "curriculum": {
+        "area": "llengua-castellana",
+        "block": "les-llengues-i-els-seus-parlants"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "¿Cuál de estas lenguas de España no viene del latín?",
+      "options": [
+        "El gallego",
+        "El catalán",
+        "El castellano",
+        "El euskera"
+      ],
+      "correct": 3,
+      "explanation": "El euskera es mucho más antiguo que el latín y no se parece a las lenguas románicas.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Euskera"
+      ]
+    },
+    {
       "id": "general-10",
       "lang": "en",
       "subject": "english",
@@ -5955,6 +6068,90 @@
       ]
     },
     {
+      "id": "english-en-026",
+      "lang": "en",
+      "subject": "english",
+      "topics": [
+        "idiomas-ingles"
+      ],
+      "curriculum": {
+        "area": "llengua-estrangera",
+        "block": "les-llengues-i-els-seus-parlants"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Big Ben is a famous clock tower in which city?",
+      "options": [
+        "Dublin",
+        "Sydney",
+        "London",
+        "New York"
+      ],
+      "correct": 2,
+      "explanation": "«London» ({Londres}) is the capital of the United Kingdom, and Big Ben is next to its Parliament.",
+      "references": [
+        "https://en.wikipedia.org/wiki/Big_Ben"
+      ]
+    },
+    {
+      "id": "english-en-027",
+      "lang": "en",
+      "subject": "english",
+      "topics": [
+        "comprension-lectora-ingles"
+      ],
+      "curriculum": {
+        "area": "llengua-estrangera",
+        "block": "comprensio-lectora"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Mia has a cat and two dogs. How many pets has she got?",
+      "options": [
+        "Two",
+        "Three",
+        "One",
+        "Four"
+      ],
+      "correct": 1,
+      "explanation": "«Pets» ({mascotas}): one cat plus two dogs makes «three» ({tres}).",
+      "references": [
+        "https://dictionary.cambridge.org/dictionary/english/pet"
+      ]
+    },
+    {
+      "id": "english-en-028",
+      "lang": "en",
+      "subject": "english",
+      "topics": [
+        "escritura-ingles"
+      ],
+      "curriculum": {
+        "area": "llengua-estrangera",
+        "block": "expressio-escrita"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Which phrase can end a letter to a friend?",
+      "options": [
+        "Best wishes",
+        "Dear Sir",
+        "Once upon a time",
+        "Good morning"
+      ],
+      "correct": 0,
+      "explanation": "«Best wishes» ({un saludo cordial}) is a friendly way to finish a letter.",
+      "references": [
+        "https://dictionary.cambridge.org/dictionary/english/best-wishes"
+      ]
+    },
+    {
       "id": "catalan-ca-001",
       "lang": "ca",
       "subject": "catalan",
@@ -6736,6 +6933,90 @@
       "explanation": "Una bona exposició comença dient de què parlaràs, perquè el públic et segueixi.",
       "references": [
         "https://ca.wikipedia.org/wiki/Exposici%C3%B3_oral"
+      ]
+    },
+    {
+      "id": "catalan-ca-029",
+      "lang": "ca",
+      "subject": "catalan",
+      "topics": [
+        "literatura-catalana"
+      ],
+      "curriculum": {
+        "area": "llengua-catalana",
+        "block": "educacio-literaria"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Quin tipus de relat breu acaba amb una moral i té animals que parlen?",
+      "options": [
+        "La crònica",
+        "L'endevinalla",
+        "La faula",
+        "L'entrevista"
+      ],
+      "correct": 2,
+      "explanation": "La faula és un relat breu amb animals que parlen i que acaba amb una moral o ensenyament.",
+      "references": [
+        "https://ca.wikipedia.org/wiki/Faula"
+      ]
+    },
+    {
+      "id": "catalan-ca-030",
+      "lang": "ca",
+      "subject": "catalan",
+      "topics": [
+        "alfabetizacion-informacional-catalana"
+      ],
+      "curriculum": {
+        "area": "llengua-catalana",
+        "block": "alfabetitzacio-informacional"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Per què cal mirar la data d'una pàgina web quan busques informació?",
+      "options": [
+        "Pot estar desfasada",
+        "Si és vella, és més fiable",
+        "La data no importa mai",
+        "Indica qui l'ha escrita"
+      ],
+      "correct": 0,
+      "explanation": "Una informació antiga pot haver canviat: la data ajuda a saber si segueix sent vàlida.",
+      "references": [
+        "https://ca.wikipedia.org/wiki/World_Wide_Web"
+      ]
+    },
+    {
+      "id": "catalan-ca-031",
+      "lang": "ca",
+      "subject": "catalan",
+      "topics": [
+        "expresion-escrita-catalana"
+      ],
+      "curriculum": {
+        "area": "llengua-catalana",
+        "block": "expressio-escrita"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Quina paraula completa la frase: «No vaig sortir ___ plovia molt»?",
+      "options": [
+        "però",
+        "sinó",
+        "o",
+        "perquè"
+      ],
+      "correct": 3,
+      "explanation": "«Perquè» uneix les dues idees i explica la causa: plovia molt, per això no vaig sortir.",
+      "references": [
+        "https://ca.wikipedia.org/wiki/Conjunci%C3%B3"
       ]
     },
     {

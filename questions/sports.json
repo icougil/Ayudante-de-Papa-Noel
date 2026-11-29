@@ -975,6 +975,34 @@
       "references": [
         "https://es.wikipedia.org/wiki/Salto_del_pastor"
       ]
+    },
+    {
+      "id": "sports-es-030",
+      "lang": "es",
+      "topics": [
+        "remo",
+        "trabajo-en-equipo"
+      ],
+      "curriculum": {
+        "area": "educacio-fisica",
+        "block": "autoregulacio-emocional"
+      },
+      "difficulty": 2,
+      "place": "a-coruna",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Tu tripulación de remo de A Coruña pierde la regata. ¿Qué actitud ayuda más?",
+      "options": [
+        "Culpar al más lento",
+        "Dejar el equipo",
+        "Animaros y mejorar juntos",
+        "Quejarse del agua"
+      ],
+      "correct": 2,
+      "explanation": "En un deporte de equipo se gana o se pierde juntos; animarse ayuda a aprender y a mejorar.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Trabajo_en_equipo"
+      ]
     }
   ]
 }
