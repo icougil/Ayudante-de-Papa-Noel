@@ -632,6 +632,87 @@
       "references": [
         "https://es.wikipedia.org/wiki/Punto_(puntuaci%C3%B3n)"
       ]
+    },
+    {
+      "id": "language-es-021",
+      "lang": "es",
+      "topics": [
+        "comunicacion-oral"
+      ],
+      "curriculum": {
+        "area": "llengua-castellana",
+        "block": "comunicacio-oral"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Vas a exponer un trabajo ante la clase. ¿Qué te ayuda a que te entiendan mejor?",
+      "options": [
+        "Mirar solo al suelo",
+        "Hablar claro y despacio",
+        "Hablar en voz muy baja",
+        "Leer sin levantar la vista"
+      ],
+      "correct": 1,
+      "explanation": "En una exposición oral se habla claro, con buen volumen y ritmo pausado, mirando al público.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Oratoria"
+      ]
+    },
+    {
+      "id": "language-es-022",
+      "lang": "es",
+      "topics": [
+        "literatura"
+      ],
+      "curriculum": {
+        "area": "llengua-castellana",
+        "block": "educacio-literaria"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "En un texto teatral, ¿cómo se llaman las indicaciones sobre gestos y movimientos?",
+      "options": [
+        "Las acotaciones",
+        "Las estrofas",
+        "Los versos",
+        "Las rimas"
+      ],
+      "correct": 0,
+      "explanation": "Las acotaciones son notas del autor que indican gestos, movimientos o decorado; no las dicen los personajes.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Acotaci%C3%B3n"
+      ]
+    },
+    {
+      "id": "language-es-023",
+      "lang": "es",
+      "topics": [
+        "comprension-lectora"
+      ],
+      "curriculum": {
+        "area": "llengua-castellana",
+        "block": "comprensio-lectora"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "¿Qué es la idea principal de un texto?",
+      "options": [
+        "El título solamente",
+        "La primera palabra",
+        "El número de párrafos",
+        "Lo más importante que dice"
+      ],
+      "correct": 3,
+      "explanation": "La idea principal es lo más importante que el texto quiere comunicar; las demás ideas la completan.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Comprensi%C3%B3n_lectora"
+      ]
     }
   ]
 }

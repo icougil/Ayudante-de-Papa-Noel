@@ -341,6 +341,33 @@
       "references": [
         "https://es.wikipedia.org/wiki/Honestidad"
       ]
+    },
+    {
+      "id": "citizenship-es-013",
+      "lang": "es",
+      "topics": [
+        "identidad-y-autonomia"
+      ],
+      "curriculum": {
+        "area": "valors-civics",
+        "block": "autoconeixement-i-autonomia-moral"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Un desconocido te pide tu dirección por chat. ¿Qué haces?",
+      "options": [
+        "Se la doy enseguida",
+        "Le envío una foto mía",
+        "Aviso a un adulto",
+        "Le doy mi teléfono"
+      ],
+      "correct": 2,
+      "explanation": "No debes dar datos personales a desconocidos en internet; avisa a un adulto de confianza.",
+      "references": [
+        "https://www.is4k.es/"
+      ]
     }
   ]
 }
