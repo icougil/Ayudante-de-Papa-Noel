@@ -894,6 +894,33 @@
       "references": [
         "https://es.wikipedia.org/wiki/Timple"
       ]
+    },
+    {
+      "id": "culture-es-023",
+      "lang": "es",
+      "topics": [
+        "flamenco"
+      ],
+      "curriculum": {
+        "area": "educacio-artistica",
+        "block": "musica"
+      },
+      "difficulty": 1,
+      "place": "granada",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "La guitarra flamenca, típica de Granada, ¿cómo produce el sonido?",
+      "options": [
+        "Puntea y rasguea cuerdas",
+        "Soplando por una boquilla",
+        "Golpeando con baquetas",
+        "Frotando con un arco"
+      ],
+      "correct": 0,
+      "explanation": "Es un instrumento de cuerda: el guitarrista pulsa o rasguea las cuerdas con los dedos.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Guitarra_flamenca"
+      ]
     }
   ]
 }

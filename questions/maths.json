@@ -582,6 +582,33 @@
       "references": [
         "https://es.wikipedia.org/wiki/Sucesi%C3%B3n_matem%C3%A1tica"
       ]
+    },
+    {
+      "id": "maths-es-015",
+      "lang": "es",
+      "topics": [
+        "medidas"
+      ],
+      "curriculum": {
+        "area": "matematiques",
+        "block": "sentit-de-la-mesura"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Un ángulo recto se divide en dos partes iguales. ¿Cuánto mide cada una?",
+      "options": [
+        "30°",
+        "45°",
+        "60°",
+        "90°"
+      ],
+      "correct": 1,
+      "explanation": "El ángulo recto mide 90°, y la mitad de 90° son 45°.",
+      "references": [
+        "https://es.wikipedia.org/wiki/%C3%81ngulo_recto"
+      ]
     }
   ]
 }

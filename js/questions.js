@@ -2308,6 +2308,34 @@
       ]
     },
     {
+      "id": "sports-es-029",
+      "lang": "es",
+      "subject": "sports",
+      "topics": [
+        "deportes-tradicionales"
+      ],
+      "curriculum": {
+        "area": "educacio-fisica",
+        "block": "activitats-ludiques-culturals-i-expressives"
+      },
+      "difficulty": 2,
+      "place": "tenerife",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "El salto del pastor canario usa una vara larga. ¿Para qué servía antes?",
+      "options": [
+        "Atar el ganado",
+        "Pescar en el mar",
+        "Cruzar barrancos y laderas",
+        "Cazar conejos"
+      ],
+      "correct": 2,
+      "explanation": "Los pastores saltaban con la vara para moverse por barrancos y laderas.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Salto_del_pastor"
+      ]
+    },
+    {
       "id": "barcelona-2",
       "lang": "es",
       "subject": "culture",
@@ -3180,6 +3208,34 @@
       ]
     },
     {
+      "id": "culture-es-023",
+      "lang": "es",
+      "subject": "culture",
+      "topics": [
+        "flamenco"
+      ],
+      "curriculum": {
+        "area": "educacio-artistica",
+        "block": "musica"
+      },
+      "difficulty": 1,
+      "place": "granada",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "La guitarra flamenca, típica de Granada, ¿cómo produce el sonido?",
+      "options": [
+        "Puntea y rasguea cuerdas",
+        "Soplando por una boquilla",
+        "Golpeando con baquetas",
+        "Frotando con un arco"
+      ],
+      "correct": 0,
+      "explanation": "Es un instrumento de cuerda: el guitarrista pulsa o rasguea las cuerdas con los dedos.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Guitarra_flamenca"
+      ]
+    },
+    {
       "id": "general-1",
       "lang": "es",
       "subject": "maths",
@@ -3738,6 +3794,34 @@
       "explanation": "Cada día se suman 4: después de 17 vienen 21 y 25. El día 6 prepara 25 regalos.",
       "references": [
         "https://es.wikipedia.org/wiki/Sucesi%C3%B3n_matem%C3%A1tica"
+      ]
+    },
+    {
+      "id": "maths-es-015",
+      "lang": "es",
+      "subject": "maths",
+      "topics": [
+        "medidas"
+      ],
+      "curriculum": {
+        "area": "matematiques",
+        "block": "sentit-de-la-mesura"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Un ángulo recto se divide en dos partes iguales. ¿Cuánto mide cada una?",
+      "options": [
+        "30°",
+        "45°",
+        "60°",
+        "90°"
+      ],
+      "correct": 1,
+      "explanation": "El ángulo recto mide 90°, y la mitad de 90° son 45°.",
+      "references": [
+        "https://es.wikipedia.org/wiki/%C3%81ngulo_recto"
       ]
     },
     {
@@ -4862,6 +4946,62 @@
       ]
     },
     {
+      "id": "language-es-024",
+      "lang": "es",
+      "subject": "language",
+      "topics": [
+        "diversidad-linguistica"
+      ],
+      "curriculum": {
+        "area": "llengua-castellana",
+        "block": "les-llengues-i-els-seus-parlants"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "En Galicia, además del castellano, ¿qué lengua es cooficial?",
+      "options": [
+        "Catalán",
+        "Euskera",
+        "Valenciano",
+        "Gallego"
+      ],
+      "correct": 3,
+      "explanation": "El gallego es lengua cooficial en Galicia, junto con el castellano.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Idioma_gallego"
+      ]
+    },
+    {
+      "id": "language-es-025",
+      "lang": "es",
+      "subject": "language",
+      "topics": [
+        "alfabetizacion-informacional"
+      ],
+      "curriculum": {
+        "area": "llengua-castellana",
+        "block": "alfabetitzacio-informacional"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "¿Qué dato hace más fiable una página web?",
+      "options": [
+        "Tiene muchos anuncios",
+        "Indica autor y fuentes",
+        "Usa letras muy grandes",
+        "Tiene muchas fotos"
+      ],
+      "correct": 1,
+      "explanation": "Si dice quién la escribe y de dónde saca los datos, puedes comprobarlos.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Alfabetizaci%C3%B3n_informacional"
+      ]
+    },
+    {
       "id": "general-10",
       "lang": "en",
       "subject": "english",
@@ -5560,6 +5700,62 @@
       "explanation": "The «sign» ({cartel}) says the shop opens at 9, so at 8 it is still closed.",
       "references": [
         "https://learnenglish.britishcouncil.org/skills/reading"
+      ]
+    },
+    {
+      "id": "english-en-023",
+      "lang": "en",
+      "subject": "english",
+      "topics": [
+        "idiomas-ingles"
+      ],
+      "curriculum": {
+        "area": "llengua-estrangera",
+        "block": "les-llengues-i-els-seus-parlants"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "«Ciao» is a greeting in which language?",
+      "options": [
+        "Italian",
+        "German",
+        "Dutch",
+        "Greek"
+      ],
+      "correct": 0,
+      "explanation": "«Ciao» is how people say hello ({hola}) in Italian ({italiano}).",
+      "references": [
+        "https://en.wikipedia.org/wiki/Ciao"
+      ]
+    },
+    {
+      "id": "english-en-024",
+      "lang": "en",
+      "subject": "english",
+      "topics": [
+        "literatura-ingles"
+      ],
+      "curriculum": {
+        "area": "llengua-estrangera",
+        "block": "educacio-literaria"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "In a story, what is the «plot»?",
+      "options": [
+        "The place of the story",
+        "The main character",
+        "The title of the book",
+        "The events of the story"
+      ],
+      "correct": 3,
+      "explanation": "The «plot» ({argumento}) is the chain of events that happen in a story.",
+      "references": [
+        "https://en.wikipedia.org/wiki/Plot_(narrative)"
       ]
     },
     {
@@ -6263,6 +6459,62 @@
       ]
     },
     {
+      "id": "catalan-ca-026",
+      "lang": "ca",
+      "subject": "catalan",
+      "topics": [
+        "comunicacion-oral-catalana"
+      ],
+      "curriculum": {
+        "area": "llengua-catalana",
+        "block": "comunicacio-oral"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Quan parles davant la classe, què és comunicació no verbal?",
+      "options": [
+        "Dir el títol del treball",
+        "Explicar l'últim punt",
+        "Mirar la gent als ulls",
+        "Respondre una pregunta"
+      ],
+      "correct": 2,
+      "explanation": "La mirada, els gestos i la postura també comuniquen, encara que no diguem paraules.",
+      "references": [
+        "https://ca.wikipedia.org/wiki/Comunicaci%C3%B3_no_verbal"
+      ]
+    },
+    {
+      "id": "catalan-ca-027",
+      "lang": "ca",
+      "subject": "catalan",
+      "topics": [
+        "expresion-escrita-catalana"
+      ],
+      "curriculum": {
+        "area": "llengua-catalana",
+        "block": "expressio-escrita"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Quin és l'ordre correcte per escriure un bon text?",
+      "options": [
+        "Pensar, escriure, revisar",
+        "Escriure, pensar, revisar",
+        "Revisar, escriure, pensar",
+        "Pensar, revisar, escriure"
+      ],
+      "correct": 0,
+      "explanation": "Primer es pensen les idees, després s'escriu i al final es revisa el text.",
+      "references": [
+        "https://ca.wikipedia.org/wiki/Redacci%C3%B3"
+      ]
+    },
+    {
       "id": "citizenship-es-001",
       "lang": "es",
       "subject": "citizenship",
@@ -6624,6 +6876,34 @@
       "explanation": "No debes dar datos personales a desconocidos en internet; avisa a un adulto de confianza.",
       "references": [
         "https://www.is4k.es/"
+      ]
+    },
+    {
+      "id": "citizenship-es-014",
+      "lang": "es",
+      "subject": "citizenship",
+      "topics": [
+        "drets-i-democracia"
+      ],
+      "curriculum": {
+        "area": "valors-civics",
+        "block": "societat-justicia-i-democracia"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Según la Convención sobre los Derechos del Niño, ¿qué derecho tiene todo niño?",
+      "options": [
+        "Votar en las elecciones",
+        "Trabajar a tiempo completo",
+        "Ir a la escuela",
+        "Conducir un coche"
+      ],
+      "correct": 2,
+      "explanation": "La Convención reconoce a todos los niños el derecho a la educación.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Convenci%C3%B3n_sobre_los_Derechos_del_Ni%C3%B1o"
       ]
     }
   ];

@@ -948,6 +948,33 @@
       "references": [
         "https://es.wikipedia.org/wiki/Parque_nacional_del_Teide"
       ]
+    },
+    {
+      "id": "sports-es-029",
+      "lang": "es",
+      "topics": [
+        "deportes-tradicionales"
+      ],
+      "curriculum": {
+        "area": "educacio-fisica",
+        "block": "activitats-ludiques-culturals-i-expressives"
+      },
+      "difficulty": 2,
+      "place": "tenerife",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "El salto del pastor canario usa una vara larga. ¿Para qué servía antes?",
+      "options": [
+        "Atar el ganado",
+        "Pescar en el mar",
+        "Cruzar barrancos y laderas",
+        "Cazar conejos"
+      ],
+      "correct": 2,
+      "explanation": "Los pastores saltaban con la vara para moverse por barrancos y laderas.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Salto_del_pastor"
+      ]
     }
   ]
 }
