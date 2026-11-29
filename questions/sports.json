@@ -670,17 +670,17 @@
       "place": "zaragoza",
       "minAge": 10,
       "maxAge": 12,
-      "prompt": "Tu equipo pierde un partido en Zaragoza. ¿Qué actitud ayuda más al grupo?",
+      "prompt": "Un compañero del equipo de Zaragoza dice que las chicas juegan peor. ¿Qué respondes?",
       "options": [
-        "Culpar a un compañero",
-        "Dejar el equipo",
-        "Felicitar y animar a todos",
-        "Gritar y patalear"
+        "Que tiene razón",
+        "Que jueguen a otra cosa",
+        "Que juegan igual de bien",
+        "Que animen desde fuera"
       ],
       "correct": 2,
-      "explanation": "Aceptar la derrota con deportividad y animar al grupo mantiene el equipo unido.",
+      "explanation": "El sexo no decide lo bien que juegas: con entrenamiento, chicas y chicos rinden igual.",
       "references": [
-        "https://es.wikipedia.org/wiki/Deportividad"
+        "https://es.wikipedia.org/wiki/Estereotipo_de_g%C3%A9nero"
       ]
     },
     {
@@ -913,17 +913,17 @@
       "place": "valencia",
       "minAge": 10,
       "maxAge": 12,
-      "prompt": "Tu equipo pierde el partido en la playa de Valencia. ¿Qué actitud ayuda más?",
+      "prompt": "El árbitro pita falta contra tu equipo en la playa de Valencia. ¿Qué haces?",
       "options": [
-        "Culpar al árbitro",
-        "Dejar de jugar",
-        "Romper la pelota",
-        "Felicitar y aprender"
+        "Discutir la decisión",
+        "Aceptarla y seguir jugando",
+        "Dejar de jugar en protesta",
+        "Gritarle al árbitro"
       ],
-      "correct": 3,
-      "explanation": "Aceptar la derrota, felicitar al rival y ver qué mejorar ayuda a controlar el enfado y a jugar en equipo.",
+      "correct": 1,
+      "explanation": "Las decisiones del árbitro se aceptan: protestar no las cambia y el equipo pierde el juego.",
       "references": [
-        "https://es.wikipedia.org/wiki/Deportividad"
+        "https://es.wikipedia.org/wiki/Juego_limpio"
       ]
     },
     {
