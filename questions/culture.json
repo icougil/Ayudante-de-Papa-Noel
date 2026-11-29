@@ -975,6 +975,33 @@
       "references": [
         "https://es.wikipedia.org/wiki/Storyboard"
       ]
+    },
+    {
+      "id": "culture-es-026",
+      "lang": "es",
+      "topics": [
+        "instrumentos-musicales"
+      ],
+      "curriculum": {
+        "area": "educacio-artistica",
+        "block": "musica"
+      },
+      "difficulty": 1,
+      "place": "valencia",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "En Valencia hay muchas bandas de música. ¿Qué instrumentos tocan sobre todo?",
+      "options": [
+        "Viento y percusión",
+        "Solo violines y violas",
+        "Solo teclados eléctricos",
+        "Solo arpas y laúdes"
+      ],
+      "correct": 0,
+      "explanation": "Una banda de música reúne instrumentos de viento (metal y madera) y de percusión; es muy típica en Valencia.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Banda_de_m%C3%BAsica"
+      ]
     }
   ]
 }

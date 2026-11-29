@@ -515,6 +515,33 @@
       "references": [
         "https://es.wikipedia.org/wiki/Castillo_de_San_Ant%C3%B3n_(La_Coru%C3%B1a)"
       ]
+    },
+    {
+      "id": "history-es-019",
+      "lang": "es",
+      "topics": [
+        "monarquia-y-capitales"
+      ],
+      "curriculum": {
+        "area": "medi",
+        "block": "societats-i-territoris"
+      },
+      "difficulty": 1,
+      "place": "granada",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "¿Qué reyes conquistaron Granada, el último reino musulmán, en 1492?",
+      "options": [
+        "Los Reyes Católicos",
+        "Los reyes visigodos",
+        "Alfonso X el Sabio",
+        "Carlos III"
+      ],
+      "correct": 0,
+      "explanation": "Isabel y Fernando, los Reyes Católicos, tomaron Granada en 1492 y acabó el dominio musulmán en la península.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Guerra_de_Granada"
+      ]
     }
   ]
 }

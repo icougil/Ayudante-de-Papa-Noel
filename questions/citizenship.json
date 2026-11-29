@@ -449,6 +449,60 @@
       "references": [
         "https://es.wikipedia.org/wiki/Autoestima"
       ]
+    },
+    {
+      "id": "citizenship-es-017",
+      "lang": "es",
+      "topics": [
+        "emociones-y-relaciones"
+      ],
+      "curriculum": {
+        "area": "valors-civics",
+        "block": "educacio-emocional"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Un compañero está triste porque ha perdido su cuaderno. ¿Qué es ser empático?",
+      "options": [
+        "Reírte de su despiste",
+        "Ponerte en su lugar",
+        "Decirle que exagera",
+        "Hacer como si nada"
+      ],
+      "correct": 1,
+      "explanation": "La empatía es entender lo que siente otra persona, ponerse en su lugar y ayudarla si hace falta.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Empat%C3%ADa"
+      ]
+    },
+    {
+      "id": "citizenship-es-018",
+      "lang": "es",
+      "topics": [
+        "drets-i-democracia"
+      ],
+      "curriculum": {
+        "area": "valors-civics",
+        "block": "societat-justicia-i-democracia"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Dos amigos discuten por un juego. ¿Qué es lo mejor para resolverlo?",
+      "options": [
+        "Hablar y escucharse",
+        "Pegarse hasta ganar",
+        "No hablarse nunca más",
+        "Burlarse del otro"
+      ],
+      "correct": 0,
+      "explanation": "El diálogo, escuchando y expresando lo que cada uno siente, resuelve los conflictos sin violencia.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Resoluci%C3%B3n_de_conflictos"
+      ]
     }
   ]
 }

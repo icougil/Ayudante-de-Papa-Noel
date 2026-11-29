@@ -500,6 +500,33 @@
       "references": [
         "https://es.wikipedia.org/wiki/Depuraci%C3%B3n_de_programas"
       ]
+    },
+    {
+      "id": "science-es-013",
+      "lang": "es",
+      "topics": [
+        "seguridad-digital"
+      ],
+      "curriculum": {
+        "area": "medi",
+        "block": "tecnologia-i-digitalitzacio"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Te llega un mensaje: «¡Has ganado un móvil! Pulsa aquí». ¿Qué haces?",
+      "options": [
+        "Pulsar el enlace ya",
+        "Poner tus datos",
+        "Avisar a un adulto",
+        "Reenviarlo a tus amigos"
+      ],
+      "correct": 2,
+      "explanation": "Los mensajes con premios falsos intentan robar datos: no pulses el enlace y cuéntaselo a un adulto.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Phishing"
+      ]
     }
   ]
 }
