@@ -123,11 +123,6 @@
       "name": "Trabajo en equipo"
     },
     {
-      "id": "vela",
-      "subject": "sports",
-      "name": "Vela"
-    },
-    {
       "id": "arte-y-arquitectura",
       "subject": "culture",
       "name": "Arte y arquitectura"
