@@ -710,7 +710,7 @@
       "id": "a-coruna-2",
       "lang": "es",
       "topics": [
-        "vela"
+        "salud-y-ejercicio"
       ],
       "curriculum": {
         "area": "educacio-fisica",
@@ -720,17 +720,17 @@
       "place": "a-coruna",
       "minAge": 10,
       "maxAge": 12,
-      "prompt": "Navegas a vela en la ría de A Coruña y el viento cambia. ¿Qué haces?",
+      "prompt": "Vas en bici por el paseo marítimo y empieza a llover. ¿Qué es lo más seguro?",
       "options": [
-        "Ajustarla al nuevo viento",
-        "Dejarla siempre igual",
-        "Plegarla y remar",
-        "Soltar el timón y esperar"
+        "Frenar y buscar refugio",
+        "Acelerar para llegar",
+        "Seguir igual, sin frenar",
+        "Soltar el manillar"
       ],
       "correct": 0,
-      "explanation": "Si el viento cambia, hay que orientar de nuevo la vela para aprovecharlo y mantener el rumbo.",
+      "explanation": "Con el suelo mojado hay menos agarre: se frena despacio y se busca refugio, sin acelerar.",
       "references": [
-        "https://es.wikipedia.org/wiki/Vela_(deporte)"
+        "https://es.wikipedia.org/wiki/Seguridad_vial"
       ]
     },
     {
@@ -764,7 +764,7 @@
       "id": "valencia-2",
       "lang": "es",
       "topics": [
-        "deportes-tradicionales"
+        "salud-y-ejercicio"
       ],
       "curriculum": {
         "area": "educacio-fisica",
@@ -774,17 +774,17 @@
       "place": "valencia",
       "minAge": 10,
       "maxAge": 12,
-      "prompt": "En la pelota valenciana, deporte tradicional, ¿cómo se golpea la pelota?",
+      "prompt": "En la playa de la Malvarrosa ondea la bandera amarilla. ¿Qué debes hacer?",
       "options": [
-        "Con una raqueta",
-        "Con la mano",
-        "Con un palo",
-        "Con el pie"
+        "Bañarte sin cuidado",
+        "Bañarte con precaución",
+        "No bañarte nunca",
+        "Alejar a todo el mundo"
       ],
       "correct": 1,
-      "explanation": "Se golpea con la mano, protegida a veces con una venda o un guante.",
+      "explanation": "La bandera amarilla pide precaución: bañarse cerca de la orilla y con cuidado.",
       "references": [
-        "https://es.wikipedia.org/wiki/Pelota_valenciana"
+        "https://es.wikipedia.org/wiki/Banderas_de_playa"
       ]
     }
   ]
