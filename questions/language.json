@@ -836,7 +836,7 @@
       "place": "general",
       "minAge": 10,
       "maxAge": 12,
-      "prompt": "¿Qué género cuenta una historia larga en prosa, más extensa que un cuento?",
+      "prompt": "¿Cómo se llama un relato largo en prosa, con muchos personajes y capítulos?",
       "options": [
         "El soneto",
         "La novela",
