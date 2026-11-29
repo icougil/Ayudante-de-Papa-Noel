@@ -674,6 +674,33 @@
       "references": [
         "https://es.wikipedia.org/wiki/Deportividad"
       ]
+    },
+    {
+      "id": "sports-es-022",
+      "lang": "es",
+      "topics": [
+        "salud-y-ejercicio"
+      ],
+      "curriculum": {
+        "area": "educacio-fisica",
+        "block": "vida-activa-i-saludable"
+      },
+      "difficulty": 2,
+      "place": "sevilla",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "En un club de Sevilla preguntan: ¿cuánto ejercicio diario se recomienda a tu edad?",
+      "options": [
+        "15 minutos",
+        "60 minutos",
+        "3 horas",
+        "Ninguno si hay cole"
+      ],
+      "correct": 1,
+      "explanation": "La OMS recomienda a niños y niñas al menos 60 minutos de actividad física al día.",
+      "references": [
+        "https://www.who.int/news-room/fact-sheets/detail/physical-activity"
+      ]
     }
   ]
 }

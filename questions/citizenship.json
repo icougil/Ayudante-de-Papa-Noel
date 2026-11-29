@@ -287,6 +287,60 @@
       "references": [
         "https://es.wikipedia.org/wiki/Democracia"
       ]
+    },
+    {
+      "id": "citizenship-es-011",
+      "lang": "es",
+      "topics": [
+        "emociones-y-relaciones"
+      ],
+      "curriculum": {
+        "area": "valors-civics",
+        "block": "educacio-emocional"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Estás muy nervioso antes de un examen. ¿Qué te ayuda a calmarte?",
+      "options": [
+        "Respirar hondo y despacio",
+        "Aguantar la respiración",
+        "Comer muchos dulces",
+        "Dejar de estudiar del todo"
+      ],
+      "correct": 0,
+      "explanation": "Respirar hondo y despacio relaja el cuerpo y ayuda a controlar los nervios.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Ansiedad"
+      ]
+    },
+    {
+      "id": "citizenship-es-012",
+      "lang": "es",
+      "topics": [
+        "identidad-y-autonomia"
+      ],
+      "curriculum": {
+        "area": "valors-civics",
+        "block": "autoconeixement-i-autonomia-moral"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Un compañero te pide copiar en un examen. ¿Qué es lo más honesto?",
+      "options": [
+        "Dejarle copiar una vez",
+        "Hacerte el distraído",
+        "Cambiar tu examen",
+        "Negarte con amabilidad"
+      ],
+      "correct": 3,
+      "explanation": "Ser honesto es no hacer trampa y decir que no con respeto, aunque cueste.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Honestidad"
+      ]
     }
   ]
 }

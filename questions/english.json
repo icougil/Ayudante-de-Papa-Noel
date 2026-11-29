@@ -609,6 +609,33 @@
       "references": [
         "https://en.wikipedia.org/wiki/Question_mark"
       ]
+    },
+    {
+      "id": "english-en-019",
+      "lang": "en",
+      "topics": [
+        "conversacion-ingles"
+      ],
+      "curriculum": {
+        "area": "llengua-estrangera",
+        "block": "comunicacio-oral"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Which phrase asks politely for a pen?",
+      "options": [
+        "Give me a pen!",
+        "I want a pen now.",
+        "Can I have a pen, please?",
+        "A pen. Quick!"
+      ],
+      "correct": 2,
+      "explanation": "«Please» ({por favor}) and «Can I have…?» ({¿Puedo tener…?}) make a request polite.",
+      "references": [
+        "https://en.wikipedia.org/wiki/Politeness"
+      ]
     }
   ]
 }

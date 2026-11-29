@@ -473,6 +473,61 @@
       "references": [
         "https://es.wikipedia.org/wiki/Progresi%C3%B3n_geom%C3%A9trica"
       ]
+    },
+    {
+      "id": "maths-es-011",
+      "lang": "es",
+      "topics": [
+        "estadistica-y-probabilidad"
+      ],
+      "curriculum": {
+        "area": "matematiques",
+        "block": "sentit-estocastic"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "¿Cuál es la moda de estas notas: 6, 7, 7, 8, 7, 9?",
+      "options": [
+        "7",
+        "6",
+        "8",
+        "9"
+      ],
+      "correct": 0,
+      "explanation": "La moda es el valor que más se repite: el 7 aparece tres veces.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Moda_(estad%C3%ADstica)"
+      ]
+    },
+    {
+      "id": "maths-es-012",
+      "lang": "es",
+      "topics": [
+        "proporcionalidad",
+        "medidas"
+      ],
+      "curriculum": {
+        "area": "matematiques",
+        "block": "sentit-de-la-mesura"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "En un mapa, 1 cm representa 20 km. ¿Cuántos km hay entre dos ciudades a 7 cm?",
+      "options": [
+        "140 km",
+        "27 km",
+        "70 km",
+        "1400 km"
+      ],
+      "correct": 0,
+      "explanation": "Cada cm son 20 km, así que 7 cm son 7 × 20 = 140 km.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Escala_(cartograf%C3%ADa)"
+      ]
     }
   ]
 }

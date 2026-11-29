@@ -392,6 +392,60 @@
       "references": [
         "https://es.wikipedia.org/wiki/Huella_ecol%C3%B3gica"
       ]
+    },
+    {
+      "id": "science-es-009",
+      "lang": "es",
+      "topics": [
+        "seguridad-digital"
+      ],
+      "curriculum": {
+        "area": "medi",
+        "block": "tecnologia-i-digitalitzacio"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "¿Para qué sirve hacer una copia de seguridad de tus fotos?",
+      "options": [
+        "Que ocupen menos espacio",
+        "Que carguen más rápido",
+        "Que nadie las pueda ver",
+        "Recuperarlas si se pierden"
+      ],
+      "correct": 3,
+      "explanation": "La copia guarda tus archivos en otro sitio, así no los pierdes si el aparato se rompe.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Copia_de_seguridad"
+      ]
+    },
+    {
+      "id": "science-es-010",
+      "lang": "es",
+      "topics": [
+        "energia"
+      ],
+      "curriculum": {
+        "area": "medi",
+        "block": "consciencia-ecosocial"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "¿Qué ventaja tiene la energía solar frente al carbón?",
+      "options": [
+        "Funciona igual de noche",
+        "Casi no emite CO₂",
+        "Se agota en pocos años",
+        "Hace más ruido"
+      ],
+      "correct": 1,
+      "explanation": "La solar es renovable y casi no libera CO₂; el carbón se agota y aumenta el efecto invernadero.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Energ%C3%ADa_solar"
+      ]
     }
   ]
 }

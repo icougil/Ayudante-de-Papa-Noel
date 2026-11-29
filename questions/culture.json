@@ -644,6 +644,33 @@
       "references": [
         "https://es.wikipedia.org/wiki/Plano_(cine)"
       ]
+    },
+    {
+      "id": "culture-es-016",
+      "lang": "es",
+      "topics": [
+        "instrumentos-musicales"
+      ],
+      "curriculum": {
+        "area": "educacio-artistica",
+        "block": "musica"
+      },
+      "difficulty": 2,
+      "place": "bilbao",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "La txalaparta vasca se toca golpeando tablones con palos. ¿Qué instrumento es?",
+      "options": [
+        "De viento",
+        "De cuerda frotada",
+        "De percusión",
+        "De cuerda pulsada"
+      ],
+      "correct": 2,
+      "explanation": "La txalaparta suena al golpear tablones de madera con palos: es un instrumento de percusión.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Txalaparta"
+      ]
     }
   ]
 }
