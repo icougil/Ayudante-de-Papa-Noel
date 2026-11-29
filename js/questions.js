@@ -1370,17 +1370,17 @@
       "place": "a-coruna",
       "minAge": 10,
       "maxAge": 12,
-      "prompt": "En 1589, ¿qué mujer defendió A Coruña del ataque de la flota inglesa?",
+      "prompt": "El castillo de San Antón está en el puerto de A Coruña. ¿Para qué se construyó?",
       "options": [
-        "Isabel la Católica",
-        "Agustina de Aragón",
-        "María Pita",
-        "Rosalía de Castro"
+        "Para hacer conciertos",
+        "Para aparcar coches",
+        "Para defender el puerto",
+        "Para jugar al fútbol"
       ],
       "correct": 2,
-      "explanation": "María Pita, vecina de A Coruña, animó a defender la ciudad del ataque inglés de 1589 y es una heroína local.",
+      "explanation": "El castillo de San Antón se construyó para proteger el puerto de los ataques de barcos enemigos.",
       "references": [
-        "https://es.wikipedia.org/wiki/Mar%C3%ADa_Pita"
+        "https://es.wikipedia.org/wiki/Castillo_de_San_Ant%C3%B3n_(La_Coru%C3%B1a)"
       ]
     },
     {
@@ -3099,7 +3099,7 @@
       "lang": "es",
       "subject": "culture",
       "topics": [
-        "arte-y-arquitectura"
+        "escultura-y-artesania"
       ],
       "curriculum": {
         "area": "educacio-artistica",
@@ -3109,17 +3109,17 @@
       "place": "granada",
       "minAge": 10,
       "maxAge": 12,
-      "prompt": "Los azulejos de la Alhambra combinan figuras geométricas. ¿Qué forman?",
+      "prompt": "¿Cómo se hace un mosaico como los de la Alhambra?",
       "options": [
-        "Retratos",
-        "Paisajes",
-        "Bodegones",
-        "Mosaicos"
+        "Con una sola piedra",
+        "Pintando con spray",
+        "Con hojas secas",
+        "Con piezas pequeñas"
       ],
       "correct": 3,
-      "explanation": "Las figuras geométricas se repiten y encajan sin huecos formando mosaicos, no retratos ni paisajes.",
+      "explanation": "Un mosaico se forma juntando muchas piezas pequeñas de colores, como las de un puzle.",
       "references": [
-        "https://es.wikipedia.org/wiki/Alhambra"
+        "https://es.wikipedia.org/wiki/Mosaico"
       ]
     },
     {
@@ -3166,15 +3166,15 @@
       "place": "tenerife",
       "minAge": 10,
       "maxAge": 12,
-      "prompt": "El timple, instrumento típico de Canarias, ¿a qué familia pertenece?",
+      "prompt": "El timple canario es como una guitarra pequeña. ¿Cómo se toca?",
       "options": [
-        "Viento madera",
-        "Percusión",
-        "Cuerda pulsada",
-        "Viento metal"
+        "Soplando",
+        "Con un arco",
+        "Con los dedos",
+        "Con baquetas"
       ],
       "correct": 2,
-      "explanation": "El timple es una guitarra pequeña de cinco cuerdas que se tocan con los dedos: es de cuerda pulsada.",
+      "explanation": "El timple tiene cinco cuerdas y se toca con los dedos, como una guitarra pequeña.",
       "references": [
         "https://es.wikipedia.org/wiki/Timple"
       ]

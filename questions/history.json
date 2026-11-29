@@ -503,17 +503,17 @@
       "place": "a-coruna",
       "minAge": 10,
       "maxAge": 12,
-      "prompt": "En 1589, ¿qué mujer defendió A Coruña del ataque de la flota inglesa?",
+      "prompt": "El castillo de San Antón está en el puerto de A Coruña. ¿Para qué se construyó?",
       "options": [
-        "Isabel la Católica",
-        "Agustina de Aragón",
-        "María Pita",
-        "Rosalía de Castro"
+        "Para hacer conciertos",
+        "Para aparcar coches",
+        "Para defender el puerto",
+        "Para jugar al fútbol"
       ],
       "correct": 2,
-      "explanation": "María Pita, vecina de A Coruña, animó a defender la ciudad del ataque inglés de 1589 y es una heroína local.",
+      "explanation": "El castillo de San Antón se construyó para proteger el puerto de los ataques de barcos enemigos.",
       "references": [
-        "https://es.wikipedia.org/wiki/Mar%C3%ADa_Pita"
+        "https://es.wikipedia.org/wiki/Castillo_de_San_Ant%C3%B3n_(La_Coru%C3%B1a)"
       ]
     }
   ]
