@@ -732,17 +732,17 @@
       "place": "general",
       "minAge": 10,
       "maxAge": 12,
-      "prompt": "«Ciao» is a greeting in which language?",
+      "prompt": "Which language do people speak in Canada, besides English?",
       "options": [
-        "Italian",
         "German",
-        "Dutch",
-        "Greek"
+        "French",
+        "Italian",
+        "Portuguese"
       ],
-      "correct": 0,
-      "explanation": "«Ciao» is how people say hello ({hola}) in Italian ({italiano}).",
+      "correct": 1,
+      "explanation": "In Canada many people speak «French» ({francés}), mostly in Quebec.",
       "references": [
-        "https://en.wikipedia.org/wiki/Ciao"
+        "https://en.wikipedia.org/wiki/Languages_of_Canada"
       ]
     },
     {
@@ -755,21 +755,21 @@
         "area": "llengua-estrangera",
         "block": "educacio-literaria"
       },
-      "difficulty": 2,
+      "difficulty": 1,
       "place": "general",
       "minAge": 10,
       "maxAge": 12,
-      "prompt": "In a story, what is the «plot»?",
+      "prompt": "«Once upon a time» is the start of a…",
       "options": [
-        "The place of the story",
-        "The main character",
-        "The title of the book",
-        "The events of the story"
+        "A recipe",
+        "A letter",
+        "A weather report",
+        "A story"
       ],
       "correct": 3,
-      "explanation": "The «plot» ({argumento}) is the chain of events that happen in a story.",
+      "explanation": "«Once upon a time» ({érase una vez}) is how many stories begin, often fairy tales.",
       "references": [
-        "https://en.wikipedia.org/wiki/Plot_(narrative)"
+        "https://en.wikipedia.org/wiki/Once_upon_a_time"
       ]
     }
   ]

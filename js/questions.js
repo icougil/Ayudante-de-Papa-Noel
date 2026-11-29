@@ -2322,15 +2322,15 @@
       "place": "tenerife",
       "minAge": 10,
       "maxAge": 12,
-      "prompt": "El salto del pastor canario usa una vara larga. ¿Para qué servía antes?",
+      "prompt": "El salto del pastor es un deporte canario. ¿Qué hace el deportista?",
       "options": [
-        "Atar el ganado",
-        "Pescar en el mar",
-        "Cruzar barrancos y laderas",
-        "Cazar conejos"
+        "Nada en el mar",
+        "Lanza una piedra",
+        "Salta con una vara larga",
+        "Corre descalzo"
       ],
       "correct": 2,
-      "explanation": "Los pastores saltaban con la vara para moverse por barrancos y laderas.",
+      "explanation": "Con una vara larga salta barrancos y laderas; antes lo hacían los pastores.",
       "references": [
         "https://es.wikipedia.org/wiki/Salto_del_pastor"
       ]
@@ -3222,17 +3222,17 @@
       "place": "granada",
       "minAge": 10,
       "maxAge": 12,
-      "prompt": "La guitarra flamenca, típica de Granada, ¿cómo produce el sonido?",
+      "prompt": "En Granada, ¿en qué barrio de cuevas se baila flamenco?",
       "options": [
-        "Puntea y rasguea cuerdas",
-        "Soplando por una boquilla",
-        "Golpeando con baquetas",
-        "Frotando con un arco"
+        "En el Sacromonte",
+        "En la Alhambra",
+        "En la Catedral",
+        "En la playa"
       ],
       "correct": 0,
-      "explanation": "Es un instrumento de cuerda: el guitarrista pulsa o rasguea las cuerdas con los dedos.",
+      "explanation": "En el Sacromonte, un barrio de cuevas de Granada, se canta y se baila flamenco.",
       "references": [
-        "https://es.wikipedia.org/wiki/Guitarra_flamenca"
+        "https://es.wikipedia.org/wiki/Sacromonte"
       ]
     },
     {
@@ -4960,17 +4960,17 @@
       "place": "general",
       "minAge": 10,
       "maxAge": 12,
-      "prompt": "En Galicia, además del castellano, ¿qué lengua es cooficial?",
+      "prompt": "¿Cuántas lenguas se hablan en el mundo, aproximadamente?",
       "options": [
-        "Catalán",
-        "Euskera",
-        "Valenciano",
-        "Gallego"
+        "Unas 500",
+        "Solo 50",
+        "Exactamente 24",
+        "Más de 6.000"
       ],
       "correct": 3,
-      "explanation": "El gallego es lengua cooficial en Galicia, junto con el castellano.",
+      "explanation": "Se calcula que en el mundo se hablan más de 6.000 lenguas, y muchas tienen muy pocos hablantes.",
       "references": [
-        "https://es.wikipedia.org/wiki/Idioma_gallego"
+        "https://es.wikipedia.org/wiki/Diversidad_ling%C3%BC%C3%ADstica"
       ]
     },
     {
@@ -5717,17 +5717,17 @@
       "place": "general",
       "minAge": 10,
       "maxAge": 12,
-      "prompt": "«Ciao» is a greeting in which language?",
+      "prompt": "Which language do people speak in Canada, besides English?",
       "options": [
-        "Italian",
         "German",
-        "Dutch",
-        "Greek"
+        "French",
+        "Italian",
+        "Portuguese"
       ],
-      "correct": 0,
-      "explanation": "«Ciao» is how people say hello ({hola}) in Italian ({italiano}).",
+      "correct": 1,
+      "explanation": "In Canada many people speak «French» ({francés}), mostly in Quebec.",
       "references": [
-        "https://en.wikipedia.org/wiki/Ciao"
+        "https://en.wikipedia.org/wiki/Languages_of_Canada"
       ]
     },
     {
@@ -5741,21 +5741,21 @@
         "area": "llengua-estrangera",
         "block": "educacio-literaria"
       },
-      "difficulty": 2,
+      "difficulty": 1,
       "place": "general",
       "minAge": 10,
       "maxAge": 12,
-      "prompt": "In a story, what is the «plot»?",
+      "prompt": "«Once upon a time» is the start of a…",
       "options": [
-        "The place of the story",
-        "The main character",
-        "The title of the book",
-        "The events of the story"
+        "A recipe",
+        "A letter",
+        "A weather report",
+        "A story"
       ],
       "correct": 3,
-      "explanation": "The «plot» ({argumento}) is the chain of events that happen in a story.",
+      "explanation": "«Once upon a time» ({érase una vez}) is how many stories begin, often fairy tales.",
       "references": [
-        "https://en.wikipedia.org/wiki/Plot_(narrative)"
+        "https://en.wikipedia.org/wiki/Once_upon_a_time"
       ]
     },
     {
