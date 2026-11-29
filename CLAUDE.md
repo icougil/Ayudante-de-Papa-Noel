@@ -34,3 +34,6 @@
   so the branch can be played on a phone before merging, and its last version stays playable
   after the merge; only the words show, not the address. Add it right after creating the PR,
   once its number is known.
+- A screenshot goes in the description only when the screen itself changes: a view, a layout,
+  a colour, the app bar, a dialog. When the UI is untouched — questions, question data, docs,
+  build — the PR carries no screenshot; the `Play this branch` link is enough.
