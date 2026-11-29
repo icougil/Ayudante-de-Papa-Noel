@@ -605,6 +605,33 @@
       "references": [
         "https://es.wikipedia.org/wiki/Fuente_de_informaci%C3%B3n"
       ]
+    },
+    {
+      "id": "language-es-020",
+      "lang": "es",
+      "topics": [
+        "expresion-escrita"
+      ],
+      "curriculum": {
+        "area": "llengua-castellana",
+        "block": "expressio-escrita"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "¿Qué usas al terminar un párrafo para empezar otro en otra línea?",
+      "options": [
+        "Coma",
+        "Punto y seguido",
+        "Punto y aparte",
+        "Dos puntos"
+      ],
+      "correct": 2,
+      "explanation": "El punto y aparte cierra un párrafo y el siguiente empieza en una línea nueva; el punto y seguido sigue en la misma.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Punto_(puntuaci%C3%B3n)"
+      ]
     }
   ]
 }

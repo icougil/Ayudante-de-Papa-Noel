@@ -604,6 +604,33 @@
       "references": [
         "https://ca.wikipedia.org/wiki/Andorra"
       ]
+    },
+    {
+      "id": "catalan-ca-022",
+      "lang": "ca",
+      "topics": [
+        "literatura-catalana"
+      ],
+      "curriculum": {
+        "area": "llengua-catalana",
+        "block": "educacio-literaria"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "En un conte, com es diu el personatge que s'enfronta al protagonista?",
+      "options": [
+        "Antagonista",
+        "Narrador",
+        "Il·lustrador",
+        "Autor"
+      ],
+      "correct": 0,
+      "explanation": "L'antagonista és el personatge que s'oposa al protagonista i li crea problemes al llarg de la història.",
+      "references": [
+        "https://ca.wikipedia.org/wiki/Antagonista"
+      ]
     }
   ]
 }

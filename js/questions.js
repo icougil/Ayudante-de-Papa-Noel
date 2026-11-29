@@ -1356,6 +1356,34 @@
       ]
     },
     {
+      "id": "history-es-018",
+      "lang": "es",
+      "subject": "history",
+      "topics": [
+        "guerras-y-batallas"
+      ],
+      "curriculum": {
+        "area": "medi",
+        "block": "societats-i-territoris"
+      },
+      "difficulty": 2,
+      "place": "a-coruna",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "En 1589, ¿qué mujer defendió A Coruña del ataque de la flota inglesa?",
+      "options": [
+        "Isabel la Católica",
+        "Agustina de Aragón",
+        "María Pita",
+        "Rosalía de Castro"
+      ],
+      "correct": 2,
+      "explanation": "María Pita, vecina de A Coruña, animó a defender la ciudad del ataque inglés de 1589 y es una heroína local.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Mar%C3%ADa_Pita"
+      ]
+    },
+    {
       "id": "barcelona-3",
       "lang": "es",
       "subject": "sports",
@@ -2168,6 +2196,118 @@
       ]
     },
     {
+      "id": "sports-es-025",
+      "lang": "es",
+      "subject": "sports",
+      "topics": [
+        "piraguismo"
+      ],
+      "curriculum": {
+        "area": "educacio-fisica",
+        "block": "interaccio-amb-l-entorn"
+      },
+      "difficulty": 1,
+      "place": "a-coruna",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Vas a remar en piragua por la ría de A Coruña. ¿Qué te pones sí o sí?",
+      "options": [
+        "Chaleco salvavidas",
+        "Gorra de lana",
+        "Botas de montaña",
+        "Guantes de boxeo"
+      ],
+      "correct": 0,
+      "explanation": "En el agua se lleva siempre chaleco salvavidas, aunque sepas nadar, para flotar si te caes.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Chaleco_salvavidas"
+      ]
+    },
+    {
+      "id": "sports-es-026",
+      "lang": "es",
+      "subject": "sports",
+      "topics": [
+        "deportes-de-invierno"
+      ],
+      "curriculum": {
+        "area": "educacio-fisica",
+        "block": "resolucio-de-problemes-motrius"
+      },
+      "difficulty": 2,
+      "place": "granada",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Antes de esquiar en Sierra Nevada, ¿qué te ayuda a evitar lesiones?",
+      "options": [
+        "Comer mucho",
+        "Calentar los músculos",
+        "Estar quieto",
+        "Beber solo refresco"
+      ],
+      "correct": 1,
+      "explanation": "Calentar y estirar antes de hacer deporte prepara músculos y articulaciones y reduce el riesgo de lesión.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Estiramiento"
+      ]
+    },
+    {
+      "id": "sports-es-027",
+      "lang": "es",
+      "subject": "sports",
+      "topics": [
+        "trabajo-en-equipo"
+      ],
+      "curriculum": {
+        "area": "educacio-fisica",
+        "block": "autoregulacio-emocional"
+      },
+      "difficulty": 2,
+      "place": "valencia",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Tu equipo pierde el partido en la playa de Valencia. ¿Qué actitud ayuda más?",
+      "options": [
+        "Culpar al árbitro",
+        "Dejar de jugar",
+        "Romper la pelota",
+        "Felicitar y aprender"
+      ],
+      "correct": 3,
+      "explanation": "Aceptar la derrota, felicitar al rival y ver qué mejorar ayuda a controlar el enfado y a jugar en equipo.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Deportividad"
+      ]
+    },
+    {
+      "id": "sports-es-028",
+      "lang": "es",
+      "subject": "sports",
+      "topics": [
+        "deporte-en-la-naturaleza"
+      ],
+      "curriculum": {
+        "area": "educacio-fisica",
+        "block": "vida-activa-i-saludable"
+      },
+      "difficulty": 2,
+      "place": "tenerife",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Subes al Teide: abajo hace calor y arriba frío. ¿Cómo te vistes?",
+      "options": [
+        "Solo con bañador",
+        "Con capas de ropa",
+        "Sin chaqueta",
+        "Con ropa de playa"
+      ],
+      "correct": 1,
+      "explanation": "En la montaña baja la temperatura con la altura. Con capas puedes quitarte o ponerte ropa según el frío.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Parque_nacional_del_Teide"
+      ]
+    },
+    {
       "id": "barcelona-2",
       "lang": "es",
       "subject": "culture",
@@ -2952,6 +3092,91 @@
       "explanation": "El primer plano encuadra solo el rostro; el plano general muestra todo el lugar y el plano entero, el cuerpo completo.",
       "references": [
         "https://es.wikipedia.org/wiki/Plano_(cine)"
+      ]
+    },
+    {
+      "id": "culture-es-020",
+      "lang": "es",
+      "subject": "culture",
+      "topics": [
+        "arte-y-arquitectura"
+      ],
+      "curriculum": {
+        "area": "educacio-artistica",
+        "block": "plastica-i-visual"
+      },
+      "difficulty": 2,
+      "place": "granada",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Los azulejos de la Alhambra combinan figuras geométricas. ¿Qué forman?",
+      "options": [
+        "Retratos",
+        "Paisajes",
+        "Bodegones",
+        "Mosaicos"
+      ],
+      "correct": 3,
+      "explanation": "Las figuras geométricas se repiten y encajan sin huecos formando mosaicos, no retratos ni paisajes.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Alhambra"
+      ]
+    },
+    {
+      "id": "culture-es-021",
+      "lang": "es",
+      "subject": "culture",
+      "topics": [
+        "teatros-y-artes-escenicas"
+      ],
+      "curriculum": {
+        "area": "educacio-artistica",
+        "block": "arts-esceniques"
+      },
+      "difficulty": 1,
+      "place": "valencia",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "En el Palau de les Arts de Valencia se representan óperas. ¿Qué mezclan?",
+      "options": [
+        "Canto, música y teatro",
+        "Solo mimo y silencio",
+        "Magia y circo",
+        "Cine y fotografía"
+      ],
+      "correct": 0,
+      "explanation": "La ópera es teatro cantado con orquesta: los personajes cantan la historia en lugar de hablarla.",
+      "references": [
+        "https://es.wikipedia.org/wiki/%C3%93pera",
+        "https://es.wikipedia.org/wiki/Palau_de_les_Arts_Reina_Sof%C3%ADa"
+      ]
+    },
+    {
+      "id": "culture-es-022",
+      "lang": "es",
+      "subject": "culture",
+      "topics": [
+        "instrumentos-musicales"
+      ],
+      "curriculum": {
+        "area": "educacio-artistica",
+        "block": "musica"
+      },
+      "difficulty": 1,
+      "place": "tenerife",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "El timple, instrumento típico de Canarias, ¿a qué familia pertenece?",
+      "options": [
+        "Viento madera",
+        "Percusión",
+        "Cuerda pulsada",
+        "Viento metal"
+      ],
+      "correct": 2,
+      "explanation": "El timple es una guitarra pequeña de cinco cuerdas que se tocan con los dedos: es de cuerda pulsada.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Timple"
       ]
     },
     {
@@ -4525,6 +4750,34 @@
       ]
     },
     {
+      "id": "language-es-020",
+      "lang": "es",
+      "subject": "language",
+      "topics": [
+        "expresion-escrita"
+      ],
+      "curriculum": {
+        "area": "llengua-castellana",
+        "block": "expressio-escrita"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "¿Qué usas al terminar un párrafo para empezar otro en otra línea?",
+      "options": [
+        "Coma",
+        "Punto y seguido",
+        "Punto y aparte",
+        "Dos puntos"
+      ],
+      "correct": 2,
+      "explanation": "El punto y aparte cierra un párrafo y el siguiente empieza en una línea nueva; el punto y seguido sigue en la misma.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Punto_(puntuaci%C3%B3n)"
+      ]
+    },
+    {
       "id": "general-10",
       "lang": "en",
       "subject": "english",
@@ -5727,6 +5980,34 @@
       "explanation": "Andorra té el català com a única llengua oficial; a Catalunya també ho és el castellà.",
       "references": [
         "https://ca.wikipedia.org/wiki/Andorra"
+      ]
+    },
+    {
+      "id": "catalan-ca-022",
+      "lang": "ca",
+      "subject": "catalan",
+      "topics": [
+        "literatura-catalana"
+      ],
+      "curriculum": {
+        "area": "llengua-catalana",
+        "block": "educacio-literaria"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "En un conte, com es diu el personatge que s'enfronta al protagonista?",
+      "options": [
+        "Antagonista",
+        "Narrador",
+        "Il·lustrador",
+        "Autor"
+      ],
+      "correct": 0,
+      "explanation": "L'antagonista és el personatge que s'oposa al protagonista i li crea problemes al llarg de la història.",
+      "references": [
+        "https://ca.wikipedia.org/wiki/Antagonista"
       ]
     },
     {

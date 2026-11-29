@@ -488,6 +488,33 @@
       "references": [
         "https://es.wikipedia.org/wiki/Guanche"
       ]
+    },
+    {
+      "id": "history-es-018",
+      "lang": "es",
+      "topics": [
+        "guerras-y-batallas"
+      ],
+      "curriculum": {
+        "area": "medi",
+        "block": "societats-i-territoris"
+      },
+      "difficulty": 2,
+      "place": "a-coruna",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "En 1589, ¿qué mujer defendió A Coruña del ataque de la flota inglesa?",
+      "options": [
+        "Isabel la Católica",
+        "Agustina de Aragón",
+        "María Pita",
+        "Rosalía de Castro"
+      ],
+      "correct": 2,
+      "explanation": "María Pita, vecina de A Coruña, animó a defender la ciudad del ataque inglés de 1589 y es una heroína local.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Mar%C3%ADa_Pita"
+      ]
     }
   ]
 }

@@ -812,6 +812,88 @@
       "references": [
         "https://es.wikipedia.org/wiki/Plano_(cine)"
       ]
+    },
+    {
+      "id": "culture-es-020",
+      "lang": "es",
+      "topics": [
+        "arte-y-arquitectura"
+      ],
+      "curriculum": {
+        "area": "educacio-artistica",
+        "block": "plastica-i-visual"
+      },
+      "difficulty": 2,
+      "place": "granada",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Los azulejos de la Alhambra combinan figuras geométricas. ¿Qué forman?",
+      "options": [
+        "Retratos",
+        "Paisajes",
+        "Bodegones",
+        "Mosaicos"
+      ],
+      "correct": 3,
+      "explanation": "Las figuras geométricas se repiten y encajan sin huecos formando mosaicos, no retratos ni paisajes.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Alhambra"
+      ]
+    },
+    {
+      "id": "culture-es-021",
+      "lang": "es",
+      "topics": [
+        "teatros-y-artes-escenicas"
+      ],
+      "curriculum": {
+        "area": "educacio-artistica",
+        "block": "arts-esceniques"
+      },
+      "difficulty": 1,
+      "place": "valencia",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "En el Palau de les Arts de Valencia se representan óperas. ¿Qué mezclan?",
+      "options": [
+        "Canto, música y teatro",
+        "Solo mimo y silencio",
+        "Magia y circo",
+        "Cine y fotografía"
+      ],
+      "correct": 0,
+      "explanation": "La ópera es teatro cantado con orquesta: los personajes cantan la historia en lugar de hablarla.",
+      "references": [
+        "https://es.wikipedia.org/wiki/%C3%93pera",
+        "https://es.wikipedia.org/wiki/Palau_de_les_Arts_Reina_Sof%C3%ADa"
+      ]
+    },
+    {
+      "id": "culture-es-022",
+      "lang": "es",
+      "topics": [
+        "instrumentos-musicales"
+      ],
+      "curriculum": {
+        "area": "educacio-artistica",
+        "block": "musica"
+      },
+      "difficulty": 1,
+      "place": "tenerife",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "El timple, instrumento típico de Canarias, ¿a qué familia pertenece?",
+      "options": [
+        "Viento madera",
+        "Percusión",
+        "Cuerda pulsada",
+        "Viento metal"
+      ],
+      "correct": 2,
+      "explanation": "El timple es una guitarra pequeña de cinco cuerdas que se tocan con los dedos: es de cuerda pulsada.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Timple"
+      ]
     }
   ]
 }
