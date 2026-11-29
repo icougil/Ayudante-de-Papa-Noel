@@ -577,6 +577,33 @@
       "references": [
         "https://ca.wikipedia.org/wiki/Estrofa"
       ]
+    },
+    {
+      "id": "catalan-ca-021",
+      "lang": "ca",
+      "topics": [
+        "lenguas-de-cataluna"
+      ],
+      "curriculum": {
+        "area": "llengua-catalana",
+        "block": "les-llengues-i-els-seus-parlants"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Quin país té el català com a única llengua oficial?",
+      "options": [
+        "Portugal",
+        "Suïssa",
+        "Andorra",
+        "Irlanda"
+      ],
+      "correct": 2,
+      "explanation": "Andorra té el català com a única llengua oficial; a Catalunya també ho és el castellà.",
+      "references": [
+        "https://ca.wikipedia.org/wiki/Andorra"
+      ]
     }
   ]
 }

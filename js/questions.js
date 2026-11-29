@@ -1761,6 +1761,34 @@
       ]
     },
     {
+      "id": "sports-es-022",
+      "lang": "es",
+      "subject": "sports",
+      "topics": [
+        "salud-y-ejercicio"
+      ],
+      "curriculum": {
+        "area": "educacio-fisica",
+        "block": "vida-activa-i-saludable"
+      },
+      "difficulty": 2,
+      "place": "sevilla",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "En un club de Sevilla preguntan: ¿cuánto ejercicio diario se recomienda a tu edad?",
+      "options": [
+        "15 minutos",
+        "60 minutos",
+        "3 horas",
+        "Ninguno si hay cole"
+      ],
+      "correct": 1,
+      "explanation": "La OMS recomienda a niños y niñas al menos 60 minutos de actividad física al día.",
+      "references": [
+        "https://www.who.int/news-room/fact-sheets/detail/physical-activity"
+      ]
+    },
+    {
       "id": "barcelona-2",
       "lang": "es",
       "subject": "culture",
@@ -2378,6 +2406,34 @@
       ]
     },
     {
+      "id": "culture-es-016",
+      "lang": "es",
+      "subject": "culture",
+      "topics": [
+        "instrumentos-musicales"
+      ],
+      "curriculum": {
+        "area": "educacio-artistica",
+        "block": "musica"
+      },
+      "difficulty": 2,
+      "place": "bilbao",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "La txalaparta vasca se toca golpeando tablones con palos. ¿Qué instrumento es?",
+      "options": [
+        "De viento",
+        "De cuerda frotada",
+        "De percusión",
+        "De cuerda pulsada"
+      ],
+      "correct": 2,
+      "explanation": "La txalaparta suena al golpear tablones de madera con palos: es un instrumento de percusión.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Txalaparta"
+      ]
+    },
+    {
       "id": "general-1",
       "lang": "es",
       "subject": "maths",
@@ -2826,6 +2882,63 @@
       ]
     },
     {
+      "id": "maths-es-011",
+      "lang": "es",
+      "subject": "maths",
+      "topics": [
+        "estadistica-y-probabilidad"
+      ],
+      "curriculum": {
+        "area": "matematiques",
+        "block": "sentit-estocastic"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "¿Cuál es la moda de estas notas: 6, 7, 7, 8, 7, 9?",
+      "options": [
+        "7",
+        "6",
+        "8",
+        "9"
+      ],
+      "correct": 0,
+      "explanation": "La moda es el valor que más se repite: el 7 aparece tres veces.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Moda_(estad%C3%ADstica)"
+      ]
+    },
+    {
+      "id": "maths-es-012",
+      "lang": "es",
+      "subject": "maths",
+      "topics": [
+        "proporcionalidad",
+        "medidas"
+      ],
+      "curriculum": {
+        "area": "matematiques",
+        "block": "sentit-de-la-mesura"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "En un mapa, 1 cm representa 20 km. ¿Cuántos km hay entre dos ciudades a 7 cm?",
+      "options": [
+        "140 km",
+        "27 km",
+        "70 km",
+        "1400 km"
+      ],
+      "correct": 0,
+      "explanation": "Cada cm son 20 km, así que 7 cm son 7 × 20 = 140 km.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Escala_(cartograf%C3%ADa)"
+      ]
+    },
+    {
       "id": "general-5",
       "lang": "es",
       "subject": "science",
@@ -3187,6 +3300,62 @@
       "explanation": "Andar o ir en bici no emite gases contaminantes, así que reduce la huella ecológica de cada día.",
       "references": [
         "https://es.wikipedia.org/wiki/Huella_ecol%C3%B3gica"
+      ]
+    },
+    {
+      "id": "science-es-009",
+      "lang": "es",
+      "subject": "science",
+      "topics": [
+        "seguridad-digital"
+      ],
+      "curriculum": {
+        "area": "medi",
+        "block": "tecnologia-i-digitalitzacio"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "¿Para qué sirve hacer una copia de seguridad de tus fotos?",
+      "options": [
+        "Que ocupen menos espacio",
+        "Que carguen más rápido",
+        "Que nadie las pueda ver",
+        "Recuperarlas si se pierden"
+      ],
+      "correct": 3,
+      "explanation": "La copia guarda tus archivos en otro sitio, así no los pierdes si el aparato se rompe.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Copia_de_seguridad"
+      ]
+    },
+    {
+      "id": "science-es-010",
+      "lang": "es",
+      "subject": "science",
+      "topics": [
+        "energia"
+      ],
+      "curriculum": {
+        "area": "medi",
+        "block": "consciencia-ecosocial"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "¿Qué ventaja tiene la energía solar frente al carbón?",
+      "options": [
+        "Funciona igual de noche",
+        "Casi no emite CO₂",
+        "Se agota en pocos años",
+        "Hace más ruido"
+      ],
+      "correct": 1,
+      "explanation": "La solar es renovable y casi no libera CO₂; el carbón se agota y aumenta el efecto invernadero.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Energ%C3%ADa_solar"
       ]
     },
     {
@@ -4368,6 +4537,34 @@
       ]
     },
     {
+      "id": "english-en-019",
+      "lang": "en",
+      "subject": "english",
+      "topics": [
+        "conversacion-ingles"
+      ],
+      "curriculum": {
+        "area": "llengua-estrangera",
+        "block": "comunicacio-oral"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Which phrase asks politely for a pen?",
+      "options": [
+        "Give me a pen!",
+        "I want a pen now.",
+        "Can I have a pen, please?",
+        "A pen. Quick!"
+      ],
+      "correct": 2,
+      "explanation": "«Please» ({por favor}) and «Can I have…?» ({¿Puedo tener…?}) make a request polite.",
+      "references": [
+        "https://en.wikipedia.org/wiki/Politeness"
+      ]
+    },
+    {
       "id": "catalan-ca-001",
       "lang": "ca",
       "subject": "catalan",
@@ -4928,6 +5125,34 @@
       ]
     },
     {
+      "id": "catalan-ca-021",
+      "lang": "ca",
+      "subject": "catalan",
+      "topics": [
+        "lenguas-de-cataluna"
+      ],
+      "curriculum": {
+        "area": "llengua-catalana",
+        "block": "les-llengues-i-els-seus-parlants"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Quin país té el català com a única llengua oficial?",
+      "options": [
+        "Portugal",
+        "Suïssa",
+        "Andorra",
+        "Irlanda"
+      ],
+      "correct": 2,
+      "explanation": "Andorra té el català com a única llengua oficial; a Catalunya també ho és el castellà.",
+      "references": [
+        "https://ca.wikipedia.org/wiki/Andorra"
+      ]
+    },
+    {
       "id": "citizenship-es-001",
       "lang": "es",
       "subject": "citizenship",
@@ -5205,6 +5430,62 @@
       "explanation": "En una democracia la ciudadanía elige a sus representantes votando en elecciones libres.",
       "references": [
         "https://es.wikipedia.org/wiki/Democracia"
+      ]
+    },
+    {
+      "id": "citizenship-es-011",
+      "lang": "es",
+      "subject": "citizenship",
+      "topics": [
+        "emociones-y-relaciones"
+      ],
+      "curriculum": {
+        "area": "valors-civics",
+        "block": "educacio-emocional"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Estás muy nervioso antes de un examen. ¿Qué te ayuda a calmarte?",
+      "options": [
+        "Respirar hondo y despacio",
+        "Aguantar la respiración",
+        "Comer muchos dulces",
+        "Dejar de estudiar del todo"
+      ],
+      "correct": 0,
+      "explanation": "Respirar hondo y despacio relaja el cuerpo y ayuda a controlar los nervios.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Ansiedad"
+      ]
+    },
+    {
+      "id": "citizenship-es-012",
+      "lang": "es",
+      "subject": "citizenship",
+      "topics": [
+        "identidad-y-autonomia"
+      ],
+      "curriculum": {
+        "area": "valors-civics",
+        "block": "autoconeixement-i-autonomia-moral"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Un compañero te pide copiar en un examen. ¿Qué es lo más honesto?",
+      "options": [
+        "Dejarle copiar una vez",
+        "Hacerte el distraído",
+        "Cambiar tu examen",
+        "Negarte con amabilidad"
+      ],
+      "correct": 3,
+      "explanation": "Ser honesto es no hacer trampa y decir que no con respeto, aunque cueste.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Honestidad"
       ]
     }
   ];
