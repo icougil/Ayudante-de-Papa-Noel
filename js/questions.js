@@ -3208,6 +3208,34 @@
       ]
     },
     {
+      "id": "culture-es-023",
+      "lang": "es",
+      "subject": "culture",
+      "topics": [
+        "cine-y-audiovisual"
+      ],
+      "curriculum": {
+        "area": "educacio-artistica",
+        "block": "audiovisual"
+      },
+      "difficulty": 2,
+      "place": "valencia",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Un vídeo con imágenes reales muestra cómo se construye una falla. ¿Qué género es?",
+      "options": [
+        "Dibujos animados",
+        "Ciencia ficción",
+        "Documental",
+        "Musical"
+      ],
+      "correct": 2,
+      "explanation": "Un documental enseña la realidad con imágenes reales; no cuenta una historia inventada.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Documental"
+      ]
+    },
+    {
       "id": "general-1",
       "lang": "es",
       "subject": "maths",
@@ -3797,6 +3825,90 @@
       ]
     },
     {
+      "id": "maths-es-016",
+      "lang": "es",
+      "subject": "maths",
+      "topics": [
+        "geometria-y-medidas"
+      ],
+      "curriculum": {
+        "area": "matematiques",
+        "block": "sentit-espacial"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "¿Cuántos ejes de simetría tiene un cuadrado?",
+      "options": [
+        "1",
+        "4",
+        "2",
+        "8"
+      ],
+      "correct": 1,
+      "explanation": "Un cuadrado se dobla en dos mitades iguales por 2 diagonales y por 2 líneas medias: 4 ejes.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Simetr%C3%ADa_axial"
+      ]
+    },
+    {
+      "id": "maths-es-017",
+      "lang": "es",
+      "subject": "maths",
+      "topics": [
+        "algebra-y-patrones"
+      ],
+      "curriculum": {
+        "area": "matematiques",
+        "block": "sentit-algebraic"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "¿Qué desigualdad es verdadera?",
+      "options": [
+        "6 × 4 < 5 × 5",
+        "24 > 25",
+        "9 + 8 < 16",
+        "7 × 3 = 20"
+      ],
+      "correct": 0,
+      "explanation": "6 × 4 = 24 y 5 × 5 = 25, y 24 es menor que 25. Las otras tres son falsas.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Desigualdad_matem%C3%A1tica"
+      ]
+    },
+    {
+      "id": "maths-es-018",
+      "lang": "es",
+      "subject": "maths",
+      "topics": [
+        "estadistica-y-probabilidad"
+      ],
+      "curriculum": {
+        "area": "matematiques",
+        "block": "sentit-estocastic"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "¿Cuál es la mediana de los datos 2, 9, 4, 7, 3?",
+      "options": [
+        "5",
+        "3",
+        "7",
+        "4"
+      ],
+      "correct": 3,
+      "explanation": "Ordenados: 2, 3, 4, 7, 9. El valor del centro es 4.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Mediana_(estad%C3%ADstica)"
+      ]
+    },
+    {
       "id": "general-5",
       "lang": "es",
       "subject": "science",
@@ -4214,6 +4326,34 @@
       "explanation": "La solar es renovable y casi no libera CO₂; el carbón se agota y aumenta el efecto invernadero.",
       "references": [
         "https://es.wikipedia.org/wiki/Energ%C3%ADa_solar"
+      ]
+    },
+    {
+      "id": "science-es-011",
+      "lang": "es",
+      "subject": "science",
+      "topics": [
+        "pensamiento-computacional"
+      ],
+      "curriculum": {
+        "area": "medi",
+        "block": "tecnologia-i-digitalitzacio"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "En un proyecto de diseño, ¿qué haces después de construir el prototipo?",
+      "options": [
+        "Probarlo y mejorarlo",
+        "Venderlo ya",
+        "Tirarlo",
+        "Cambiar de problema"
+      ],
+      "correct": 0,
+      "explanation": "Un prototipo es un primer modelo: se prueba con personas y se mejora antes de la versión final.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Design_thinking"
       ]
     },
     {
@@ -4974,6 +5114,62 @@
       ]
     },
     {
+      "id": "language-es-026",
+      "lang": "es",
+      "subject": "language",
+      "topics": [
+        "comunicacion-oral"
+      ],
+      "curriculum": {
+        "area": "llengua-castellana",
+        "block": "comunicacio-oral"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "En un debate, no estás de acuerdo con un compañero. ¿Qué haces?",
+      "options": [
+        "Grito más fuerte",
+        "Lo interrumpo",
+        "Argumento con respeto",
+        "Me callo y me enfado"
+      ],
+      "correct": 2,
+      "explanation": "Un debate pide turnos y argumentos, y respetar la opinión del otro.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Debate"
+      ]
+    },
+    {
+      "id": "language-es-027",
+      "lang": "es",
+      "subject": "language",
+      "topics": [
+        "comprension-lectora"
+      ],
+      "curriculum": {
+        "area": "llengua-castellana",
+        "block": "comprensio-lectora"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Si no entiendes una palabra al leer, ¿qué haces primero?",
+      "options": [
+        "Saltar todo el texto",
+        "Deducirla por el contexto",
+        "Inventarla sin más",
+        "Dejar de leer"
+      ],
+      "correct": 1,
+      "explanation": "Las frases de alrededor dan pistas; si no basta, se busca en el diccionario.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Comprensi%C3%B3n_de_lectura"
+      ]
+    },
+    {
       "id": "general-10",
       "lang": "en",
       "subject": "english",
@@ -5728,6 +5924,34 @@
       "explanation": "«Once upon a time» ({érase una vez}) is how many stories begin, often fairy tales.",
       "references": [
         "https://en.wikipedia.org/wiki/Once_upon_a_time"
+      ]
+    },
+    {
+      "id": "english-en-025",
+      "lang": "en",
+      "subject": "english",
+      "topics": [
+        "conversacion-ingles"
+      ],
+      "curriculum": {
+        "area": "llengua-estrangera",
+        "block": "comunicacio-oral"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "You do not understand your teacher. What can you say?",
+      "options": [
+        "Can you repeat, please?",
+        "Goodbye!",
+        "Happy birthday!",
+        "I am ten."
+      ],
+      "correct": 0,
+      "explanation": "«Repeat» ({repetir}) is polite: «Can you repeat, please?» ({¿puedes repetir, por favor?}).",
+      "references": [
+        "https://dictionary.cambridge.org/dictionary/english/repeat"
       ]
     },
     {
@@ -6487,6 +6711,34 @@
       ]
     },
     {
+      "id": "catalan-ca-028",
+      "lang": "ca",
+      "subject": "catalan",
+      "topics": [
+        "comunicacion-oral-catalana"
+      ],
+      "curriculum": {
+        "area": "llengua-catalana",
+        "block": "comunicacio-oral"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Quina és la millor manera de començar una exposició oral?",
+      "options": [
+        "Acabar de seguida",
+        "Llegir sense mirar",
+        "Presentar el tema",
+        "Demanar disculpes"
+      ],
+      "correct": 2,
+      "explanation": "Una bona exposició comença dient de què parlaràs, perquè el públic et segueixi.",
+      "references": [
+        "https://ca.wikipedia.org/wiki/Exposici%C3%B3_oral"
+      ]
+    },
+    {
       "id": "citizenship-es-001",
       "lang": "es",
       "subject": "citizenship",
@@ -6904,6 +7156,34 @@
       "explanation": "El aceite usado no va por el desagüe: se lleva al punto limpio para reciclarlo.",
       "references": [
         "https://es.wikipedia.org/wiki/Punto_limpio"
+      ]
+    },
+    {
+      "id": "citizenship-es-016",
+      "lang": "es",
+      "subject": "citizenship",
+      "topics": [
+        "emociones-y-relaciones"
+      ],
+      "curriculum": {
+        "area": "valors-civics",
+        "block": "educacio-emocional"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Fallas un gol y te sientes mal. ¿Qué pensamiento cuida mejor tu autoestima?",
+      "options": [
+        "Soy el peor jugador",
+        "Nunca más jugaré",
+        "Fue culpa de todos",
+        "Puedo mejorar con práctica"
+      ],
+      "correct": 3,
+      "explanation": "Aceptar un error y querer mejorar nos da confianza en nosotros mismos.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Autoestima"
       ]
     }
   ];

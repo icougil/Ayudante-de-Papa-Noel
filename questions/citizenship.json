@@ -422,6 +422,33 @@
       "references": [
         "https://es.wikipedia.org/wiki/Punto_limpio"
       ]
+    },
+    {
+      "id": "citizenship-es-016",
+      "lang": "es",
+      "topics": [
+        "emociones-y-relaciones"
+      ],
+      "curriculum": {
+        "area": "valors-civics",
+        "block": "educacio-emocional"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Fallas un gol y te sientes mal. ¿Qué pensamiento cuida mejor tu autoestima?",
+      "options": [
+        "Soy el peor jugador",
+        "Nunca más jugaré",
+        "Fue culpa de todos",
+        "Puedo mejorar con práctica"
+      ],
+      "correct": 3,
+      "explanation": "Aceptar un error y querer mejorar nos da confianza en nosotros mismos.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Autoestima"
+      ]
     }
   ]
 }

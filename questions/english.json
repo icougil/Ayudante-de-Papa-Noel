@@ -771,6 +771,33 @@
       "references": [
         "https://en.wikipedia.org/wiki/Once_upon_a_time"
       ]
+    },
+    {
+      "id": "english-en-025",
+      "lang": "en",
+      "topics": [
+        "conversacion-ingles"
+      ],
+      "curriculum": {
+        "area": "llengua-estrangera",
+        "block": "comunicacio-oral"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "You do not understand your teacher. What can you say?",
+      "options": [
+        "Can you repeat, please?",
+        "Goodbye!",
+        "Happy birthday!",
+        "I am ten."
+      ],
+      "correct": 0,
+      "explanation": "«Repeat» ({repetir}) is polite: «Can you repeat, please?» ({¿puedes repetir, por favor?}).",
+      "references": [
+        "https://dictionary.cambridge.org/dictionary/english/repeat"
+      ]
     }
   ]
 }

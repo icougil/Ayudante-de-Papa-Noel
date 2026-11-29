@@ -766,6 +766,33 @@
       "references": [
         "https://ca.wikipedia.org/wiki/Redacci%C3%B3"
       ]
+    },
+    {
+      "id": "catalan-ca-028",
+      "lang": "ca",
+      "topics": [
+        "comunicacion-oral-catalana"
+      ],
+      "curriculum": {
+        "area": "llengua-catalana",
+        "block": "comunicacio-oral"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Quina és la millor manera de començar una exposició oral?",
+      "options": [
+        "Acabar de seguida",
+        "Llegir sense mirar",
+        "Presentar el tema",
+        "Demanar disculpes"
+      ],
+      "correct": 2,
+      "explanation": "Una bona exposició comença dient de què parlaràs, perquè el públic et segueixi.",
+      "references": [
+        "https://ca.wikipedia.org/wiki/Exposici%C3%B3_oral"
+      ]
     }
   ]
 }

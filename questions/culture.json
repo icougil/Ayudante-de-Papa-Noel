@@ -894,6 +894,33 @@
       "references": [
         "https://es.wikipedia.org/wiki/Timple"
       ]
+    },
+    {
+      "id": "culture-es-023",
+      "lang": "es",
+      "topics": [
+        "cine-y-audiovisual"
+      ],
+      "curriculum": {
+        "area": "educacio-artistica",
+        "block": "audiovisual"
+      },
+      "difficulty": 2,
+      "place": "valencia",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Un vídeo con imágenes reales muestra cómo se construye una falla. ¿Qué género es?",
+      "options": [
+        "Dibujos animados",
+        "Ciencia ficción",
+        "Documental",
+        "Musical"
+      ],
+      "correct": 2,
+      "explanation": "Un documental enseña la realidad con imágenes reales; no cuenta una historia inventada.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Documental"
+      ]
     }
   ]
 }
