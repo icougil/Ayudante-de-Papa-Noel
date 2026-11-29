@@ -713,6 +713,60 @@
       "references": [
         "https://es.wikipedia.org/wiki/Comprensi%C3%B3n_lectora"
       ]
+    },
+    {
+      "id": "language-es-024",
+      "lang": "es",
+      "topics": [
+        "diversidad-linguistica"
+      ],
+      "curriculum": {
+        "area": "llengua-castellana",
+        "block": "les-llengues-i-els-seus-parlants"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "¿Qué lengua es oficial en la Comunidad Valenciana, junto al castellano?",
+      "options": [
+        "Gallego",
+        "Euskera",
+        "Aranés",
+        "Valenciano"
+      ],
+      "correct": 3,
+      "explanation": "En la Comunidad Valenciana son oficiales el castellano y el valenciano: España tiene varias lenguas cooficiales.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Lenguas_de_España"
+      ]
+    },
+    {
+      "id": "language-es-025",
+      "lang": "es",
+      "topics": [
+        "alfabetizacion-informacional"
+      ],
+      "curriculum": {
+        "area": "llengua-castellana",
+        "block": "alfabetitzacio-informacional"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "En una página web, ¿para qué sirve mirar su fecha de publicación?",
+      "options": [
+        "Quién la escribió",
+        "Si está actualizada",
+        "Cuántas visitas tiene",
+        "Si es gratis"
+      ],
+      "correct": 1,
+      "explanation": "La fecha ayuda a saber si los datos siguen vigentes o se han quedado antiguos.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Alfabetización_informacional"
+      ]
     }
   ]
 }

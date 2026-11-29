@@ -712,6 +712,60 @@
       "references": [
         "https://ca.wikipedia.org/wiki/Llengües_romàniques"
       ]
+    },
+    {
+      "id": "catalan-ca-026",
+      "lang": "ca",
+      "topics": [
+        "comunicacion-oral-catalana"
+      ],
+      "curriculum": {
+        "area": "llengua-catalana",
+        "block": "comunicacio-oral"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Algú diu «estic bé» amb veu baixa i el cap cot. Què comunica el seu cos?",
+      "options": [
+        "Que està molt content",
+        "Que té molta gana",
+        "Que potser no es troba bé",
+        "Que vol jugar"
+      ],
+      "correct": 2,
+      "explanation": "El to de veu i els gestos també comuniquen: poden dir que algú sent una cosa diferent de la que diu.",
+      "references": [
+        "https://ca.wikipedia.org/wiki/Comunicació_no_verbal"
+      ]
+    },
+    {
+      "id": "catalan-ca-027",
+      "lang": "ca",
+      "topics": [
+        "expresion-escrita-catalana"
+      ],
+      "curriculum": {
+        "area": "llengua-catalana",
+        "block": "expressio-escrita"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Al teu text hi ha molts «i després». Què pots fer per millorar-lo?",
+      "options": [
+        "Variar els connectors",
+        "Repetir-ne més",
+        "Escriure-ho en majúscules",
+        "Esborrar els punts"
+      ],
+      "correct": 0,
+      "explanation": "Connectors com «després», «més tard» o «finalment» donen varietat i fan que el text s'entengui millor.",
+      "references": [
+        "https://ca.wikipedia.org/wiki/Connector_textual"
+      ]
     }
   ]
 }

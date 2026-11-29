@@ -368,6 +368,60 @@
       "references": [
         "https://www.is4k.es/"
       ]
+    },
+    {
+      "id": "citizenship-es-014",
+      "lang": "es",
+      "topics": [
+        "drets-i-democracia"
+      ],
+      "curriculum": {
+        "area": "valors-civics",
+        "block": "societat-justicia-i-democracia"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Dos compañeros discuten por un juego. ¿Qué solución respeta la paz y el diálogo?",
+      "options": [
+        "Gritar más fuerte",
+        "Dejar de hablarse",
+        "Dialogar y buscar acuerdo",
+        "Que decida solo uno"
+      ],
+      "correct": 2,
+      "explanation": "La paz se construye dialogando, escuchando a los demás y buscando un acuerdo sin violencia.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Resolución_de_conflictos"
+      ]
+    },
+    {
+      "id": "citizenship-ca-002",
+      "lang": "ca",
+      "topics": [
+        "sostenibilidad"
+      ],
+      "curriculum": {
+        "area": "valors-civics",
+        "block": "sostenibilitat-i-etica-ambiental"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Per fer menys residus a la compra, quina bossa és la millor opció?",
+      "options": [
+        "Una de plàstic cada cop",
+        "Una de tela reutilitzable",
+        "Una de paper d'un sol ús",
+        "Una de plàstic fina"
+      ],
+      "correct": 1,
+      "explanation": "Reutilitzar abans que llençar és consum responsable: una bossa de tela serveix moltes vegades.",
+      "references": [
+        "https://ca.wikipedia.org/wiki/Reciclatge"
+      ]
     }
   ]
 }

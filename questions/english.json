@@ -717,6 +717,60 @@
       "references": [
         "https://learnenglish.britishcouncil.org/skills/reading"
       ]
+    },
+    {
+      "id": "english-en-023",
+      "lang": "en",
+      "topics": [
+        "idiomas-ingles"
+      ],
+      "curriculum": {
+        "area": "llengua-estrangera",
+        "block": "les-llengues-i-els-seus-parlants"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "In which of these countries do people speak English as a first language?",
+      "options": [
+        "Australia",
+        "Brazil",
+        "Japan",
+        "Mexico"
+      ],
+      "correct": 0,
+      "explanation": "People in «Australia» ({Australia}) speak English; in «Brazil» ({Brasil}) they speak Portuguese.",
+      "references": [
+        "https://en.wikipedia.org/wiki/List_of_countries_and_territories_where_English_is_an_official_language"
+      ]
+    },
+    {
+      "id": "english-en-024",
+      "lang": "en",
+      "topics": [
+        "literatura-ingles"
+      ],
+      "curriculum": {
+        "area": "llengua-estrangera",
+        "block": "educacio-literaria"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "In a story, what is a «villain»?",
+      "options": [
+        "The hero of the story",
+        "The place of the story",
+        "The last page",
+        "The bad character"
+      ],
+      "correct": 3,
+      "explanation": "A «villain» ({villano}) is the bad character who tries to stop the hero ({héroe}) in a story.",
+      "references": [
+        "https://en.wikipedia.org/wiki/Villain"
+      ]
     }
   ]
 }

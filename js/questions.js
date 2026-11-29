@@ -3741,6 +3741,34 @@
       ]
     },
     {
+      "id": "maths-es-015",
+      "lang": "es",
+      "subject": "maths",
+      "topics": [
+        "estadistica-y-probabilidad"
+      ],
+      "curriculum": {
+        "area": "matematiques",
+        "block": "sentit-estocastic"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Cinco amigos recogen 8, 9, 11, 12 y 14 cromos. ¿Cuál es la mediana?",
+      "options": [
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "correct": 2,
+      "explanation": "La mediana es el valor central con los datos ordenados: el tercero de cinco, es decir, 11.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Mediana_(estadística)"
+      ]
+    },
+    {
       "id": "general-5",
       "lang": "es",
       "subject": "science",
@@ -4158,6 +4186,34 @@
       "explanation": "La solar es renovable y casi no libera CO₂; el carbón se agota y aumenta el efecto invernadero.",
       "references": [
         "https://es.wikipedia.org/wiki/Energ%C3%ADa_solar"
+      ]
+    },
+    {
+      "id": "science-es-011",
+      "lang": "es",
+      "subject": "science",
+      "topics": [
+        "pensamiento-computacional"
+      ],
+      "curriculum": {
+        "area": "medi",
+        "block": "tecnologia-i-digitalitzacio"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "En programación, ¿cómo se llama repetir una instrucción varias veces seguidas?",
+      "options": [
+        "Un bucle",
+        "Un error",
+        "Una variable",
+        "Un archivo"
+      ],
+      "correct": 0,
+      "explanation": "Un bucle repite instrucciones: en vez de escribir «avanza» 10 veces, se dice «repite 10 veces avanza».",
+      "references": [
+        "https://es.wikipedia.org/wiki/Bucle_(programación)"
       ]
     },
     {
@@ -4862,6 +4918,62 @@
       ]
     },
     {
+      "id": "language-es-024",
+      "lang": "es",
+      "subject": "language",
+      "topics": [
+        "diversidad-linguistica"
+      ],
+      "curriculum": {
+        "area": "llengua-castellana",
+        "block": "les-llengues-i-els-seus-parlants"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "¿Qué lengua es oficial en la Comunidad Valenciana, junto al castellano?",
+      "options": [
+        "Gallego",
+        "Euskera",
+        "Aranés",
+        "Valenciano"
+      ],
+      "correct": 3,
+      "explanation": "En la Comunidad Valenciana son oficiales el castellano y el valenciano: España tiene varias lenguas cooficiales.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Lenguas_de_España"
+      ]
+    },
+    {
+      "id": "language-es-025",
+      "lang": "es",
+      "subject": "language",
+      "topics": [
+        "alfabetizacion-informacional"
+      ],
+      "curriculum": {
+        "area": "llengua-castellana",
+        "block": "alfabetitzacio-informacional"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "En una página web, ¿para qué sirve mirar su fecha de publicación?",
+      "options": [
+        "Quién la escribió",
+        "Si está actualizada",
+        "Cuántas visitas tiene",
+        "Si es gratis"
+      ],
+      "correct": 1,
+      "explanation": "La fecha ayuda a saber si los datos siguen vigentes o se han quedado antiguos.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Alfabetización_informacional"
+      ]
+    },
+    {
       "id": "general-10",
       "lang": "en",
       "subject": "english",
@@ -5560,6 +5672,62 @@
       "explanation": "The «sign» ({cartel}) says the shop opens at 9, so at 8 it is still closed.",
       "references": [
         "https://learnenglish.britishcouncil.org/skills/reading"
+      ]
+    },
+    {
+      "id": "english-en-023",
+      "lang": "en",
+      "subject": "english",
+      "topics": [
+        "idiomas-ingles"
+      ],
+      "curriculum": {
+        "area": "llengua-estrangera",
+        "block": "les-llengues-i-els-seus-parlants"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "In which of these countries do people speak English as a first language?",
+      "options": [
+        "Australia",
+        "Brazil",
+        "Japan",
+        "Mexico"
+      ],
+      "correct": 0,
+      "explanation": "People in «Australia» ({Australia}) speak English; in «Brazil» ({Brasil}) they speak Portuguese.",
+      "references": [
+        "https://en.wikipedia.org/wiki/List_of_countries_and_territories_where_English_is_an_official_language"
+      ]
+    },
+    {
+      "id": "english-en-024",
+      "lang": "en",
+      "subject": "english",
+      "topics": [
+        "literatura-ingles"
+      ],
+      "curriculum": {
+        "area": "llengua-estrangera",
+        "block": "educacio-literaria"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "In a story, what is a «villain»?",
+      "options": [
+        "The hero of the story",
+        "The place of the story",
+        "The last page",
+        "The bad character"
+      ],
+      "correct": 3,
+      "explanation": "A «villain» ({villano}) is the bad character who tries to stop the hero ({héroe}) in a story.",
+      "references": [
+        "https://en.wikipedia.org/wiki/Villain"
       ]
     },
     {
@@ -6263,6 +6431,62 @@
       ]
     },
     {
+      "id": "catalan-ca-026",
+      "lang": "ca",
+      "subject": "catalan",
+      "topics": [
+        "comunicacion-oral-catalana"
+      ],
+      "curriculum": {
+        "area": "llengua-catalana",
+        "block": "comunicacio-oral"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Algú diu «estic bé» amb veu baixa i el cap cot. Què comunica el seu cos?",
+      "options": [
+        "Que està molt content",
+        "Que té molta gana",
+        "Que potser no es troba bé",
+        "Que vol jugar"
+      ],
+      "correct": 2,
+      "explanation": "El to de veu i els gestos també comuniquen: poden dir que algú sent una cosa diferent de la que diu.",
+      "references": [
+        "https://ca.wikipedia.org/wiki/Comunicació_no_verbal"
+      ]
+    },
+    {
+      "id": "catalan-ca-027",
+      "lang": "ca",
+      "subject": "catalan",
+      "topics": [
+        "expresion-escrita-catalana"
+      ],
+      "curriculum": {
+        "area": "llengua-catalana",
+        "block": "expressio-escrita"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Al teu text hi ha molts «i després». Què pots fer per millorar-lo?",
+      "options": [
+        "Variar els connectors",
+        "Repetir-ne més",
+        "Escriure-ho en majúscules",
+        "Esborrar els punts"
+      ],
+      "correct": 0,
+      "explanation": "Connectors com «després», «més tard» o «finalment» donen varietat i fan que el text s'entengui millor.",
+      "references": [
+        "https://ca.wikipedia.org/wiki/Connector_textual"
+      ]
+    },
+    {
       "id": "citizenship-es-001",
       "lang": "es",
       "subject": "citizenship",
@@ -6624,6 +6848,62 @@
       "explanation": "No debes dar datos personales a desconocidos en internet; avisa a un adulto de confianza.",
       "references": [
         "https://www.is4k.es/"
+      ]
+    },
+    {
+      "id": "citizenship-es-014",
+      "lang": "es",
+      "subject": "citizenship",
+      "topics": [
+        "drets-i-democracia"
+      ],
+      "curriculum": {
+        "area": "valors-civics",
+        "block": "societat-justicia-i-democracia"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Dos compañeros discuten por un juego. ¿Qué solución respeta la paz y el diálogo?",
+      "options": [
+        "Gritar más fuerte",
+        "Dejar de hablarse",
+        "Dialogar y buscar acuerdo",
+        "Que decida solo uno"
+      ],
+      "correct": 2,
+      "explanation": "La paz se construye dialogando, escuchando a los demás y buscando un acuerdo sin violencia.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Resolución_de_conflictos"
+      ]
+    },
+    {
+      "id": "citizenship-ca-002",
+      "lang": "ca",
+      "subject": "citizenship",
+      "topics": [
+        "sostenibilidad"
+      ],
+      "curriculum": {
+        "area": "valors-civics",
+        "block": "sostenibilitat-i-etica-ambiental"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Per fer menys residus a la compra, quina bossa és la millor opció?",
+      "options": [
+        "Una de plàstic cada cop",
+        "Una de tela reutilitzable",
+        "Una de paper d'un sol ús",
+        "Una de plàstic fina"
+      ],
+      "correct": 1,
+      "explanation": "Reutilitzar abans que llençar és consum responsable: una bossa de tela serveix moltes vegades.",
+      "references": [
+        "https://ca.wikipedia.org/wiki/Reciclatge"
       ]
     }
   ];

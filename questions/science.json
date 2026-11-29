@@ -446,6 +446,33 @@
       "references": [
         "https://es.wikipedia.org/wiki/Energ%C3%ADa_solar"
       ]
+    },
+    {
+      "id": "science-es-011",
+      "lang": "es",
+      "topics": [
+        "pensamiento-computacional"
+      ],
+      "curriculum": {
+        "area": "medi",
+        "block": "tecnologia-i-digitalitzacio"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "En programación, ¿cómo se llama repetir una instrucción varias veces seguidas?",
+      "options": [
+        "Un bucle",
+        "Un error",
+        "Una variable",
+        "Un archivo"
+      ],
+      "correct": 0,
+      "explanation": "Un bucle repite instrucciones: en vez de escribir «avanza» 10 veces, se dice «repite 10 veces avanza».",
+      "references": [
+        "https://es.wikipedia.org/wiki/Bucle_(programación)"
+      ]
     }
   ]
 }

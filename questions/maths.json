@@ -582,6 +582,33 @@
       "references": [
         "https://es.wikipedia.org/wiki/Sucesi%C3%B3n_matem%C3%A1tica"
       ]
+    },
+    {
+      "id": "maths-es-015",
+      "lang": "es",
+      "topics": [
+        "estadistica-y-probabilidad"
+      ],
+      "curriculum": {
+        "area": "matematiques",
+        "block": "sentit-estocastic"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Cinco amigos recogen 8, 9, 11, 12 y 14 cromos. ¿Cuál es la mediana?",
+      "options": [
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "correct": 2,
+      "explanation": "La mediana es el valor central con los datos ordenados: el tercero de cinco, es decir, 11.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Mediana_(estadística)"
+      ]
     }
   ]
 }
