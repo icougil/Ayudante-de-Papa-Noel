@@ -395,6 +395,33 @@
       "references": [
         "https://es.wikipedia.org/wiki/Convenci%C3%B3n_sobre_los_Derechos_del_Ni%C3%B1o"
       ]
+    },
+    {
+      "id": "citizenship-es-015",
+      "lang": "es",
+      "topics": [
+        "sostenibilidad"
+      ],
+      "curriculum": {
+        "area": "valors-civics",
+        "block": "sostenibilitat-i-etica-ambiental"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "¿Qué haces con el aceite usado de la cocina?",
+      "options": [
+        "Llevarlo al punto limpio",
+        "Tirarlo por el fregadero",
+        "Echarlo al retrete",
+        "Guardarlo en el armario"
+      ],
+      "correct": 0,
+      "explanation": "El aceite usado no va por el desagüe: se lleva al punto limpio para reciclarlo.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Punto_limpio"
+      ]
     }
   ]
 }

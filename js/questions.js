@@ -3208,34 +3208,6 @@
       ]
     },
     {
-      "id": "culture-es-023",
-      "lang": "es",
-      "subject": "culture",
-      "topics": [
-        "flamenco"
-      ],
-      "curriculum": {
-        "area": "educacio-artistica",
-        "block": "musica"
-      },
-      "difficulty": 1,
-      "place": "granada",
-      "minAge": 10,
-      "maxAge": 12,
-      "prompt": "En Granada, ¿en qué barrio de cuevas se baila flamenco?",
-      "options": [
-        "En el Sacromonte",
-        "En la Alhambra",
-        "En la Catedral",
-        "En la playa"
-      ],
-      "correct": 0,
-      "explanation": "En el Sacromonte, un barrio de cuevas de Granada, se canta y se baila flamenco.",
-      "references": [
-        "https://es.wikipedia.org/wiki/Sacromonte"
-      ]
-    },
-    {
       "id": "general-1",
       "lang": "es",
       "subject": "maths",
@@ -6904,6 +6876,34 @@
       "explanation": "La Convención reconoce a todos los niños el derecho a la educación.",
       "references": [
         "https://es.wikipedia.org/wiki/Convenci%C3%B3n_sobre_los_Derechos_del_Ni%C3%B1o"
+      ]
+    },
+    {
+      "id": "citizenship-es-015",
+      "lang": "es",
+      "subject": "citizenship",
+      "topics": [
+        "sostenibilidad"
+      ],
+      "curriculum": {
+        "area": "valors-civics",
+        "block": "sostenibilitat-i-etica-ambiental"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "¿Qué haces con el aceite usado de la cocina?",
+      "options": [
+        "Llevarlo al punto limpio",
+        "Tirarlo por el fregadero",
+        "Echarlo al retrete",
+        "Guardarlo en el armario"
+      ],
+      "correct": 0,
+      "explanation": "El aceite usado no va por el desagüe: se lleva al punto limpio para reciclarlo.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Punto_limpio"
       ]
     }
   ];

@@ -894,33 +894,6 @@
       "references": [
         "https://es.wikipedia.org/wiki/Timple"
       ]
-    },
-    {
-      "id": "culture-es-023",
-      "lang": "es",
-      "topics": [
-        "flamenco"
-      ],
-      "curriculum": {
-        "area": "educacio-artistica",
-        "block": "musica"
-      },
-      "difficulty": 1,
-      "place": "granada",
-      "minAge": 10,
-      "maxAge": 12,
-      "prompt": "En Granada, ¿en qué barrio de cuevas se baila flamenco?",
-      "options": [
-        "En el Sacromonte",
-        "En la Alhambra",
-        "En la Catedral",
-        "En la playa"
-      ],
-      "correct": 0,
-      "explanation": "En el Sacromonte, un barrio de cuevas de Granada, se canta y se baila flamenco.",
-      "references": [
-        "https://es.wikipedia.org/wiki/Sacromonte"
-      ]
     }
   ]
 }
