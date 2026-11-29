@@ -91,7 +91,11 @@ game. The job's aim is to make that review quick, not to replace it.
      saber; the skill lists them.
    - *Fact:* the fact is re-read against its reference; a fact the job cannot confirm is dropped.
    - *Repeat:* the new question does not ask the same fact, or nearly the same prompt, as one
-     already in the bank (the job reads all questions first).
+     already in the bank. The skill does this with two checks rather than from memory: a grep of the
+     fact's key word across every file, and `npm run similar`, which groups the bank's prompts by
+     their first four words and shows the groups with more than one. The first check exists because
+     the topic counts are per file, so a fact taught by another subject stays invisible; the second
+     because reading the prompts does not reveal that a greeting question already exists.
    - *Distractors:* the three wrong options are plausible and clearly wrong, not a trick.
 5. **Build and test.** `npm run build:questions` then `npm test`.
    If either fails after two fixing attempts, no pull request is opened and the log says what failed.

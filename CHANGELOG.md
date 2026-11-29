@@ -10,6 +10,9 @@ Work that is not done yet lives in `BACKLOG.md`.
 
 - New cities: A Coruña, Granada, Valencia and Tenerife reach 6 questions each, so trips can now
   stop there. 10 questions added.
+- `npm run similar` lists the prompts that open with the same four words, and a question batch now
+  greps its fact across the whole bank before writing it, so a new question no longer repeats a fact
+  that another subject's file already holds.
 - A trip draws its 6 cities from a pool of 10 and follows a route around the map, with Barcelona
   always the first stop. Valencia, Granada, Tenerife and A Coruña join the pool with their
   landmark drawings; each one enters the trips when its questions reach 6.

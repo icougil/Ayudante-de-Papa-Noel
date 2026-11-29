@@ -125,6 +125,7 @@ so the memory only works when the game is served over http(s).
 | `scripts/question-pools.js` | Counts the questions of each pool (`npm run pools`) |
 | `scripts/curriculum-pools.js` | Counts the questions of each curriculum block (`npm run curriculum`) |
 | `scripts/sources.js` | Prints every question with its curriculum block and its reference (`npm run sources`) |
+| `scripts/similar-prompts.js` | Lists the prompts that open with the same words, so a batch does not repeat one (`npm run similar`) |
 | `.claude/skills/write-question-batch/` | The instructions of the scheduled job that adds questions |
 | `docs/curriculum/` | The curriculum reference for question writers: the sabers and the facts that are out |
 | `js/game-logic.js` | The rules, as pure functions that never touch the page |
@@ -196,7 +197,10 @@ question and the options never use them.
 
 Write every question in your own words. Sources such as XTEC are for checking facts, not for
 copying text; put the page where the fact can be checked in `references`. `npm run sources` prints
-every question with its curriculum block and its reference, for whoever audits the bank.
+every question with its curriculum block and its reference, for whoever audits the bank. Before
+writing, check the fact is new: `grep -in "<key word>" questions/*.json` finds another question
+that already teaches it, and `npm run similar -- "<first words of the prompt>"` shows the prompts
+that open the same way. The grep reads every file because the topic counts are per subject.
 
 After editing, run `npm run build:questions`: it checks every file, prints each problem and
 regenerates `js/questions.js`. The tests fail if the build was forgotten. Options are shuffled in
@@ -218,6 +222,9 @@ does nothing while a `question-batch/` pull request is still open, so batches ne
 minimums are 15 questions in every pool and 3 in every curriculum block; the routine does not stop
 there, it keeps adding to the pools and blocks with the fewest. `npm run pools` shows where each pool
 stands, and `npm run curriculum` shows the block counts and how many are missing to the floor of 3.
+`npm run similar` lists the prompts that open with the same four words, and the batch greps each
+fact across all the files before writing it, so a new question neither repeats a fact that another
+subject's file already holds nor copies a template.
 A city with fewer than 6 questions is **activating**: it takes part in no trip yet, and each batch
 gives it up to 2 questions (at most 8 of the 10) before the block-first choice, with its geography
 and history allowed into `medi/societats` even while that block is over 9. The batch that takes a

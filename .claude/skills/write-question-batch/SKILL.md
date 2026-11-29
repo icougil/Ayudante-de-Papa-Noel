@@ -73,9 +73,20 @@ first. The design of this job is `docs/specs/2026-11-24-question-batch-job-desig
   application of that saber. The document's amber list is allowed only as the batch's one review
   question (see step 4).
 - Add each question at the end of its subject's file in `questions/`. Never edit existing questions.
+- Check the fact is new **before** writing the question, with two commands:
+  - `grep -in "<key word of the fact>" questions/*.json` and read every hit. A hit on the same fact
+    means the question is out, whatever the wording; a hit on a different fact is fine. Reading the
+    prompts of the bank from memory is not the check: it misses what another subject's file hides.
+  - `npm run similar -- "<first words of the prompt>"`. It groups the prompts of the whole bank by
+    their first four words and shows the ones that open like yours. A prompt that asks the same
+    thing (a greeting in which language, the river of a city) is a repeat; one that only shares the
+    opening is not, but change the wording when the group already holds three prompts.
 - Balance topics: before choosing a topic for a question, count how many questions of its subject use
   each topic (`questions/<subject>.json`), and prefer the least used one, so no topic (football in
-  sports, for example) grows far ahead of the others. Add a new topic if none fits.
+  sports, for example) grows far ahead of the others. Add a new topic if none fits. The count is
+  **per file**, so it sees only its own subject: a fact already taught by a geography question
+  stays invisible to `questions/language.json`. That is why the fact check above reads all of
+  `questions/*.json`, and why a topic that looks unused here can still be a repeat.
 - Sports are not only football: also use basketball, tennis, athletics, cycling, swimming, handball,
   motorsport, winter sports and traditional sports. Football is at most about a third of a subject's
   sports questions; a new sport gets its own topic in `sports.json`.
@@ -117,8 +128,10 @@ Fix or replace any question that fails, then check again:
   The scheduled cloud session usually cannot open web pages (its proxy answers 403). Then use the
   stable, well-known page you are sure of (a Wikipedia article under its exact title), and in the
   doubts say that none of the references could be opened.
-- **Repeat:** read all the existing questions first. Do not ask the same fact, or nearly the same
-  prompt, as one already in the bank.
+- **Repeat:** run the two checks of step 3 over the ten drafted questions again: the fact's key word
+  across `questions/*.json` and `npm run similar -- "<first words>"`, which shows every prompt that
+  opens the same way. Do not ask the same fact, or nearly the same prompt, as one already in the
+  bank.
   Also check the questions that were removed or rewritten in the past, which the bank no longer shows:
   run `git log -p --format= -- questions js/data-level-1.js | grep -E '^[-+] +"?prompt"?:' | sort -u` and
   read every prompt. A question the owner removed or replaced (for example for being too hard) must
