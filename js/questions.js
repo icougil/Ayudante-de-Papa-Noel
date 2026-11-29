@@ -2420,17 +2420,17 @@
       "place": "bilbao",
       "minAge": 10,
       "maxAge": 12,
-      "prompt": "La txalaparta vasca se toca golpeando tablones con palos. ¿Qué instrumento es?",
+      "prompt": "En Bilbao, una orquesta sinfónica da un concierto. ¿Qué instrumento no está en ella?",
       "options": [
-        "De viento",
-        "De cuerda frotada",
-        "De percusión",
-        "De cuerda pulsada"
+        "Violín",
+        "Flauta travesera",
+        "Guitarra eléctrica",
+        "Timbales"
       ],
       "correct": 2,
-      "explanation": "La txalaparta suena al golpear tablones de madera con palos: es un instrumento de percusión.",
+      "explanation": "La orquesta sinfónica reúne cuerdas, viento y percusión; la guitarra eléctrica no forma parte de ella.",
       "references": [
-        "https://es.wikipedia.org/wiki/Txalaparta"
+        "https://es.wikipedia.org/wiki/Orquesta_sinf%C3%B3nica"
       ]
     },
     {
@@ -2896,7 +2896,7 @@
       "place": "general",
       "minAge": 10,
       "maxAge": 12,
-      "prompt": "¿Cuál es la moda de estas notas: 6, 7, 7, 8, 7, 9?",
+      "prompt": "Estas son las notas de seis amigos: 6, 7, 7, 8, 7, 9. ¿Cuál se repite más?",
       "options": [
         "7",
         "6",
@@ -2904,7 +2904,7 @@
         "9"
       ],
       "correct": 0,
-      "explanation": "La moda es el valor que más se repite: el 7 aparece tres veces.",
+      "explanation": "El 7 aparece tres veces, más que ninguna otra nota: es el valor que más se repite, la moda.",
       "references": [
         "https://es.wikipedia.org/wiki/Moda_(estad%C3%ADstica)"
       ]
