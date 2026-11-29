@@ -28,6 +28,11 @@
       "name": "Espacios naturales"
     },
     {
+      "id": "mapas-y-escalas",
+      "subject": "geography",
+      "name": "Mapas y escalas"
+    },
+    {
       "id": "hispania-romana",
       "subject": "history",
       "name": "Hispania romana"
@@ -131,6 +136,11 @@
       "id": "deporte-en-la-naturaleza",
       "subject": "sports",
       "name": "Deporte en la naturaleza"
+    },
+    {
+      "id": "atletismo",
+      "subject": "sports",
+      "name": "Atletismo"
     },
     {
       "id": "arte-y-arquitectura",
@@ -880,6 +890,90 @@
       ]
     },
     {
+      "id": "geography-es-005",
+      "lang": "es",
+      "subject": "geography",
+      "topics": [
+        "mapas-y-escalas"
+      ],
+      "curriculum": {
+        "area": "medi",
+        "block": "societats-i-territoris"
+      },
+      "difficulty": 2,
+      "place": "granada",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "En un mapa de Granada, 1 cm son 100 m reales. Dos plazas están a 5 cm. ¿Qué distancia hay?",
+      "options": [
+        "50 m",
+        "5 km",
+        "500 m",
+        "105 m"
+      ],
+      "correct": 2,
+      "explanation": "Cada centímetro del mapa son 100 m reales: 5 cm × 100 m = 500 m.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Escala_(cartograf%C3%ADa)"
+      ]
+    },
+    {
+      "id": "geography-es-006",
+      "lang": "es",
+      "subject": "geography",
+      "topics": [
+        "mares-y-costas"
+      ],
+      "curriculum": {
+        "area": "medi",
+        "block": "consciencia-ecosocial"
+      },
+      "difficulty": 2,
+      "place": "a-coruna",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "En 2002 el petrolero Prestige se hundió frente a Galicia. ¿Qué dañó el vertido?",
+      "options": [
+        "La nieve de los Pirineos",
+        "Los cultivos de trigo",
+        "El aire de las ciudades",
+        "Las costas y su fauna"
+      ],
+      "correct": 3,
+      "explanation": "El fuel del Prestige manchó la costa gallega y dañó aves, peces y marisqueo: un ejemplo de impacto humano.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Prestige_(petrolero)"
+      ]
+    },
+    {
+      "id": "geography-es-007",
+      "lang": "es",
+      "subject": "geography",
+      "topics": [
+        "espacios-naturales"
+      ],
+      "curriculum": {
+        "area": "medi",
+        "block": "consciencia-ecosocial"
+      },
+      "difficulty": 1,
+      "place": "tenerife",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "El Teide, en Tenerife, es parque nacional. ¿Qué debes hacer allí?",
+      "options": [
+        "Llevarte rocas de recuerdo",
+        "Ir por los senderos",
+        "Hacer hogueras",
+        "Dejar tu basura allí"
+      ],
+      "correct": 1,
+      "explanation": "En un parque nacional se va por los senderos para no dañar plantas ni suelo, y no se llevan piedras.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Parque_nacional_del_Teide"
+      ]
+    },
+    {
       "id": "zaragoza-3",
       "lang": "es",
       "subject": "history",
@@ -1381,6 +1475,34 @@
       "explanation": "El castillo de San Antón se construyó para proteger el puerto de los ataques de barcos enemigos.",
       "references": [
         "https://es.wikipedia.org/wiki/Castillo_de_San_Ant%C3%B3n_(La_Coru%C3%B1a)"
+      ]
+    },
+    {
+      "id": "history-es-019",
+      "lang": "es",
+      "subject": "history",
+      "topics": [
+        "monarquia-y-capitales"
+      ],
+      "curriculum": {
+        "area": "medi",
+        "block": "societats-i-territoris"
+      },
+      "difficulty": 1,
+      "place": "granada",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "¿Qué reyes conquistaron Granada, el último reino musulmán, en 1492?",
+      "options": [
+        "Los Reyes Católicos",
+        "Los reyes visigodos",
+        "Alfonso X el Sabio",
+        "Carlos III"
+      ],
+      "correct": 0,
+      "explanation": "Isabel y Fernando, los Reyes Católicos, tomaron Granada en 1492 y acabó el dominio musulmán en la península.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Guerra_de_Granada"
       ]
     },
     {
@@ -2421,6 +2543,62 @@
       ]
     },
     {
+      "id": "sports-es-033",
+      "lang": "es",
+      "subject": "sports",
+      "topics": [
+        "deporte-en-la-naturaleza"
+      ],
+      "curriculum": {
+        "area": "educacio-fisica",
+        "block": "vida-activa-i-saludable"
+      },
+      "difficulty": 1,
+      "place": "valencia",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Juegas a palas en la playa de Valencia a mediodía en verano. ¿Qué haces?",
+      "options": [
+        "Jugar sin beber agua",
+        "Quitarte la camiseta",
+        "Quedarte al sol sin parar",
+        "Ponerte crema y gorra"
+      ],
+      "correct": 3,
+      "explanation": "El sol del mediodía quema y deshidrata: protege la piel con crema y gorra y bebe agua con frecuencia.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Protector_solar"
+      ]
+    },
+    {
+      "id": "sports-es-034",
+      "lang": "es",
+      "subject": "sports",
+      "topics": [
+        "atletismo"
+      ],
+      "curriculum": {
+        "area": "educacio-fisica",
+        "block": "autoregulacio-emocional"
+      },
+      "difficulty": 1,
+      "place": "granada",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "En una carrera popular de Granada sientes nervios antes de salir. ¿Qué ayuda más?",
+      "options": [
+        "Gritar a los demás",
+        "Salir corriendo ya",
+        "Respirar hondo y calmarte",
+        "Comer mucho de golpe"
+      ],
+      "correct": 2,
+      "explanation": "Respirar despacio y hondo baja los nervios y te ayuda a controlar la emoción antes de la prueba.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Regulaci%C3%B3n_emocional"
+      ]
+    },
+    {
       "id": "barcelona-2",
       "lang": "es",
       "subject": "culture",
@@ -3374,6 +3552,34 @@
       "explanation": "El storyboard, o guion gráfico, son los dibujos de cada escena en orden para planear antes de grabar.",
       "references": [
         "https://es.wikipedia.org/wiki/Storyboard"
+      ]
+    },
+    {
+      "id": "culture-es-026",
+      "lang": "es",
+      "subject": "culture",
+      "topics": [
+        "instrumentos-musicales"
+      ],
+      "curriculum": {
+        "area": "educacio-artistica",
+        "block": "musica"
+      },
+      "difficulty": 1,
+      "place": "valencia",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "En Valencia hay muchas bandas de música. ¿Qué instrumentos tocan sobre todo?",
+      "options": [
+        "Viento y percusión",
+        "Solo violines y violas",
+        "Solo teclados eléctricos",
+        "Solo arpas y laúdes"
+      ],
+      "correct": 0,
+      "explanation": "Una banda de música reúne instrumentos de viento (metal y madera) y de percusión; es muy típica en Valencia.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Banda_de_m%C3%BAsica"
       ]
     },
     {
@@ -4523,6 +4729,34 @@
       "explanation": "Depurar es encontrar los errores de un programa y corregirlos hasta que funcione bien.",
       "references": [
         "https://es.wikipedia.org/wiki/Depuraci%C3%B3n_de_programas"
+      ]
+    },
+    {
+      "id": "science-es-013",
+      "lang": "es",
+      "subject": "science",
+      "topics": [
+        "seguridad-digital"
+      ],
+      "curriculum": {
+        "area": "medi",
+        "block": "tecnologia-i-digitalitzacio"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Te llega un mensaje: «¡Has ganado un móvil! Pulsa aquí». ¿Qué haces?",
+      "options": [
+        "Pulsar el enlace ya",
+        "Poner tus datos",
+        "Avisar a un adulto",
+        "Reenviarlo a tus amigos"
+      ],
+      "correct": 2,
+      "explanation": "Los mensajes con premios falsos intentan robar datos: no pulses el enlace y cuéntaselo a un adulto.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Phishing"
       ]
     },
     {
@@ -7745,6 +7979,62 @@
       "explanation": "Aceptar un error y querer mejorar nos da confianza en nosotros mismos.",
       "references": [
         "https://es.wikipedia.org/wiki/Autoestima"
+      ]
+    },
+    {
+      "id": "citizenship-es-017",
+      "lang": "es",
+      "subject": "citizenship",
+      "topics": [
+        "emociones-y-relaciones"
+      ],
+      "curriculum": {
+        "area": "valors-civics",
+        "block": "educacio-emocional"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Un compañero está triste porque ha perdido su cuaderno. ¿Qué es ser empático?",
+      "options": [
+        "Reírte de su despiste",
+        "Ponerte en su lugar",
+        "Decirle que exagera",
+        "Hacer como si nada"
+      ],
+      "correct": 1,
+      "explanation": "La empatía es entender lo que siente otra persona, ponerse en su lugar y ayudarla si hace falta.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Empat%C3%ADa"
+      ]
+    },
+    {
+      "id": "citizenship-es-018",
+      "lang": "es",
+      "subject": "citizenship",
+      "topics": [
+        "drets-i-democracia"
+      ],
+      "curriculum": {
+        "area": "valors-civics",
+        "block": "societat-justicia-i-democracia"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Dos amigos discuten por un juego. ¿Qué es lo mejor para resolverlo?",
+      "options": [
+        "Hablar y escucharse",
+        "Pegarse hasta ganar",
+        "No hablarse nunca más",
+        "Burlarse del otro"
+      ],
+      "correct": 0,
+      "explanation": "El diálogo, escuchando y expresando lo que cada uno siente, resuelve los conflictos sin violencia.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Resoluci%C3%B3n_de_conflictos"
       ]
     }
   ];

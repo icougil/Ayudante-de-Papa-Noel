@@ -55,6 +55,10 @@
     {
       "id": "deporte-en-la-naturaleza",
       "name": "Deporte en la naturaleza"
+    },
+    {
+      "id": "atletismo",
+      "name": "Atletismo"
     }
   ],
   "questions": [
@@ -1056,6 +1060,60 @@
       "explanation": "Con las rodillas flexionadas bajas el centro de gravedad y corriges mejor los vaivenes.",
       "references": [
         "https://es.wikipedia.org/wiki/Surf_de_remo"
+      ]
+    },
+    {
+      "id": "sports-es-033",
+      "lang": "es",
+      "topics": [
+        "deporte-en-la-naturaleza"
+      ],
+      "curriculum": {
+        "area": "educacio-fisica",
+        "block": "vida-activa-i-saludable"
+      },
+      "difficulty": 1,
+      "place": "valencia",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Juegas a palas en la playa de Valencia a mediodía en verano. ¿Qué haces?",
+      "options": [
+        "Jugar sin beber agua",
+        "Quitarte la camiseta",
+        "Quedarte al sol sin parar",
+        "Ponerte crema y gorra"
+      ],
+      "correct": 3,
+      "explanation": "El sol del mediodía quema y deshidrata: protege la piel con crema y gorra y bebe agua con frecuencia.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Protector_solar"
+      ]
+    },
+    {
+      "id": "sports-es-034",
+      "lang": "es",
+      "topics": [
+        "atletismo"
+      ],
+      "curriculum": {
+        "area": "educacio-fisica",
+        "block": "autoregulacio-emocional"
+      },
+      "difficulty": 1,
+      "place": "granada",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "En una carrera popular de Granada sientes nervios antes de salir. ¿Qué ayuda más?",
+      "options": [
+        "Gritar a los demás",
+        "Salir corriendo ya",
+        "Respirar hondo y calmarte",
+        "Comer mucho de golpe"
+      ],
+      "correct": 2,
+      "explanation": "Respirar despacio y hondo baja los nervios y te ayuda a controlar la emoción antes de la prueba.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Regulaci%C3%B3n_emocional"
       ]
     }
   ]

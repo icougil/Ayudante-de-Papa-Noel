@@ -19,6 +19,10 @@
     {
       "id": "espacios-naturales",
       "name": "Espacios naturales"
+    },
+    {
+      "id": "mapas-y-escalas",
+      "name": "Mapas y escalas"
     }
   ],
   "questions": [
@@ -425,6 +429,87 @@
       "explanation": "La Albufera es una laguna y un humedal donde viven y anidan muchas aves; proteger sus aguas cuida ese ecosistema.",
       "references": [
         "https://es.wikipedia.org/wiki/Albufera_de_Valencia"
+      ]
+    },
+    {
+      "id": "geography-es-005",
+      "lang": "es",
+      "topics": [
+        "mapas-y-escalas"
+      ],
+      "curriculum": {
+        "area": "medi",
+        "block": "societats-i-territoris"
+      },
+      "difficulty": 2,
+      "place": "granada",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "En un mapa de Granada, 1 cm son 100 m reales. Dos plazas están a 5 cm. ¿Qué distancia hay?",
+      "options": [
+        "50 m",
+        "5 km",
+        "500 m",
+        "105 m"
+      ],
+      "correct": 2,
+      "explanation": "Cada centímetro del mapa son 100 m reales: 5 cm × 100 m = 500 m.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Escala_(cartograf%C3%ADa)"
+      ]
+    },
+    {
+      "id": "geography-es-006",
+      "lang": "es",
+      "topics": [
+        "mares-y-costas"
+      ],
+      "curriculum": {
+        "area": "medi",
+        "block": "consciencia-ecosocial"
+      },
+      "difficulty": 2,
+      "place": "a-coruna",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "En 2002 el petrolero Prestige se hundió frente a Galicia. ¿Qué dañó el vertido?",
+      "options": [
+        "La nieve de los Pirineos",
+        "Los cultivos de trigo",
+        "El aire de las ciudades",
+        "Las costas y su fauna"
+      ],
+      "correct": 3,
+      "explanation": "El fuel del Prestige manchó la costa gallega y dañó aves, peces y marisqueo: un ejemplo de impacto humano.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Prestige_(petrolero)"
+      ]
+    },
+    {
+      "id": "geography-es-007",
+      "lang": "es",
+      "topics": [
+        "espacios-naturales"
+      ],
+      "curriculum": {
+        "area": "medi",
+        "block": "consciencia-ecosocial"
+      },
+      "difficulty": 1,
+      "place": "tenerife",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "El Teide, en Tenerife, es parque nacional. ¿Qué debes hacer allí?",
+      "options": [
+        "Llevarte rocas de recuerdo",
+        "Ir por los senderos",
+        "Hacer hogueras",
+        "Dejar tu basura allí"
+      ],
+      "correct": 1,
+      "explanation": "En un parque nacional se va por los senderos para no dañar plantas ni suelo, y no se llevan piedras.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Parque_nacional_del_Teide"
       ]
     }
   ]
