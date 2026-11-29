@@ -659,17 +659,17 @@
       "place": "bilbao",
       "minAge": 10,
       "maxAge": 12,
-      "prompt": "La txalaparta vasca se toca golpeando tablones con palos. ¿Qué instrumento es?",
+      "prompt": "En Bilbao, una orquesta sinfónica da un concierto. ¿Qué instrumento no está en ella?",
       "options": [
-        "De viento",
-        "De cuerda frotada",
-        "De percusión",
-        "De cuerda pulsada"
+        "Violín",
+        "Flauta travesera",
+        "Guitarra eléctrica",
+        "Timbales"
       ],
       "correct": 2,
-      "explanation": "La txalaparta suena al golpear tablones de madera con palos: es un instrumento de percusión.",
+      "explanation": "La orquesta sinfónica reúne cuerdas, viento y percusión; la guitarra eléctrica no forma parte de ella.",
       "references": [
-        "https://es.wikipedia.org/wiki/Txalaparta"
+        "https://es.wikipedia.org/wiki/Orquesta_sinf%C3%B3nica"
       ]
     }
   ]

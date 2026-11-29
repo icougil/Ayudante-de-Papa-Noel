@@ -488,7 +488,7 @@
       "place": "general",
       "minAge": 10,
       "maxAge": 12,
-      "prompt": "¿Cuál es la moda de estas notas: 6, 7, 7, 8, 7, 9?",
+      "prompt": "Estas son las notas de seis amigos: 6, 7, 7, 8, 7, 9. ¿Cuál se repite más?",
       "options": [
         "7",
         "6",
@@ -496,7 +496,7 @@
         "9"
       ],
       "correct": 0,
-      "explanation": "La moda es el valor que más se repite: el 7 aparece tres veces.",
+      "explanation": "El 7 aparece tres veces, más que ninguna otra nota: es el valor que más se repite, la moda.",
       "references": [
         "https://es.wikipedia.org/wiki/Moda_(estad%C3%ADstica)"
       ]
