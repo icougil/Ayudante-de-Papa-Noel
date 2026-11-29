@@ -728,17 +728,17 @@
       "place": "general",
       "minAge": 10,
       "maxAge": 12,
-      "prompt": "En Galicia, además del castellano, ¿qué lengua es cooficial?",
+      "prompt": "¿Cuántas lenguas se hablan en el mundo, aproximadamente?",
       "options": [
-        "Catalán",
-        "Euskera",
-        "Valenciano",
-        "Gallego"
+        "Unas 500",
+        "Solo 50",
+        "Exactamente 24",
+        "Más de 6.000"
       ],
       "correct": 3,
-      "explanation": "El gallego es lengua cooficial en Galicia, junto con el castellano.",
+      "explanation": "Se calcula que en el mundo se hablan más de 6.000 lenguas, y muchas tienen muy pocos hablantes.",
       "references": [
-        "https://es.wikipedia.org/wiki/Idioma_gallego"
+        "https://es.wikipedia.org/wiki/Diversidad_ling%C3%BC%C3%ADstica"
       ]
     },
     {

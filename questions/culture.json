@@ -909,17 +909,17 @@
       "place": "granada",
       "minAge": 10,
       "maxAge": 12,
-      "prompt": "La guitarra flamenca, típica de Granada, ¿cómo produce el sonido?",
+      "prompt": "En Granada, ¿en qué barrio de cuevas se baila flamenco?",
       "options": [
-        "Puntea y rasguea cuerdas",
-        "Soplando por una boquilla",
-        "Golpeando con baquetas",
-        "Frotando con un arco"
+        "En el Sacromonte",
+        "En la Alhambra",
+        "En la Catedral",
+        "En la playa"
       ],
       "correct": 0,
-      "explanation": "Es un instrumento de cuerda: el guitarrista pulsa o rasguea las cuerdas con los dedos.",
+      "explanation": "En el Sacromonte, un barrio de cuevas de Granada, se canta y se baila flamenco.",
       "references": [
-        "https://es.wikipedia.org/wiki/Guitarra_flamenca"
+        "https://es.wikipedia.org/wiki/Sacromonte"
       ]
     }
   ]

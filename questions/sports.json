@@ -963,15 +963,15 @@
       "place": "tenerife",
       "minAge": 10,
       "maxAge": 12,
-      "prompt": "El salto del pastor canario usa una vara larga. ¿Para qué servía antes?",
+      "prompt": "El salto del pastor es un deporte canario. ¿Qué hace el deportista?",
       "options": [
-        "Atar el ganado",
-        "Pescar en el mar",
-        "Cruzar barrancos y laderas",
-        "Cazar conejos"
+        "Nada en el mar",
+        "Lanza una piedra",
+        "Salta con una vara larga",
+        "Corre descalzo"
       ],
       "correct": 2,
-      "explanation": "Los pastores saltaban con la vara para moverse por barrancos y laderas.",
+      "explanation": "Con una vara larga salta barrancos y laderas; antes lo hacían los pastores.",
       "references": [
         "https://es.wikipedia.org/wiki/Salto_del_pastor"
       ]
