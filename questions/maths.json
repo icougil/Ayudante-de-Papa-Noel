@@ -528,6 +528,60 @@
       "references": [
         "https://es.wikipedia.org/wiki/Escala_(cartograf%C3%ADa)"
       ]
+    },
+    {
+      "id": "maths-es-013",
+      "lang": "es",
+      "topics": [
+        "geometria-y-medidas"
+      ],
+      "curriculum": {
+        "area": "matematiques",
+        "block": "sentit-espacial"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Un regalo de Papá Noel tiene forma de cubo. ¿Cuántas aristas tiene?",
+      "options": [
+        "12",
+        "8",
+        "6",
+        "10"
+      ],
+      "correct": 0,
+      "explanation": "Un cubo tiene 6 caras, 8 vértices y 12 aristas: 4 arriba, 4 abajo y 4 que las unen.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Cubo"
+      ]
+    },
+    {
+      "id": "maths-es-014",
+      "lang": "es",
+      "topics": [
+        "algebra-y-patrones"
+      ],
+      "curriculum": {
+        "area": "matematiques",
+        "block": "sentit-algebraic"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Papá Noel prepara 5, 9, 13, 17… regalos cada día. ¿Cuántos prepara el día 6?",
+      "options": [
+        "21",
+        "29",
+        "25",
+        "24"
+      ],
+      "correct": 2,
+      "explanation": "Cada día se suman 4: después de 17 vienen 21 y 25. El día 6 prepara 25 regalos.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Sucesi%C3%B3n_matem%C3%A1tica"
+      ]
     }
   ]
 }

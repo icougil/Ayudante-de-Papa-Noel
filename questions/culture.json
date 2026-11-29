@@ -47,6 +47,10 @@
     {
       "id": "teatros-y-artes-escenicas",
       "name": "Teatros y artes escénicas"
+    },
+    {
+      "id": "escultura-y-artesania",
+      "name": "Escultura y artesanía"
     }
   ],
   "questions": [
@@ -670,6 +674,61 @@
       "explanation": "La orquesta sinfónica reúne cuerdas, viento y percusión; la guitarra eléctrica no forma parte de ella.",
       "references": [
         "https://es.wikipedia.org/wiki/Orquesta_sinf%C3%B3nica"
+      ]
+    },
+    {
+      "id": "granada-2",
+      "lang": "es",
+      "topics": [
+        "flamenco"
+      ],
+      "curriculum": {
+        "area": "educacio-artistica",
+        "block": "arts-esceniques"
+      },
+      "difficulty": 1,
+      "place": "granada",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "El flamenco del Sacromonte, en Granada, combina cante, guitarra y…",
+      "options": [
+        "mimo",
+        "baile",
+        "circo",
+        "pintura"
+      ],
+      "correct": 1,
+      "explanation": "El flamenco une el cante, la guitarra y el baile, con palmas que marcan el ritmo.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Flamenco"
+      ]
+    },
+    {
+      "id": "valencia-1",
+      "lang": "es",
+      "topics": [
+        "escultura-y-artesania",
+        "tradiciones-y-fiestas"
+      ],
+      "curriculum": {
+        "area": "educacio-artistica",
+        "block": "plastica-i-visual"
+      },
+      "difficulty": 1,
+      "place": "valencia",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "La noche del 19 de marzo, ¿qué pasa con las fallas de Valencia?",
+      "options": [
+        "Se regalan a los vecinos",
+        "Se venden por piezas",
+        "Se queman en la Cremà",
+        "Se tiran al mar"
+      ],
+      "correct": 2,
+      "explanation": "Las fallas, esculturas de cartón piedra y madera, se queman en la Cremà, que cierra las fiestas.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Fallas"
       ]
     }
   ]

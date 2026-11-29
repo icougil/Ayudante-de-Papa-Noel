@@ -314,6 +314,60 @@
       "references": [
         "https://es.wikipedia.org/wiki/Ría_de_Bilbao"
       ]
+    },
+    {
+      "id": "a-coruna-1",
+      "lang": "es",
+      "topics": [
+        "mares-y-costas"
+      ],
+      "curriculum": {
+        "area": "medi",
+        "block": "societats-i-territoris"
+      },
+      "difficulty": 1,
+      "place": "a-coruna",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "¿Qué océano baña la costa de A Coruña?",
+      "options": [
+        "Mar Mediterráneo",
+        "Océano Pacífico",
+        "Océano Atlántico",
+        "Océano Índico"
+      ],
+      "correct": 2,
+      "explanation": "A Coruña está en el noroeste de España, en una costa bañada por el océano Atlántico.",
+      "references": [
+        "https://es.wikipedia.org/wiki/La_Coru%C3%B1a"
+      ]
+    },
+    {
+      "id": "tenerife-1",
+      "lang": "es",
+      "topics": [
+        "comunidades-autonomas"
+      ],
+      "curriculum": {
+        "area": "medi",
+        "block": "societats-i-territoris"
+      },
+      "difficulty": 1,
+      "place": "tenerife",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "¿A qué comunidad autónoma pertenece la isla de Tenerife?",
+      "options": [
+        "Canarias",
+        "Islas Baleares",
+        "Andalucía",
+        "Galicia"
+      ],
+      "correct": 0,
+      "explanation": "Tenerife es una de las islas Canarias, un archipiélago del océano Atlántico.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Tenerife"
+      ]
     }
   ]
 }
