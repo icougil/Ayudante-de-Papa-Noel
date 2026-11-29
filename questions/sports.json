@@ -1003,6 +1003,60 @@
       "references": [
         "https://es.wikipedia.org/wiki/Trabajo_en_equipo"
       ]
+    },
+    {
+      "id": "sports-es-031",
+      "lang": "es",
+      "topics": [
+        "deporte-en-la-naturaleza"
+      ],
+      "curriculum": {
+        "area": "educacio-fisica",
+        "block": "interaccio-amb-l-entorn"
+      },
+      "difficulty": 1,
+      "place": "tenerife",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Haces senderismo en el bosque de Anaga, en Tenerife. ¿Qué haces con tu basura?",
+      "options": [
+        "Enterrarla",
+        "Llevarla contigo",
+        "Tirarla al barranco",
+        "Quemarla"
+      ],
+      "correct": 1,
+      "explanation": "En la naturaleza no se deja nada: llévate la basura hasta una papelera para cuidar el entorno.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Parque_rural_de_Anaga"
+      ]
+    },
+    {
+      "id": "sports-es-032",
+      "lang": "es",
+      "topics": [
+        "cuerpo-y-movimiento"
+      ],
+      "curriculum": {
+        "area": "educacio-fisica",
+        "block": "resolucio-de-problemes-motrius"
+      },
+      "difficulty": 2,
+      "place": "a-coruna",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "En paddle surf en A Coruña, ¿qué te ayuda a mantener el equilibrio?",
+      "options": [
+        "Flexionar las rodillas",
+        "Cerrar los ojos",
+        "Quedarte muy rígido",
+        "Saltar sin parar"
+      ],
+      "correct": 0,
+      "explanation": "Con las rodillas flexionadas bajas el centro de gravedad y corriges mejor los vaivenes.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Surf_de_remo"
+      ]
     }
   ]
 }

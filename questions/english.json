@@ -879,6 +879,60 @@
       "references": [
         "https://dictionary.cambridge.org/dictionary/english/best-wishes"
       ]
+    },
+    {
+      "id": "english-en-029",
+      "lang": "en",
+      "topics": [
+        "alfabetizacion-informacional-ingles"
+      ],
+      "curriculum": {
+        "area": "llengua-estrangera",
+        "block": "alfabetitzacio-informacional"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "A photo online has no author or date. What should you do before using it?",
+      "options": [
+        "Use it at once",
+        "Check its source",
+        "Change its colours",
+        "Ignore the date"
+      ],
+      "correct": 1,
+      "explanation": "A «source» ({fuente}) shows who made the photo and if it is true, so check it first.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Derechos_de_autor"
+      ]
+    },
+    {
+      "id": "english-en-030",
+      "lang": "en",
+      "topics": [
+        "literatura-ingles"
+      ],
+      "curriculum": {
+        "area": "llengua-estrangera",
+        "block": "educacio-literaria"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "In a story, who is the «narrator»?",
+      "options": [
+        "The one who tells it",
+        "The main hero",
+        "The villain",
+        "The reader"
+      ],
+      "correct": 0,
+      "explanation": "The «narrator» ({narrador}) is the voice that tells the story to the reader ({lector}).",
+      "references": [
+        "https://en.wikipedia.org/wiki/Narrator"
+      ]
     }
   ]
 }

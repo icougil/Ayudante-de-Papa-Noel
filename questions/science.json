@@ -473,6 +473,33 @@
       "references": [
         "https://es.wikipedia.org/wiki/Design_thinking"
       ]
+    },
+    {
+      "id": "science-es-012",
+      "lang": "es",
+      "topics": [
+        "pensamiento-computacional"
+      ],
+      "curriculum": {
+        "area": "medi",
+        "block": "tecnologia-i-digitalitzacio"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Un programa falla. ¿Cómo se llama buscar y corregir el error?",
+      "options": [
+        "Guardar",
+        "Ejecutar",
+        "Depurar",
+        "Apagar"
+      ],
+      "correct": 2,
+      "explanation": "Depurar es encontrar los errores de un programa y corregirlos hasta que funcione bien.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Depuraci%C3%B3n_de_programas"
+      ]
     }
   ]
 }

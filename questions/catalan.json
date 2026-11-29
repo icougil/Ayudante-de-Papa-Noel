@@ -874,6 +874,60 @@
       "references": [
         "https://ca.wikipedia.org/wiki/Conjunci%C3%B3"
       ]
+    },
+    {
+      "id": "catalan-ca-032",
+      "lang": "ca",
+      "topics": [
+        "comprension-lectora-catalana"
+      ],
+      "curriculum": {
+        "area": "llengua-catalana",
+        "block": "comprensio-lectora"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Quan acabes de llegir un text, què t'ajuda a comprovar que l'has entès?",
+      "options": [
+        "Fer-ne un resum",
+        "Tancar el llibre",
+        "Copiar-lo sencer",
+        "Comptar les paraules"
+      ],
+      "correct": 0,
+      "explanation": "Un resum amb poques frases mostra si has entès la idea principal del text.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Resumen"
+      ]
+    },
+    {
+      "id": "catalan-ca-033",
+      "lang": "ca",
+      "topics": [
+        "lenguas-de-cataluna"
+      ],
+      "curriculum": {
+        "area": "llengua-catalana",
+        "block": "les-llengues-i-els-seus-parlants"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "A la teva classe es parlen català, castellà, àrab i urdú. Què és això?",
+      "options": [
+        "Un error de l'escola",
+        "Un problema per aprendre",
+        "Una moda passatgera",
+        "Diversitat lingüística"
+      ],
+      "correct": 3,
+      "explanation": "Que es parlin moltes llengües és diversitat lingüística, una riquesa que cal respectar.",
+      "references": [
+        "https://ca.wikipedia.org/wiki/Multiling%C3%BCisme"
+      ]
     }
   ]
 }

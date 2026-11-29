@@ -902,6 +902,33 @@
       "references": [
         "https://es.wikipedia.org/wiki/Euskera"
       ]
+    },
+    {
+      "id": "language-es-031",
+      "lang": "es",
+      "topics": [
+        "alfabetizacion-informacional"
+      ],
+      "curriculum": {
+        "area": "llengua-castellana",
+        "block": "alfabetitzacio-informacional"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Buscas dónde habla un libro de los volcanes. ¿Qué parte miras primero?",
+      "options": [
+        "La dedicatoria",
+        "La editorial",
+        "El índice",
+        "La cubierta"
+      ],
+      "correct": 2,
+      "explanation": "El índice lista los temas del libro con su página, así encuentras rápido lo que buscas.",
+      "references": [
+        "https://es.wikipedia.org/wiki/%C3%8Dndice"
+      ]
     }
   ]
 }
