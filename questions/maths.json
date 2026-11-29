@@ -609,6 +609,87 @@
       "references": [
         "https://es.wikipedia.org/wiki/%C3%81ngulo_recto"
       ]
+    },
+    {
+      "id": "maths-es-016",
+      "lang": "es",
+      "topics": [
+        "geometria-y-medidas"
+      ],
+      "curriculum": {
+        "area": "matematiques",
+        "block": "sentit-espacial"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "¿Cuántos ejes de simetría tiene un cuadrado?",
+      "options": [
+        "1",
+        "4",
+        "2",
+        "8"
+      ],
+      "correct": 1,
+      "explanation": "Un cuadrado se dobla en dos mitades iguales por 2 diagonales y por 2 líneas medias: 4 ejes.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Simetr%C3%ADa_axial"
+      ]
+    },
+    {
+      "id": "maths-es-017",
+      "lang": "es",
+      "topics": [
+        "algebra-y-patrones"
+      ],
+      "curriculum": {
+        "area": "matematiques",
+        "block": "sentit-algebraic"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "¿Qué desigualdad es verdadera?",
+      "options": [
+        "6 × 4 < 5 × 5",
+        "24 > 25",
+        "9 + 8 < 16",
+        "7 × 3 = 20"
+      ],
+      "correct": 0,
+      "explanation": "6 × 4 = 24 y 5 × 5 = 25, y 24 es menor que 25. Las otras tres son falsas.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Desigualdad_matem%C3%A1tica"
+      ]
+    },
+    {
+      "id": "maths-es-018",
+      "lang": "es",
+      "topics": [
+        "estadistica-y-probabilidad"
+      ],
+      "curriculum": {
+        "area": "matematiques",
+        "block": "sentit-estocastic"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "¿Cuál es la mediana de los datos 2, 9, 4, 7, 3?",
+      "options": [
+        "5",
+        "3",
+        "7",
+        "4"
+      ],
+      "correct": 3,
+      "explanation": "Ordenados: 2, 3, 4, 7, 9. El valor del centro es 4.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Mediana_(estad%C3%ADstica)"
+      ]
     }
   ]
 }

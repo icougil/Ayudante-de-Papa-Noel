@@ -767,6 +767,60 @@
       "references": [
         "https://es.wikipedia.org/wiki/Alfabetizaci%C3%B3n_informacional"
       ]
+    },
+    {
+      "id": "language-es-026",
+      "lang": "es",
+      "topics": [
+        "comunicacion-oral"
+      ],
+      "curriculum": {
+        "area": "llengua-castellana",
+        "block": "comunicacio-oral"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "En un debate, no estás de acuerdo con un compañero. ¿Qué haces?",
+      "options": [
+        "Grito más fuerte",
+        "Lo interrumpo",
+        "Argumento con respeto",
+        "Me callo y me enfado"
+      ],
+      "correct": 2,
+      "explanation": "Un debate pide turnos y argumentos, y respetar la opinión del otro.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Debate"
+      ]
+    },
+    {
+      "id": "language-es-027",
+      "lang": "es",
+      "topics": [
+        "comprension-lectora"
+      ],
+      "curriculum": {
+        "area": "llengua-castellana",
+        "block": "comprensio-lectora"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Si no entiendes una palabra al leer, ¿qué haces primero?",
+      "options": [
+        "Saltar todo el texto",
+        "Deducirla por el contexto",
+        "Inventarla sin más",
+        "Dejar de leer"
+      ],
+      "correct": 1,
+      "explanation": "Las frases de alrededor dan pistas; si no basta, se busca en el diccionario.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Comprensi%C3%B3n_de_lectura"
+      ]
     }
   ]
 }

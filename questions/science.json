@@ -446,6 +446,33 @@
       "references": [
         "https://es.wikipedia.org/wiki/Energ%C3%ADa_solar"
       ]
+    },
+    {
+      "id": "science-es-011",
+      "lang": "es",
+      "topics": [
+        "pensamiento-computacional"
+      ],
+      "curriculum": {
+        "area": "medi",
+        "block": "tecnologia-i-digitalitzacio"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "En un proyecto de diseño, ¿qué haces después de construir el prototipo?",
+      "options": [
+        "Probarlo y mejorarlo",
+        "Venderlo ya",
+        "Tirarlo",
+        "Cambiar de problema"
+      ],
+      "correct": 0,
+      "explanation": "Un prototipo es un primer modelo: se prueba con personas y se mejora antes de la versión final.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Design_thinking"
+      ]
     }
   ]
 }
