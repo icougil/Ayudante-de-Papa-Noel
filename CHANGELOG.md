@@ -8,6 +8,8 @@ Work that is not done yet lives in `BACKLOG.md`.
 
 ## 2026-11-29
 
+- New cities: A Coruña, Granada, Valencia and Tenerife reach 6 questions each, so trips can now
+  stop there. 10 questions added.
 - A trip draws its 6 cities from a pool of 10 and follows a route around the map, with Barcelona
   always the first stop. Valencia, Granada, Tenerife and A Coruña join the pool with their
   landmark drawings; each one enters the trips when its questions reach 6.

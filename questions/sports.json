@@ -840,6 +840,114 @@
       "references": [
         "https://es.wikipedia.org/wiki/Pelota_vasca"
       ]
+    },
+    {
+      "id": "sports-es-025",
+      "lang": "es",
+      "topics": [
+        "piraguismo"
+      ],
+      "curriculum": {
+        "area": "educacio-fisica",
+        "block": "interaccio-amb-l-entorn"
+      },
+      "difficulty": 1,
+      "place": "a-coruna",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Vas a remar en piragua por la ría de A Coruña. ¿Qué te pones sí o sí?",
+      "options": [
+        "Chaleco salvavidas",
+        "Gorra de lana",
+        "Botas de montaña",
+        "Guantes de boxeo"
+      ],
+      "correct": 0,
+      "explanation": "En el agua se lleva siempre chaleco salvavidas, aunque sepas nadar, para flotar si te caes.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Chaleco_salvavidas"
+      ]
+    },
+    {
+      "id": "sports-es-026",
+      "lang": "es",
+      "topics": [
+        "deportes-de-invierno"
+      ],
+      "curriculum": {
+        "area": "educacio-fisica",
+        "block": "resolucio-de-problemes-motrius"
+      },
+      "difficulty": 2,
+      "place": "granada",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Antes de esquiar en Sierra Nevada, ¿qué te ayuda a evitar lesiones?",
+      "options": [
+        "Comer mucho",
+        "Calentar los músculos",
+        "Estar quieto",
+        "Beber solo refresco"
+      ],
+      "correct": 1,
+      "explanation": "Calentar y estirar antes de hacer deporte prepara músculos y articulaciones y reduce el riesgo de lesión.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Estiramiento"
+      ]
+    },
+    {
+      "id": "sports-es-027",
+      "lang": "es",
+      "topics": [
+        "trabajo-en-equipo"
+      ],
+      "curriculum": {
+        "area": "educacio-fisica",
+        "block": "autoregulacio-emocional"
+      },
+      "difficulty": 2,
+      "place": "valencia",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Tu equipo pierde el partido en la playa de Valencia. ¿Qué actitud ayuda más?",
+      "options": [
+        "Culpar al árbitro",
+        "Dejar de jugar",
+        "Romper la pelota",
+        "Felicitar y aprender"
+      ],
+      "correct": 3,
+      "explanation": "Aceptar la derrota, felicitar al rival y ver qué mejorar ayuda a controlar el enfado y a jugar en equipo.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Deportividad"
+      ]
+    },
+    {
+      "id": "sports-es-028",
+      "lang": "es",
+      "topics": [
+        "deporte-en-la-naturaleza"
+      ],
+      "curriculum": {
+        "area": "educacio-fisica",
+        "block": "vida-activa-i-saludable"
+      },
+      "difficulty": 2,
+      "place": "tenerife",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Subes al Teide: abajo hace calor y arriba frío. ¿Cómo te vistes?",
+      "options": [
+        "Solo con bañador",
+        "Con capas de ropa",
+        "Sin chaqueta",
+        "Con ropa de playa"
+      ],
+      "correct": 1,
+      "explanation": "En la montaña baja la temperatura con la altura. Con capas puedes quitarte o ponerte ropa según el frío.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Parque_nacional_del_Teide"
+      ]
     }
   ]
 }
