@@ -407,6 +407,87 @@
       "references": [
         "https://es.wikipedia.org/wiki/Alhambra"
       ]
+    },
+    {
+      "id": "history-es-015",
+      "lang": "es",
+      "topics": [
+        "hispania-romana"
+      ],
+      "curriculum": {
+        "area": "medi",
+        "block": "societats-i-territoris"
+      },
+      "difficulty": 2,
+      "place": "a-coruna",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "La Torre de Hércules, en A Coruña, tiene casi 2.000 años. ¿Qué es?",
+      "options": [
+        "Un castillo en ruinas",
+        "Una catedral",
+        "Un faro que aún funciona",
+        "Un palacio real"
+      ],
+      "correct": 2,
+      "explanation": "Es un faro romano del siglo II y el más antiguo del mundo que sigue en servicio; es Patrimonio de la Humanidad.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Torre_de_H%C3%A9rcules"
+      ]
+    },
+    {
+      "id": "history-es-016",
+      "lang": "es",
+      "topics": [
+        "al-andalus"
+      ],
+      "curriculum": {
+        "area": "medi",
+        "block": "societats-i-territoris"
+      },
+      "difficulty": 2,
+      "place": "valencia",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "La Lonja de la Seda de Valencia es un edificio medieval. ¿Para qué servía?",
+      "options": [
+        "Para rezar",
+        "Para defenderse",
+        "Para vivir el rey",
+        "Para comerciar con seda"
+      ],
+      "correct": 3,
+      "explanation": "La Lonja era el mercado donde los comerciantes compraban y vendían seda; hoy es Patrimonio de la Humanidad.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Lonja_de_la_Seda"
+      ]
+    },
+    {
+      "id": "history-es-017",
+      "lang": "es",
+      "topics": [
+        "descubrimientos"
+      ],
+      "curriculum": {
+        "area": "medi",
+        "block": "societats-i-territoris"
+      },
+      "difficulty": 1,
+      "place": "tenerife",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "¿Cómo se llamaban los habitantes originales de Tenerife?",
+      "options": [
+        "Vikingos",
+        "Íberos",
+        "Guanches",
+        "Celtas"
+      ],
+      "correct": 2,
+      "explanation": "Los guanches vivían en Tenerife cuando la Corona de Castilla conquistó la isla, un proceso que acabó en 1496.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Guanche"
+      ]
     }
   ]
 }
