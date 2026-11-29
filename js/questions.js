@@ -3839,7 +3839,7 @@
       "place": "general",
       "minAge": 10,
       "maxAge": 12,
-      "prompt": "¿Cuántos ejes de simetría tiene un cuadrado?",
+      "prompt": "¿Por cuántas líneas se dobla un cuadrado en dos mitades iguales?",
       "options": [
         "1",
         "4",
@@ -3847,7 +3847,7 @@
         "8"
       ],
       "correct": 1,
-      "explanation": "Un cuadrado se dobla en dos mitades iguales por 2 diagonales y por 2 líneas medias: 4 ejes.",
+      "explanation": "Por las 2 diagonales y por las 2 líneas medias: en total, 4 ejes de simetría.",
       "references": [
         "https://es.wikipedia.org/wiki/Simetr%C3%ADa_axial"
       ]
@@ -3895,7 +3895,7 @@
       "place": "general",
       "minAge": 10,
       "maxAge": 12,
-      "prompt": "¿Cuál es la mediana de los datos 2, 9, 4, 7, 3?",
+      "prompt": "Cinco regalos pesan 2, 9, 4, 7 y 3 kg. ¿Cuánto pesa el del medio?",
       "options": [
         "5",
         "3",
@@ -3903,7 +3903,7 @@
         "4"
       ],
       "correct": 3,
-      "explanation": "Ordenados: 2, 3, 4, 7, 9. El valor del centro es 4.",
+      "explanation": "Ordenados de menor a mayor pesan 2, 3, 4, 7 y 9 kg: el del centro pesa 4 kg.",
       "references": [
         "https://es.wikipedia.org/wiki/Mediana_(estad%C3%ADstica)"
       ]
