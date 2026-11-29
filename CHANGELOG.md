@@ -6,6 +6,12 @@ the commit history has every detail, and each design has its own file in `docs/s
 
 Work that is not done yet lives in `BACKLOG.md`.
 
+## 2026-11-30
+
+- Two of the three sports questions that asked the same thing (losing a match and which attitude
+  helps) were replaced: one now asks about stereotypes in sport, the other about accepting the
+  referee's decision.
+
 ## 2026-11-29
 
 - New cities: A Coruña, Granada, Valencia and Tenerife reach 6 questions each, so trips can now
