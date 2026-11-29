@@ -713,6 +713,60 @@
       "references": [
         "https://es.wikipedia.org/wiki/Comprensi%C3%B3n_lectora"
       ]
+    },
+    {
+      "id": "language-es-024",
+      "lang": "es",
+      "topics": [
+        "diversidad-linguistica"
+      ],
+      "curriculum": {
+        "area": "llengua-castellana",
+        "block": "les-llengues-i-els-seus-parlants"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "En Galicia, además del castellano, ¿qué lengua es cooficial?",
+      "options": [
+        "Catalán",
+        "Euskera",
+        "Valenciano",
+        "Gallego"
+      ],
+      "correct": 3,
+      "explanation": "El gallego es lengua cooficial en Galicia, junto con el castellano.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Idioma_gallego"
+      ]
+    },
+    {
+      "id": "language-es-025",
+      "lang": "es",
+      "topics": [
+        "alfabetizacion-informacional"
+      ],
+      "curriculum": {
+        "area": "llengua-castellana",
+        "block": "alfabetitzacio-informacional"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "¿Qué dato hace más fiable una página web?",
+      "options": [
+        "Tiene muchos anuncios",
+        "Indica autor y fuentes",
+        "Usa letras muy grandes",
+        "Tiene muchas fotos"
+      ],
+      "correct": 1,
+      "explanation": "Si dice quién la escribe y de dónde saca los datos, puedes comprobarlos.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Alfabetizaci%C3%B3n_informacional"
+      ]
     }
   ]
 }

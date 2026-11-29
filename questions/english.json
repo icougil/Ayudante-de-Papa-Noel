@@ -717,6 +717,60 @@
       "references": [
         "https://learnenglish.britishcouncil.org/skills/reading"
       ]
+    },
+    {
+      "id": "english-en-023",
+      "lang": "en",
+      "topics": [
+        "idiomas-ingles"
+      ],
+      "curriculum": {
+        "area": "llengua-estrangera",
+        "block": "les-llengues-i-els-seus-parlants"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "«Ciao» is a greeting in which language?",
+      "options": [
+        "Italian",
+        "German",
+        "Dutch",
+        "Greek"
+      ],
+      "correct": 0,
+      "explanation": "«Ciao» is how people say hello ({hola}) in Italian ({italiano}).",
+      "references": [
+        "https://en.wikipedia.org/wiki/Ciao"
+      ]
+    },
+    {
+      "id": "english-en-024",
+      "lang": "en",
+      "topics": [
+        "literatura-ingles"
+      ],
+      "curriculum": {
+        "area": "llengua-estrangera",
+        "block": "educacio-literaria"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "In a story, what is the «plot»?",
+      "options": [
+        "The place of the story",
+        "The main character",
+        "The title of the book",
+        "The events of the story"
+      ],
+      "correct": 3,
+      "explanation": "The «plot» ({argumento}) is the chain of events that happen in a story.",
+      "references": [
+        "https://en.wikipedia.org/wiki/Plot_(narrative)"
+      ]
     }
   ]
 }

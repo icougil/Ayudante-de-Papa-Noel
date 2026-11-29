@@ -712,6 +712,60 @@
       "references": [
         "https://ca.wikipedia.org/wiki/Llengües_romàniques"
       ]
+    },
+    {
+      "id": "catalan-ca-026",
+      "lang": "ca",
+      "topics": [
+        "comunicacion-oral-catalana"
+      ],
+      "curriculum": {
+        "area": "llengua-catalana",
+        "block": "comunicacio-oral"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Quan parles davant la classe, què és comunicació no verbal?",
+      "options": [
+        "Dir el títol del treball",
+        "Explicar l'últim punt",
+        "Mirar la gent als ulls",
+        "Respondre una pregunta"
+      ],
+      "correct": 2,
+      "explanation": "La mirada, els gestos i la postura també comuniquen, encara que no diguem paraules.",
+      "references": [
+        "https://ca.wikipedia.org/wiki/Comunicaci%C3%B3_no_verbal"
+      ]
+    },
+    {
+      "id": "catalan-ca-027",
+      "lang": "ca",
+      "topics": [
+        "expresion-escrita-catalana"
+      ],
+      "curriculum": {
+        "area": "llengua-catalana",
+        "block": "expressio-escrita"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Quin és l'ordre correcte per escriure un bon text?",
+      "options": [
+        "Pensar, escriure, revisar",
+        "Escriure, pensar, revisar",
+        "Revisar, escriure, pensar",
+        "Pensar, revisar, escriure"
+      ],
+      "correct": 0,
+      "explanation": "Primer es pensen les idees, després s'escriu i al final es revisa el text.",
+      "references": [
+        "https://ca.wikipedia.org/wiki/Redacci%C3%B3"
+      ]
     }
   ]
 }
