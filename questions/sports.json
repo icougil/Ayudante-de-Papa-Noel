@@ -51,6 +51,10 @@
     {
       "id": "trabajo-en-equipo",
       "name": "Trabajo en equipo"
+    },
+    {
+      "id": "vela",
+      "name": "Vela"
     }
   ],
   "questions": [
@@ -700,6 +704,87 @@
       "explanation": "La OMS recomienda a niños y niñas al menos 60 minutos de actividad física al día.",
       "references": [
         "https://www.who.int/news-room/fact-sheets/detail/physical-activity"
+      ]
+    },
+    {
+      "id": "a-coruna-2",
+      "lang": "es",
+      "topics": [
+        "vela"
+      ],
+      "curriculum": {
+        "area": "educacio-fisica",
+        "block": "resolucio-de-problemes-motrius"
+      },
+      "difficulty": 2,
+      "place": "a-coruna",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Navegas a vela en la ría de A Coruña y el viento cambia. ¿Qué haces?",
+      "options": [
+        "Ajustarla al nuevo viento",
+        "Dejarla siempre igual",
+        "Plegarla y remar",
+        "Soltar el timón y esperar"
+      ],
+      "correct": 0,
+      "explanation": "Si el viento cambia, hay que orientar de nuevo la vela para aprovecharlo y mantener el rumbo.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Vela_(deporte)"
+      ]
+    },
+    {
+      "id": "tenerife-2",
+      "lang": "es",
+      "topics": [
+        "deportes-tradicionales"
+      ],
+      "curriculum": {
+        "area": "educacio-fisica",
+        "block": "activitats-ludiques-culturals-i-expressives"
+      },
+      "difficulty": 2,
+      "place": "tenerife",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "En la lucha canaria, deporte tradicional de Tenerife, ¿cómo se gana?",
+      "options": [
+        "Sacándolo del círculo",
+        "Con un golpe de puño",
+        "Llegando antes a la meta",
+        "Haciéndole caer al suelo"
+      ],
+      "correct": 3,
+      "explanation": "Gana quien hace tocar el suelo al rival con cualquier parte del cuerpo que no sean los pies, sin herirlo.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Lucha_canaria"
+      ]
+    },
+    {
+      "id": "valencia-2",
+      "lang": "es",
+      "topics": [
+        "deportes-tradicionales"
+      ],
+      "curriculum": {
+        "area": "educacio-fisica",
+        "block": "activitats-ludiques-culturals-i-expressives"
+      },
+      "difficulty": 2,
+      "place": "valencia",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "En la pelota valenciana, deporte tradicional, ¿cómo se golpea la pelota?",
+      "options": [
+        "Con una raqueta",
+        "Con la mano",
+        "Con un palo",
+        "Con el pie"
+      ],
+      "correct": 1,
+      "explanation": "Se golpea con la mano, protegida a veces con una venda o un guante.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Pelota_valenciana"
       ]
     }
   ]

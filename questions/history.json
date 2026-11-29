@@ -380,6 +380,33 @@
       "references": [
         "https://es.wikipedia.org/wiki/Congreso_de_los_Diputados_(España)"
       ]
+    },
+    {
+      "id": "granada-1",
+      "lang": "es",
+      "topics": [
+        "al-andalus"
+      ],
+      "curriculum": {
+        "area": "medi",
+        "block": "societats-i-territoris"
+      },
+      "difficulty": 2,
+      "place": "granada",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "¿Qué dinastía de reyes construyó la mayor parte de la Alhambra de Granada?",
+      "options": [
+        "Los visigodos",
+        "Los romanos",
+        "Los Reyes Católicos",
+        "Los nazaríes"
+      ],
+      "correct": 3,
+      "explanation": "Los reyes nazaríes, últimos gobernantes de al-Ándalus, levantaron los palacios de la Alhambra.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Alhambra"
+      ]
     }
   ]
 }

@@ -123,6 +123,11 @@
       "name": "Trabajo en equipo"
     },
     {
+      "id": "vela",
+      "subject": "sports",
+      "name": "Vela"
+    },
+    {
       "id": "arte-y-arquitectura",
       "subject": "culture",
       "name": "Arte y arquitectura"
@@ -181,6 +186,11 @@
       "id": "teatros-y-artes-escenicas",
       "subject": "culture",
       "name": "Teatros y artes escénicas"
+    },
+    {
+      "id": "escultura-y-artesania",
+      "subject": "culture",
+      "name": "Escultura y artesanía"
     },
     {
       "id": "operaciones",
@@ -753,6 +763,62 @@
       ]
     },
     {
+      "id": "a-coruna-1",
+      "lang": "es",
+      "subject": "geography",
+      "topics": [
+        "mares-y-costas"
+      ],
+      "curriculum": {
+        "area": "medi",
+        "block": "societats-i-territoris"
+      },
+      "difficulty": 1,
+      "place": "a-coruna",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "¿Qué océano baña la costa de A Coruña?",
+      "options": [
+        "Mar Mediterráneo",
+        "Océano Pacífico",
+        "Océano Atlántico",
+        "Océano Índico"
+      ],
+      "correct": 2,
+      "explanation": "A Coruña está en el noroeste de España, en una costa bañada por el océano Atlántico.",
+      "references": [
+        "https://es.wikipedia.org/wiki/La_Coru%C3%B1a"
+      ]
+    },
+    {
+      "id": "tenerife-1",
+      "lang": "es",
+      "subject": "geography",
+      "topics": [
+        "comunidades-autonomas"
+      ],
+      "curriculum": {
+        "area": "medi",
+        "block": "societats-i-territoris"
+      },
+      "difficulty": 1,
+      "place": "tenerife",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "¿A qué comunidad autónoma pertenece la isla de Tenerife?",
+      "options": [
+        "Canarias",
+        "Islas Baleares",
+        "Andalucía",
+        "Galicia"
+      ],
+      "correct": 0,
+      "explanation": "Tenerife es una de las islas Canarias, un archipiélago del océano Atlántico.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Tenerife"
+      ]
+    },
+    {
       "id": "zaragoza-3",
       "lang": "es",
       "subject": "history",
@@ -1114,6 +1180,34 @@
       "explanation": "Los diputados se reúnen en el Congreso de los Diputados, en Madrid, donde debaten y aprueban las leyes de España.",
       "references": [
         "https://es.wikipedia.org/wiki/Congreso_de_los_Diputados_(España)"
+      ]
+    },
+    {
+      "id": "granada-1",
+      "lang": "es",
+      "subject": "history",
+      "topics": [
+        "al-andalus"
+      ],
+      "curriculum": {
+        "area": "medi",
+        "block": "societats-i-territoris"
+      },
+      "difficulty": 2,
+      "place": "granada",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "¿Qué dinastía de reyes construyó la mayor parte de la Alhambra de Granada?",
+      "options": [
+        "Los visigodos",
+        "Los romanos",
+        "Los Reyes Católicos",
+        "Los nazaríes"
+      ],
+      "correct": 3,
+      "explanation": "Los reyes nazaríes, últimos gobernantes de al-Ándalus, levantaron los palacios de la Alhambra.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Alhambra"
       ]
     },
     {
@@ -1789,6 +1883,90 @@
       ]
     },
     {
+      "id": "a-coruna-2",
+      "lang": "es",
+      "subject": "sports",
+      "topics": [
+        "vela"
+      ],
+      "curriculum": {
+        "area": "educacio-fisica",
+        "block": "resolucio-de-problemes-motrius"
+      },
+      "difficulty": 2,
+      "place": "a-coruna",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Navegas a vela en la ría de A Coruña y el viento cambia. ¿Qué haces?",
+      "options": [
+        "Ajustarla al nuevo viento",
+        "Dejarla siempre igual",
+        "Plegarla y remar",
+        "Soltar el timón y esperar"
+      ],
+      "correct": 0,
+      "explanation": "Si el viento cambia, hay que orientar de nuevo la vela para aprovecharlo y mantener el rumbo.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Vela_(deporte)"
+      ]
+    },
+    {
+      "id": "tenerife-2",
+      "lang": "es",
+      "subject": "sports",
+      "topics": [
+        "deportes-tradicionales"
+      ],
+      "curriculum": {
+        "area": "educacio-fisica",
+        "block": "activitats-ludiques-culturals-i-expressives"
+      },
+      "difficulty": 2,
+      "place": "tenerife",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "En la lucha canaria, deporte tradicional de Tenerife, ¿cómo se gana?",
+      "options": [
+        "Sacándolo del círculo",
+        "Con un golpe de puño",
+        "Llegando antes a la meta",
+        "Haciéndole caer al suelo"
+      ],
+      "correct": 3,
+      "explanation": "Gana quien hace tocar el suelo al rival con cualquier parte del cuerpo que no sean los pies, sin herirlo.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Lucha_canaria"
+      ]
+    },
+    {
+      "id": "valencia-2",
+      "lang": "es",
+      "subject": "sports",
+      "topics": [
+        "deportes-tradicionales"
+      ],
+      "curriculum": {
+        "area": "educacio-fisica",
+        "block": "activitats-ludiques-culturals-i-expressives"
+      },
+      "difficulty": 2,
+      "place": "valencia",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "En la pelota valenciana, deporte tradicional, ¿cómo se golpea la pelota?",
+      "options": [
+        "Con una raqueta",
+        "Con la mano",
+        "Con un palo",
+        "Con el pie"
+      ],
+      "correct": 1,
+      "explanation": "Se golpea con la mano, protegida a veces con una venda o un guante.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Pelota_valenciana"
+      ]
+    },
+    {
       "id": "barcelona-2",
       "lang": "es",
       "subject": "culture",
@@ -2434,6 +2612,63 @@
       ]
     },
     {
+      "id": "granada-2",
+      "lang": "es",
+      "subject": "culture",
+      "topics": [
+        "flamenco"
+      ],
+      "curriculum": {
+        "area": "educacio-artistica",
+        "block": "arts-esceniques"
+      },
+      "difficulty": 1,
+      "place": "granada",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "El flamenco del Sacromonte, en Granada, combina cante, guitarra y…",
+      "options": [
+        "mimo",
+        "baile",
+        "circo",
+        "pintura"
+      ],
+      "correct": 1,
+      "explanation": "El flamenco une el cante, la guitarra y el baile, con palmas que marcan el ritmo.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Flamenco"
+      ]
+    },
+    {
+      "id": "valencia-1",
+      "lang": "es",
+      "subject": "culture",
+      "topics": [
+        "escultura-y-artesania",
+        "tradiciones-y-fiestas"
+      ],
+      "curriculum": {
+        "area": "educacio-artistica",
+        "block": "plastica-i-visual"
+      },
+      "difficulty": 1,
+      "place": "valencia",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "La noche del 19 de marzo, ¿qué pasa con las fallas de Valencia?",
+      "options": [
+        "Se regalan a los vecinos",
+        "Se venden por piezas",
+        "Se queman en la Cremà",
+        "Se tiran al mar"
+      ],
+      "correct": 2,
+      "explanation": "Las fallas, esculturas de cartón piedra y madera, se queman en la Cremà, que cierra las fiestas.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Fallas"
+      ]
+    },
+    {
       "id": "general-1",
       "lang": "es",
       "subject": "maths",
@@ -2936,6 +3171,62 @@
       "explanation": "Cada cm son 20 km, así que 7 cm son 7 × 20 = 140 km.",
       "references": [
         "https://es.wikipedia.org/wiki/Escala_(cartograf%C3%ADa)"
+      ]
+    },
+    {
+      "id": "maths-es-013",
+      "lang": "es",
+      "subject": "maths",
+      "topics": [
+        "geometria-y-medidas"
+      ],
+      "curriculum": {
+        "area": "matematiques",
+        "block": "sentit-espacial"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Un regalo de Papá Noel tiene forma de cubo. ¿Cuántas aristas tiene?",
+      "options": [
+        "12",
+        "8",
+        "6",
+        "10"
+      ],
+      "correct": 0,
+      "explanation": "Un cubo tiene 6 caras, 8 vértices y 12 aristas: 4 arriba, 4 abajo y 4 que las unen.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Cubo"
+      ]
+    },
+    {
+      "id": "maths-es-014",
+      "lang": "es",
+      "subject": "maths",
+      "topics": [
+        "algebra-y-patrones"
+      ],
+      "curriculum": {
+        "area": "matematiques",
+        "block": "sentit-algebraic"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Papá Noel prepara 5, 9, 13, 17… regalos cada día. ¿Cuántos prepara el día 6?",
+      "options": [
+        "21",
+        "29",
+        "25",
+        "24"
+      ],
+      "correct": 2,
+      "explanation": "Cada día se suman 4: después de 17 vienen 21 y 25. El día 6 prepara 25 regalos.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Sucesi%C3%B3n_matem%C3%A1tica"
       ]
     },
     {
