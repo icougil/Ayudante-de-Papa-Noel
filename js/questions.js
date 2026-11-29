@@ -904,7 +904,7 @@
       "place": "granada",
       "minAge": 10,
       "maxAge": 12,
-      "prompt": "En un mapa de Granada, 1 cm son 100 m reales. Dos plazas están a 5 cm. ¿Qué distancia hay?",
+      "prompt": "En el mapa de Granada, 1 cm son 100 m. ¿Cuántos metros son 5 cm?",
       "options": [
         "50 m",
         "5 km",
@@ -912,7 +912,7 @@
         "105 m"
       ],
       "correct": 2,
-      "explanation": "Cada centímetro del mapa son 100 m reales: 5 cm × 100 m = 500 m.",
+      "explanation": "Cada centímetro son 100 m reales, así que 5 cm son 5 × 100 = 500 m.",
       "references": [
         "https://es.wikipedia.org/wiki/Escala_(cartograf%C3%ADa)"
       ]
@@ -2547,7 +2547,7 @@
       "lang": "es",
       "subject": "sports",
       "topics": [
-        "deporte-en-la-naturaleza"
+        "salud-y-ejercicio"
       ],
       "curriculum": {
         "area": "educacio-fisica",
@@ -2557,17 +2557,17 @@
       "place": "valencia",
       "minAge": 10,
       "maxAge": 12,
-      "prompt": "Juegas a palas en la playa de Valencia a mediodía en verano. ¿Qué haces?",
+      "prompt": "Acabas de jugar a palas en la playa y vas sudado. ¿Qué haces?",
       "options": [
-        "Jugar sin beber agua",
-        "Quitarte la camiseta",
-        "Quedarte al sol sin parar",
-        "Ponerte crema y gorra"
+        "Seguir con la ropa sudada",
+        "Beber un refresco",
+        "Dormir sin ducharte",
+        "Ducharte y cambiarte"
       ],
       "correct": 3,
-      "explanation": "El sol del mediodía quema y deshidrata: protege la piel con crema y gorra y bebe agua con frecuencia.",
+      "explanation": "Después de sudar conviene ducharse y ponerse ropa seca: la piel limpia evita irritaciones.",
       "references": [
-        "https://es.wikipedia.org/wiki/Protector_solar"
+        "https://es.wikipedia.org/wiki/Higiene"
       ]
     },
     {
@@ -2585,17 +2585,17 @@
       "place": "granada",
       "minAge": 10,
       "maxAge": 12,
-      "prompt": "En una carrera popular de Granada sientes nervios antes de salir. ¿Qué ayuda más?",
+      "prompt": "En la carrera de Granada, un corredor se cae al salir. ¿Qué haces?",
       "options": [
-        "Gritar a los demás",
-        "Salir corriendo ya",
-        "Respirar hondo y calmarte",
-        "Comer mucho de golpe"
+        "Seguir corriendo sin más",
+        "Reírte de él",
+        "Parar y ayudarle",
+        "Gritarle que se aparte"
       ],
       "correct": 2,
-      "explanation": "Respirar despacio y hondo baja los nervios y te ayuda a controlar la emoción antes de la prueba.",
+      "explanation": "En el deporte también se ayuda: parar a levantar a quien se cae es deportividad.",
       "references": [
-        "https://es.wikipedia.org/wiki/Regulaci%C3%B3n_emocional"
+        "https://es.wikipedia.org/wiki/Deportividad"
       ]
     },
     {
@@ -7996,17 +7996,17 @@
       "place": "general",
       "minAge": 10,
       "maxAge": 12,
-      "prompt": "Un compañero está triste porque ha perdido su cuaderno. ¿Qué es ser empático?",
+      "prompt": "Un compañero te obliga a hacer algo que no quieres. ¿Qué haces?",
       "options": [
-        "Reírte de su despiste",
-        "Ponerte en su lugar",
-        "Decirle que exagera",
-        "Hacer como si nada"
+        "Hacerlo y no decir nada",
+        "Decir que no y pedir ayuda",
+        "Callarme y aguantar",
+        "Enfadarme y empujarle"
       ],
       "correct": 1,
-      "explanation": "La empatía es entender lo que siente otra persona, ponerse en su lugar y ayudarla si hace falta.",
+      "explanation": "Nadie puede obligarte: decir «no» con calma y pedir ayuda a un adulto te protege.",
       "references": [
-        "https://es.wikipedia.org/wiki/Empat%C3%ADa"
+        "https://es.wikipedia.org/wiki/Asertividad"
       ]
     },
     {

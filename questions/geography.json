@@ -445,7 +445,7 @@
       "place": "granada",
       "minAge": 10,
       "maxAge": 12,
-      "prompt": "En un mapa de Granada, 1 cm son 100 m reales. Dos plazas están a 5 cm. ¿Qué distancia hay?",
+      "prompt": "En el mapa de Granada, 1 cm son 100 m. ¿Cuántos metros son 5 cm?",
       "options": [
         "50 m",
         "5 km",
@@ -453,7 +453,7 @@
         "105 m"
       ],
       "correct": 2,
-      "explanation": "Cada centímetro del mapa son 100 m reales: 5 cm × 100 m = 500 m.",
+      "explanation": "Cada centímetro son 100 m reales, así que 5 cm son 5 × 100 = 500 m.",
       "references": [
         "https://es.wikipedia.org/wiki/Escala_(cartograf%C3%ADa)"
       ]
