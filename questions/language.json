@@ -821,6 +821,87 @@
       "references": [
         "https://es.wikipedia.org/wiki/Comprensi%C3%B3n_de_lectura"
       ]
+    },
+    {
+      "id": "language-es-028",
+      "lang": "es",
+      "topics": [
+        "literatura"
+      ],
+      "curriculum": {
+        "area": "llengua-castellana",
+        "block": "educacio-literaria"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "¿Qué género cuenta una historia larga en prosa, más extensa que un cuento?",
+      "options": [
+        "El soneto",
+        "La novela",
+        "El refrán",
+        "La adivinanza"
+      ],
+      "correct": 1,
+      "explanation": "La novela es un relato en prosa largo, con muchos personajes y capítulos.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Novela"
+      ]
+    },
+    {
+      "id": "language-es-029",
+      "lang": "es",
+      "topics": [
+        "expresion-escrita"
+      ],
+      "curriculum": {
+        "area": "llengua-castellana",
+        "block": "expressio-escrita"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "¿Con qué signo se abre una pregunta en español?",
+      "options": [
+        "¿",
+        "¡",
+        "«",
+        "—"
+      ],
+      "correct": 0,
+      "explanation": "En español las preguntas se abren con «¿» y se cierran con «?».",
+      "references": [
+        "https://es.wikipedia.org/wiki/Signos_de_interrogaci%C3%B3n"
+      ]
+    },
+    {
+      "id": "language-es-030",
+      "lang": "es",
+      "topics": [
+        "diversidad-linguistica"
+      ],
+      "curriculum": {
+        "area": "llengua-castellana",
+        "block": "les-llengues-i-els-seus-parlants"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "¿Cuál de estas lenguas de España no viene del latín?",
+      "options": [
+        "El gallego",
+        "El catalán",
+        "El castellano",
+        "El euskera"
+      ],
+      "correct": 3,
+      "explanation": "El euskera es mucho más antiguo que el latín y no se parece a las lenguas románicas.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Euskera"
+      ]
     }
   ]
 }

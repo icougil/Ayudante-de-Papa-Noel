@@ -798,6 +798,87 @@
       "references": [
         "https://dictionary.cambridge.org/dictionary/english/repeat"
       ]
+    },
+    {
+      "id": "english-en-026",
+      "lang": "en",
+      "topics": [
+        "idiomas-ingles"
+      ],
+      "curriculum": {
+        "area": "llengua-estrangera",
+        "block": "les-llengues-i-els-seus-parlants"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Big Ben is a famous clock tower in which city?",
+      "options": [
+        "Dublin",
+        "Sydney",
+        "London",
+        "New York"
+      ],
+      "correct": 2,
+      "explanation": "«London» ({Londres}) is the capital of the United Kingdom, and Big Ben is next to its Parliament.",
+      "references": [
+        "https://en.wikipedia.org/wiki/Big_Ben"
+      ]
+    },
+    {
+      "id": "english-en-027",
+      "lang": "en",
+      "topics": [
+        "comprension-lectora-ingles"
+      ],
+      "curriculum": {
+        "area": "llengua-estrangera",
+        "block": "comprensio-lectora"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Mia has a cat and two dogs. How many pets has she got?",
+      "options": [
+        "Two",
+        "Three",
+        "One",
+        "Four"
+      ],
+      "correct": 1,
+      "explanation": "«Pets» ({mascotas}): one cat plus two dogs makes «three» ({tres}).",
+      "references": [
+        "https://dictionary.cambridge.org/dictionary/english/pet"
+      ]
+    },
+    {
+      "id": "english-en-028",
+      "lang": "en",
+      "topics": [
+        "escritura-ingles"
+      ],
+      "curriculum": {
+        "area": "llengua-estrangera",
+        "block": "expressio-escrita"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Which phrase can end a letter to a friend?",
+      "options": [
+        "Best wishes",
+        "Dear Sir",
+        "Once upon a time",
+        "Good morning"
+      ],
+      "correct": 0,
+      "explanation": "«Best wishes» ({un saludo cordial}) is a friendly way to finish a letter.",
+      "references": [
+        "https://dictionary.cambridge.org/dictionary/english/best-wishes"
+      ]
     }
   ]
 }
