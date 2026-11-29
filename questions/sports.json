@@ -51,6 +51,10 @@
     {
       "id": "trabajo-en-equipo",
       "name": "Trabajo en equipo"
+    },
+    {
+      "id": "deporte-en-la-naturaleza",
+      "name": "Deporte en la naturaleza"
     }
   ],
   "questions": [
@@ -781,6 +785,60 @@
       "explanation": "La bandera amarilla pide precaución: bañarse cerca de la orilla y con cuidado.",
       "references": [
         "https://es.wikipedia.org/wiki/Banderas_de_playa"
+      ]
+    },
+    {
+      "id": "sports-es-023",
+      "lang": "es",
+      "topics": [
+        "deporte-en-la-naturaleza"
+      ],
+      "curriculum": {
+        "area": "educacio-fisica",
+        "block": "vida-activa-i-saludable"
+      },
+      "difficulty": 1,
+      "place": "granada",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Haces una excursión por Sierra Nevada en un día soleado. ¿Qué llevas en la mochila?",
+      "options": [
+        "Bañador y gafas de buceo",
+        "Agua y protector solar",
+        "Solo un refresco",
+        "Un patinete"
+      ],
+      "correct": 1,
+      "explanation": "Hay que hidratarse con agua y protegerse del sol, sobre todo en la montaña, donde la radiación es mayor.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Senderismo"
+      ]
+    },
+    {
+      "id": "sports-es-024",
+      "lang": "es",
+      "topics": [
+        "trabajo-en-equipo"
+      ],
+      "curriculum": {
+        "area": "educacio-fisica",
+        "block": "autoregulacio-emocional"
+      },
+      "difficulty": 2,
+      "place": "bilbao",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Pierdes un punto en la pelota vasca de Bilbao y te enfadas. ¿Qué ayuda?",
+      "options": [
+        "Gritar al rival",
+        "Abandonar el partido",
+        "Respirar hondo y seguir",
+        "Culpar al compañero"
+      ],
+      "correct": 2,
+      "explanation": "Respirar hondo calma la rabia y te ayuda a concentrarte de nuevo; así el equipo juega mejor.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Pelota_vasca"
       ]
     }
   ]

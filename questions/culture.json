@@ -730,6 +730,88 @@
       "references": [
         "https://es.wikipedia.org/wiki/Fallas"
       ]
+    },
+    {
+      "id": "culture-es-017",
+      "lang": "es",
+      "topics": [
+        "rutas-y-patrimonio"
+      ],
+      "curriculum": {
+        "area": "educacio-artistica",
+        "block": "plastica-i-visual"
+      },
+      "difficulty": 2,
+      "place": "a-coruna",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Las galerías de cristal de A Coruña, la «ciudad de cristal», ¿para qué sirven?",
+      "options": [
+        "Protegerse del viento",
+        "Guardar barcos pequeños",
+        "Vender el pescado",
+        "Dar sombra a un jardín"
+      ],
+      "correct": 0,
+      "explanation": "Las galerías acristaladas protegen las casas del viento y la lluvia y dejan pasar la luz.",
+      "references": [
+        "https://es.wikipedia.org/wiki/La_Coru%C3%B1a"
+      ]
+    },
+    {
+      "id": "culture-es-018",
+      "lang": "es",
+      "topics": [
+        "teatros-y-artes-escenicas"
+      ],
+      "curriculum": {
+        "area": "educacio-artistica",
+        "block": "arts-esceniques"
+      },
+      "difficulty": 1,
+      "place": "tenerife",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "En el Teatro Guimerá de Santa Cruz, los actores no hablan. ¿Qué género es?",
+      "options": [
+        "Ópera",
+        "Mimo",
+        "Zarzuela",
+        "Concierto"
+      ],
+      "correct": 1,
+      "explanation": "El mimo es un género de teatro en el que los actores se expresan solo con gestos y movimientos.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Teatro_Guimer%C3%A1",
+        "https://es.wikipedia.org/wiki/Mimo"
+      ]
+    },
+    {
+      "id": "culture-es-019",
+      "lang": "es",
+      "topics": [
+        "cine-y-audiovisual"
+      ],
+      "curriculum": {
+        "area": "educacio-artistica",
+        "block": "audiovisual"
+      },
+      "difficulty": 1,
+      "place": "madrid",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "En el Museo del Prado grabas solo la cara de alguien. ¿Qué plano usas?",
+      "options": [
+        "Primer plano",
+        "Plano general",
+        "Plano cenital",
+        "Plano entero"
+      ],
+      "correct": 0,
+      "explanation": "El primer plano encuadra solo el rostro; el plano general muestra todo el lugar y el plano entero, el cuerpo completo.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Plano_(cine)"
+      ]
     }
   ]
 }

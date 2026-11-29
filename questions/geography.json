@@ -15,6 +15,10 @@
     {
       "id": "montanas-y-relieve",
       "name": "Montañas y relieve"
+    },
+    {
+      "id": "espacios-naturales",
+      "name": "Espacios naturales"
     }
   ],
   "questions": [
@@ -367,6 +371,60 @@
       "explanation": "Tenerife es una de las islas Canarias, un archipiélago del océano Atlántico.",
       "references": [
         "https://es.wikipedia.org/wiki/Tenerife"
+      ]
+    },
+    {
+      "id": "geography-es-003",
+      "lang": "es",
+      "topics": [
+        "montanas-y-relieve"
+      ],
+      "curriculum": {
+        "area": "medi",
+        "block": "societats-i-territoris"
+      },
+      "difficulty": 1,
+      "place": "granada",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "¿Qué sierra con estación de esquí se ve desde Granada?",
+      "options": [
+        "Sierra Morena",
+        "Sierra de Guadarrama",
+        "Picos de Europa",
+        "Sierra Nevada"
+      ],
+      "correct": 3,
+      "explanation": "Sierra Nevada, junto a Granada, es un sistema montañoso con nieve gran parte del año y una estación de esquí.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Sierra_Nevada_(Espa%C3%B1a)"
+      ]
+    },
+    {
+      "id": "geography-es-004",
+      "lang": "es",
+      "topics": [
+        "espacios-naturales"
+      ],
+      "curriculum": {
+        "area": "medi",
+        "block": "consciencia-ecosocial"
+      },
+      "difficulty": 2,
+      "place": "valencia",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "¿Por qué se protege la Albufera, el parque natural de Valencia?",
+      "options": [
+        "Alberga muchas aves",
+        "Tiene volcanes activos",
+        "Es el mayor desierto",
+        "Guarda minas de oro"
+      ],
+      "correct": 0,
+      "explanation": "La Albufera es una laguna y un humedal donde viven y anidan muchas aves; proteger sus aguas cuida ese ecosistema.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Albufera_de_Valencia"
       ]
     }
   ]

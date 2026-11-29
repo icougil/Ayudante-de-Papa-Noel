@@ -23,6 +23,11 @@
       "name": "Montañas y relieve"
     },
     {
+      "id": "espacios-naturales",
+      "subject": "geography",
+      "name": "Espacios naturales"
+    },
+    {
       "id": "hispania-romana",
       "subject": "history",
       "name": "Hispania romana"
@@ -121,6 +126,11 @@
       "id": "trabajo-en-equipo",
       "subject": "sports",
       "name": "Trabajo en equipo"
+    },
+    {
+      "id": "deporte-en-la-naturaleza",
+      "subject": "sports",
+      "name": "Deporte en la naturaleza"
     },
     {
       "id": "arte-y-arquitectura",
@@ -814,6 +824,62 @@
       ]
     },
     {
+      "id": "geography-es-003",
+      "lang": "es",
+      "subject": "geography",
+      "topics": [
+        "montanas-y-relieve"
+      ],
+      "curriculum": {
+        "area": "medi",
+        "block": "societats-i-territoris"
+      },
+      "difficulty": 1,
+      "place": "granada",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "¿Qué sierra con estación de esquí se ve desde Granada?",
+      "options": [
+        "Sierra Morena",
+        "Sierra de Guadarrama",
+        "Picos de Europa",
+        "Sierra Nevada"
+      ],
+      "correct": 3,
+      "explanation": "Sierra Nevada, junto a Granada, es un sistema montañoso con nieve gran parte del año y una estación de esquí.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Sierra_Nevada_(Espa%C3%B1a)"
+      ]
+    },
+    {
+      "id": "geography-es-004",
+      "lang": "es",
+      "subject": "geography",
+      "topics": [
+        "espacios-naturales"
+      ],
+      "curriculum": {
+        "area": "medi",
+        "block": "consciencia-ecosocial"
+      },
+      "difficulty": 2,
+      "place": "valencia",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "¿Por qué se protege la Albufera, el parque natural de Valencia?",
+      "options": [
+        "Alberga muchas aves",
+        "Tiene volcanes activos",
+        "Es el mayor desierto",
+        "Guarda minas de oro"
+      ],
+      "correct": 0,
+      "explanation": "La Albufera es una laguna y un humedal donde viven y anidan muchas aves; proteger sus aguas cuida ese ecosistema.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Albufera_de_Valencia"
+      ]
+    },
+    {
       "id": "zaragoza-3",
       "lang": "es",
       "subject": "history",
@@ -1203,6 +1269,90 @@
       "explanation": "Los reyes nazaríes, últimos gobernantes de al-Ándalus, levantaron los palacios de la Alhambra.",
       "references": [
         "https://es.wikipedia.org/wiki/Alhambra"
+      ]
+    },
+    {
+      "id": "history-es-015",
+      "lang": "es",
+      "subject": "history",
+      "topics": [
+        "hispania-romana"
+      ],
+      "curriculum": {
+        "area": "medi",
+        "block": "societats-i-territoris"
+      },
+      "difficulty": 2,
+      "place": "a-coruna",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "La Torre de Hércules, en A Coruña, tiene casi 2.000 años. ¿Qué es?",
+      "options": [
+        "Un castillo en ruinas",
+        "Una catedral",
+        "Un faro que aún funciona",
+        "Un palacio real"
+      ],
+      "correct": 2,
+      "explanation": "Es un faro romano del siglo II y el más antiguo del mundo que sigue en servicio; es Patrimonio de la Humanidad.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Torre_de_H%C3%A9rcules"
+      ]
+    },
+    {
+      "id": "history-es-016",
+      "lang": "es",
+      "subject": "history",
+      "topics": [
+        "al-andalus"
+      ],
+      "curriculum": {
+        "area": "medi",
+        "block": "societats-i-territoris"
+      },
+      "difficulty": 2,
+      "place": "valencia",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "La Lonja de la Seda de Valencia es un edificio medieval. ¿Para qué servía?",
+      "options": [
+        "Para rezar",
+        "Para defenderse",
+        "Para vivir el rey",
+        "Para comerciar con seda"
+      ],
+      "correct": 3,
+      "explanation": "La Lonja era el mercado donde los comerciantes compraban y vendían seda; hoy es Patrimonio de la Humanidad.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Lonja_de_la_Seda"
+      ]
+    },
+    {
+      "id": "history-es-017",
+      "lang": "es",
+      "subject": "history",
+      "topics": [
+        "descubrimientos"
+      ],
+      "curriculum": {
+        "area": "medi",
+        "block": "societats-i-territoris"
+      },
+      "difficulty": 1,
+      "place": "tenerife",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "¿Cómo se llamaban los habitantes originales de Tenerife?",
+      "options": [
+        "Vikingos",
+        "Íberos",
+        "Guanches",
+        "Celtas"
+      ],
+      "correct": 2,
+      "explanation": "Los guanches vivían en Tenerife cuando la Corona de Castilla conquistó la isla, un proceso que acabó en 1496.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Guanche"
       ]
     },
     {
@@ -1962,6 +2112,62 @@
       ]
     },
     {
+      "id": "sports-es-023",
+      "lang": "es",
+      "subject": "sports",
+      "topics": [
+        "deporte-en-la-naturaleza"
+      ],
+      "curriculum": {
+        "area": "educacio-fisica",
+        "block": "vida-activa-i-saludable"
+      },
+      "difficulty": 1,
+      "place": "granada",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Haces una excursión por Sierra Nevada en un día soleado. ¿Qué llevas en la mochila?",
+      "options": [
+        "Bañador y gafas de buceo",
+        "Agua y protector solar",
+        "Solo un refresco",
+        "Un patinete"
+      ],
+      "correct": 1,
+      "explanation": "Hay que hidratarse con agua y protegerse del sol, sobre todo en la montaña, donde la radiación es mayor.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Senderismo"
+      ]
+    },
+    {
+      "id": "sports-es-024",
+      "lang": "es",
+      "subject": "sports",
+      "topics": [
+        "trabajo-en-equipo"
+      ],
+      "curriculum": {
+        "area": "educacio-fisica",
+        "block": "autoregulacio-emocional"
+      },
+      "difficulty": 2,
+      "place": "bilbao",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Pierdes un punto en la pelota vasca de Bilbao y te enfadas. ¿Qué ayuda?",
+      "options": [
+        "Gritar al rival",
+        "Abandonar el partido",
+        "Respirar hondo y seguir",
+        "Culpar al compañero"
+      ],
+      "correct": 2,
+      "explanation": "Respirar hondo calma la rabia y te ayuda a concentrarte de nuevo; así el equipo juega mejor.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Pelota_vasca"
+      ]
+    },
+    {
       "id": "barcelona-2",
       "lang": "es",
       "subject": "culture",
@@ -2661,6 +2867,91 @@
       "explanation": "Las fallas, esculturas de cartón piedra y madera, se queman en la Cremà, que cierra las fiestas.",
       "references": [
         "https://es.wikipedia.org/wiki/Fallas"
+      ]
+    },
+    {
+      "id": "culture-es-017",
+      "lang": "es",
+      "subject": "culture",
+      "topics": [
+        "rutas-y-patrimonio"
+      ],
+      "curriculum": {
+        "area": "educacio-artistica",
+        "block": "plastica-i-visual"
+      },
+      "difficulty": 2,
+      "place": "a-coruna",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Las galerías de cristal de A Coruña, la «ciudad de cristal», ¿para qué sirven?",
+      "options": [
+        "Protegerse del viento",
+        "Guardar barcos pequeños",
+        "Vender el pescado",
+        "Dar sombra a un jardín"
+      ],
+      "correct": 0,
+      "explanation": "Las galerías acristaladas protegen las casas del viento y la lluvia y dejan pasar la luz.",
+      "references": [
+        "https://es.wikipedia.org/wiki/La_Coru%C3%B1a"
+      ]
+    },
+    {
+      "id": "culture-es-018",
+      "lang": "es",
+      "subject": "culture",
+      "topics": [
+        "teatros-y-artes-escenicas"
+      ],
+      "curriculum": {
+        "area": "educacio-artistica",
+        "block": "arts-esceniques"
+      },
+      "difficulty": 1,
+      "place": "tenerife",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "En el Teatro Guimerá de Santa Cruz, los actores no hablan. ¿Qué género es?",
+      "options": [
+        "Ópera",
+        "Mimo",
+        "Zarzuela",
+        "Concierto"
+      ],
+      "correct": 1,
+      "explanation": "El mimo es un género de teatro en el que los actores se expresan solo con gestos y movimientos.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Teatro_Guimer%C3%A1",
+        "https://es.wikipedia.org/wiki/Mimo"
+      ]
+    },
+    {
+      "id": "culture-es-019",
+      "lang": "es",
+      "subject": "culture",
+      "topics": [
+        "cine-y-audiovisual"
+      ],
+      "curriculum": {
+        "area": "educacio-artistica",
+        "block": "audiovisual"
+      },
+      "difficulty": 1,
+      "place": "madrid",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "En el Museo del Prado grabas solo la cara de alguien. ¿Qué plano usas?",
+      "options": [
+        "Primer plano",
+        "Plano general",
+        "Plano cenital",
+        "Plano entero"
+      ],
+      "correct": 0,
+      "explanation": "El primer plano encuadra solo el rostro; el plano general muestra todo el lugar y el plano entero, el cuerpo completo.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Plano_(cine)"
       ]
     },
     {
