@@ -631,6 +631,87 @@
       "references": [
         "https://ca.wikipedia.org/wiki/Antagonista"
       ]
+    },
+    {
+      "id": "catalan-ca-023",
+      "lang": "ca",
+      "topics": [
+        "comprension-lectora-catalana"
+      ],
+      "curriculum": {
+        "area": "llengua-catalana",
+        "block": "comprensio-lectora"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Un text explica com fer una truita pas a pas. Quin tipus de text és?",
+      "options": [
+        "Narratiu",
+        "Poètic",
+        "Instructiu",
+        "Publicitari"
+      ],
+      "correct": 2,
+      "explanation": "Un text instructiu dona passos ordenats per fer alguna cosa, com una recepta.",
+      "references": [
+        "https://ca.wikipedia.org/wiki/Recepta_de_cuina"
+      ]
+    },
+    {
+      "id": "catalan-ca-024",
+      "lang": "ca",
+      "topics": [
+        "alfabetizacion-informacional-catalana"
+      ],
+      "curriculum": {
+        "area": "llengua-catalana",
+        "block": "alfabetitzacio-informacional"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Per trobar com es forma la pluja, quina cerca és més precisa?",
+      "options": [
+        "Com es forma la pluja",
+        "Pluja",
+        "Tot sobre el temps",
+        "Internet"
+      ],
+      "correct": 0,
+      "explanation": "Una cerca amb paraules concretes dona resultats més útils que una sola paraula massa general.",
+      "references": [
+        "https://ca.wikipedia.org/wiki/Cercador_web"
+      ]
+    },
+    {
+      "id": "catalan-ca-025",
+      "lang": "ca",
+      "topics": [
+        "lenguas-de-cataluna"
+      ],
+      "curriculum": {
+        "area": "llengua-catalana",
+        "block": "les-llengues-i-els-seus-parlants"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Quina d'aquestes llengües és germana del català, perquè totes vénen del llatí?",
+      "options": [
+        "Alemany",
+        "Anglès",
+        "Rus",
+        "Italià"
+      ],
+      "correct": 3,
+      "explanation": "El català, l'italià, el castellà o el francès són llengües romàniques: totes deriven del llatí.",
+      "references": [
+        "https://ca.wikipedia.org/wiki/Llengües_romàniques"
+      ]
     }
   ]
 }

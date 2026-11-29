@@ -4778,6 +4778,90 @@
       ]
     },
     {
+      "id": "language-es-021",
+      "lang": "es",
+      "subject": "language",
+      "topics": [
+        "comunicacion-oral"
+      ],
+      "curriculum": {
+        "area": "llengua-castellana",
+        "block": "comunicacio-oral"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Vas a exponer un trabajo ante la clase. ¿Qué te ayuda a que te entiendan mejor?",
+      "options": [
+        "Mirar solo al suelo",
+        "Hablar claro y despacio",
+        "Hablar en voz muy baja",
+        "Leer sin levantar la vista"
+      ],
+      "correct": 1,
+      "explanation": "En una exposición oral se habla claro, con buen volumen y ritmo pausado, mirando al público.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Oratoria"
+      ]
+    },
+    {
+      "id": "language-es-022",
+      "lang": "es",
+      "subject": "language",
+      "topics": [
+        "literatura"
+      ],
+      "curriculum": {
+        "area": "llengua-castellana",
+        "block": "educacio-literaria"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "En un texto teatral, ¿cómo se llaman las indicaciones sobre gestos y movimientos?",
+      "options": [
+        "Las acotaciones",
+        "Las estrofas",
+        "Los versos",
+        "Las rimas"
+      ],
+      "correct": 0,
+      "explanation": "Las acotaciones son notas del autor que indican gestos, movimientos o decorado; no las dicen los personajes.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Acotaci%C3%B3n"
+      ]
+    },
+    {
+      "id": "language-es-023",
+      "lang": "es",
+      "subject": "language",
+      "topics": [
+        "comprension-lectora"
+      ],
+      "curriculum": {
+        "area": "llengua-castellana",
+        "block": "comprensio-lectora"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "¿Qué es la idea principal de un texto?",
+      "options": [
+        "El título solamente",
+        "La primera palabra",
+        "El número de párrafos",
+        "Lo más importante que dice"
+      ],
+      "correct": 3,
+      "explanation": "La idea principal es lo más importante que el texto quiere comunicar; las demás ideas la completan.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Comprensi%C3%B3n_lectora"
+      ]
+    },
+    {
       "id": "general-10",
       "lang": "en",
       "subject": "english",
@@ -5392,6 +5476,90 @@
       "explanation": "«Please» ({por favor}) and «Can I have…?» ({¿Puedo tener…?}) make a request polite.",
       "references": [
         "https://en.wikipedia.org/wiki/Politeness"
+      ]
+    },
+    {
+      "id": "english-en-020",
+      "lang": "en",
+      "subject": "english",
+      "topics": [
+        "escritura-ingles"
+      ],
+      "curriculum": {
+        "area": "llengua-estrangera",
+        "block": "expressio-escrita"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Which word completes the sentence: «I like tea ___ I don't like coffee»?",
+      "options": [
+        "and",
+        "or",
+        "but",
+        "so"
+      ],
+      "correct": 2,
+      "explanation": "«But» ({pero}) joins two ideas that contrast: I like tea, {pero} I don't like coffee.",
+      "references": [
+        "https://en.wikipedia.org/wiki/Conjunction_(grammar)"
+      ]
+    },
+    {
+      "id": "english-en-021",
+      "lang": "en",
+      "subject": "english",
+      "topics": [
+        "alfabetizacion-informacional-ingles"
+      ],
+      "curriculum": {
+        "area": "llengua-estrangera",
+        "block": "alfabetitzacio-informacional"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Which sentence is an opinion, not a fact?",
+      "options": [
+        "Madrid is in Spain.",
+        "Pizza is the best food.",
+        "A week has seven days.",
+        "Water is a liquid."
+      ],
+      "correct": 1,
+      "explanation": "An «opinion» ({opinión}) says what someone thinks. A «fact» ({hecho}) can be checked.",
+      "references": [
+        "https://en.wikipedia.org/wiki/Opinion"
+      ]
+    },
+    {
+      "id": "english-en-022",
+      "lang": "en",
+      "subject": "english",
+      "topics": [
+        "literatura-ingles"
+      ],
+      "curriculum": {
+        "area": "llengua-estrangera",
+        "block": "educacio-literaria"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "In a poem, «cat» and «hat» are an example of what?",
+      "options": [
+        "Rhyme",
+        "Title",
+        "Setting",
+        "Character"
+      ],
+      "correct": 0,
+      "explanation": "A «rhyme» ({rima}) is when words end with the same sound, like «cat» and «hat».",
+      "references": [
+        "https://en.wikipedia.org/wiki/Rhyme"
       ]
     },
     {
@@ -6011,6 +6179,90 @@
       ]
     },
     {
+      "id": "catalan-ca-023",
+      "lang": "ca",
+      "subject": "catalan",
+      "topics": [
+        "comprension-lectora-catalana"
+      ],
+      "curriculum": {
+        "area": "llengua-catalana",
+        "block": "comprensio-lectora"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Un text explica com fer una truita pas a pas. Quin tipus de text és?",
+      "options": [
+        "Narratiu",
+        "Poètic",
+        "Instructiu",
+        "Publicitari"
+      ],
+      "correct": 2,
+      "explanation": "Un text instructiu dona passos ordenats per fer alguna cosa, com una recepta.",
+      "references": [
+        "https://ca.wikipedia.org/wiki/Recepta_de_cuina"
+      ]
+    },
+    {
+      "id": "catalan-ca-024",
+      "lang": "ca",
+      "subject": "catalan",
+      "topics": [
+        "alfabetizacion-informacional-catalana"
+      ],
+      "curriculum": {
+        "area": "llengua-catalana",
+        "block": "alfabetitzacio-informacional"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Per trobar com es forma la pluja, quina cerca és més precisa?",
+      "options": [
+        "Com es forma la pluja",
+        "Pluja",
+        "Tot sobre el temps",
+        "Internet"
+      ],
+      "correct": 0,
+      "explanation": "Una cerca amb paraules concretes dona resultats més útils que una sola paraula massa general.",
+      "references": [
+        "https://ca.wikipedia.org/wiki/Cercador_web"
+      ]
+    },
+    {
+      "id": "catalan-ca-025",
+      "lang": "ca",
+      "subject": "catalan",
+      "topics": [
+        "lenguas-de-cataluna"
+      ],
+      "curriculum": {
+        "area": "llengua-catalana",
+        "block": "les-llengues-i-els-seus-parlants"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Quina d'aquestes llengües és germana del català, perquè totes vénen del llatí?",
+      "options": [
+        "Alemany",
+        "Anglès",
+        "Rus",
+        "Italià"
+      ],
+      "correct": 3,
+      "explanation": "El català, l'italià, el castellà o el francès són llengües romàniques: totes deriven del llatí.",
+      "references": [
+        "https://ca.wikipedia.org/wiki/Llengües_romàniques"
+      ]
+    },
+    {
       "id": "citizenship-es-001",
       "lang": "es",
       "subject": "citizenship",
@@ -6344,6 +6596,34 @@
       "explanation": "Ser honesto es no hacer trampa y decir que no con respeto, aunque cueste.",
       "references": [
         "https://es.wikipedia.org/wiki/Honestidad"
+      ]
+    },
+    {
+      "id": "citizenship-es-013",
+      "lang": "es",
+      "subject": "citizenship",
+      "topics": [
+        "identidad-y-autonomia"
+      ],
+      "curriculum": {
+        "area": "valors-civics",
+        "block": "autoconeixement-i-autonomia-moral"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Un desconocido te pide tu dirección por chat. ¿Qué haces?",
+      "options": [
+        "Se la doy enseguida",
+        "Le envío una foto mía",
+        "Aviso a un adulto",
+        "Le doy mi teléfono"
+      ],
+      "correct": 2,
+      "explanation": "No debes dar datos personales a desconocidos en internet; avisa a un adulto de confianza.",
+      "references": [
+        "https://www.is4k.es/"
       ]
     }
   ];

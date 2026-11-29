@@ -636,6 +636,87 @@
       "references": [
         "https://en.wikipedia.org/wiki/Politeness"
       ]
+    },
+    {
+      "id": "english-en-020",
+      "lang": "en",
+      "topics": [
+        "escritura-ingles"
+      ],
+      "curriculum": {
+        "area": "llengua-estrangera",
+        "block": "expressio-escrita"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Which word completes the sentence: «I like tea ___ I don't like coffee»?",
+      "options": [
+        "and",
+        "or",
+        "but",
+        "so"
+      ],
+      "correct": 2,
+      "explanation": "«But» ({pero}) joins two ideas that contrast: I like tea, {pero} I don't like coffee.",
+      "references": [
+        "https://en.wikipedia.org/wiki/Conjunction_(grammar)"
+      ]
+    },
+    {
+      "id": "english-en-021",
+      "lang": "en",
+      "topics": [
+        "alfabetizacion-informacional-ingles"
+      ],
+      "curriculum": {
+        "area": "llengua-estrangera",
+        "block": "alfabetitzacio-informacional"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Which sentence is an opinion, not a fact?",
+      "options": [
+        "Madrid is in Spain.",
+        "Pizza is the best food.",
+        "A week has seven days.",
+        "Water is a liquid."
+      ],
+      "correct": 1,
+      "explanation": "An «opinion» ({opinión}) says what someone thinks. A «fact» ({hecho}) can be checked.",
+      "references": [
+        "https://en.wikipedia.org/wiki/Opinion"
+      ]
+    },
+    {
+      "id": "english-en-022",
+      "lang": "en",
+      "topics": [
+        "literatura-ingles"
+      ],
+      "curriculum": {
+        "area": "llengua-estrangera",
+        "block": "educacio-literaria"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "In a poem, «cat» and «hat» are an example of what?",
+      "options": [
+        "Rhyme",
+        "Title",
+        "Setting",
+        "Character"
+      ],
+      "correct": 0,
+      "explanation": "A «rhyme» ({rima}) is when words end with the same sound, like «cat» and «hat».",
+      "references": [
+        "https://en.wikipedia.org/wiki/Rhyme"
+      ]
     }
   ]
 }
