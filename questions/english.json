@@ -933,6 +933,60 @@
       "references": [
         "https://en.wikipedia.org/wiki/Narrator"
       ]
+    },
+    {
+      "id": "english-en-031",
+      "lang": "en",
+      "topics": [
+        "conversacion-ingles"
+      ],
+      "curriculum": {
+        "area": "llengua-estrangera",
+        "block": "comunicacio-oral"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "What do you say to a friend before you go to bed?",
+      "options": [
+        "Good night",
+        "Good morning",
+        "Good afternoon",
+        "Nice to meet you"
+      ],
+      "correct": 0,
+      "explanation": "«Good night» ({buenas noches}) is what we say before we go to sleep.",
+      "references": [
+        "https://dictionary.cambridge.org/dictionary/english/good-night"
+      ]
+    },
+    {
+      "id": "english-en-032",
+      "lang": "en",
+      "topics": [
+        "comprension-lectora-ingles"
+      ],
+      "curriculum": {
+        "area": "llengua-estrangera",
+        "block": "comprensio-lectora"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Sam wakes up at 7, eats at 8 and goes out at 9. What does he do first?",
+      "options": [
+        "He eats",
+        "He goes out",
+        "He wakes up",
+        "He sleeps"
+      ],
+      "correct": 2,
+      "explanation": "«First» ({primero}): Sam «wakes up» ({se despierta}) at 7, before 8 and 9.",
+      "references": [
+        "https://dictionary.cambridge.org/dictionary/english/wake-up"
+      ]
     }
   ]
 }

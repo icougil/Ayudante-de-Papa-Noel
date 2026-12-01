@@ -928,6 +928,60 @@
       "references": [
         "https://ca.wikipedia.org/wiki/Multiling%C3%BCisme"
       ]
+    },
+    {
+      "id": "catalan-ca-034",
+      "lang": "ca",
+      "topics": [
+        "lenguas-de-cataluna"
+      ],
+      "curriculum": {
+        "area": "llengua-catalana",
+        "block": "les-llengues-i-els-seus-parlants"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "En quina vall dels Pirineus es parla l'aranès?",
+      "options": [
+        "Vall de Boí",
+        "Vall de Núria",
+        "Val d'Aran",
+        "Vall d'Àger"
+      ],
+      "correct": 2,
+      "explanation": "L'aranès és una varietat de l'occità i es parla a la Val d'Aran.",
+      "references": [
+        "https://ca.wikipedia.org/wiki/Aran%C3%A8s"
+      ]
+    },
+    {
+      "id": "catalan-ca-035",
+      "lang": "ca",
+      "topics": [
+        "expresion-escrita-catalana"
+      ],
+      "curriculum": {
+        "area": "llengua-catalana",
+        "block": "expressio-escrita"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Quin signe es posa al final d'una frase que expressa sorpresa?",
+      "options": [
+        "El punt",
+        "El signe d'exclamació",
+        "Els dos punts",
+        "La coma"
+      ],
+      "correct": 1,
+      "explanation": "Les frases de sorpresa o emoció s'escriuen entre signes d'exclamació: «Que bonic!».",
+      "references": [
+        "https://ca.wikipedia.org/wiki/Signe_d%27exclamaci%C3%B3"
+      ]
     }
   ]
 }

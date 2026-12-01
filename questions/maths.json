@@ -690,6 +690,87 @@
       "references": [
         "https://es.wikipedia.org/wiki/Mediana_(estad%C3%ADstica)"
       ]
+    },
+    {
+      "id": "maths-es-019",
+      "lang": "es",
+      "topics": [
+        "estadistica-y-probabilidad"
+      ],
+      "curriculum": {
+        "area": "matematiques",
+        "block": "sentit-estocastic"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "¿Qué probabilidad hay de sacar un número par al lanzar un dado de 6 caras?",
+      "options": [
+        "1/6",
+        "1/3",
+        "1/2",
+        "2/3"
+      ],
+      "correct": 2,
+      "explanation": "Hay 3 caras pares (2, 4 y 6) entre 6 posibles: 3/6 = 1/2.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Probabilidad"
+      ]
+    },
+    {
+      "id": "maths-es-020",
+      "lang": "es",
+      "topics": [
+        "geometria-y-medidas"
+      ],
+      "curriculum": {
+        "area": "matematiques",
+        "block": "sentit-espacial"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "¿Cuál es el área de un triángulo de base 6 cm y altura 4 cm?",
+      "options": [
+        "12 cm²",
+        "10 cm²",
+        "24 cm²",
+        "20 cm²"
+      ],
+      "correct": 0,
+      "explanation": "El área es base × altura ÷ 2: 6 × 4 ÷ 2 = 12 cm².",
+      "references": [
+        "https://es.wikipedia.org/wiki/Tri%C3%A1ngulo"
+      ]
+    },
+    {
+      "id": "maths-es-021",
+      "lang": "es",
+      "topics": [
+        "algebra-y-patrones"
+      ],
+      "curriculum": {
+        "area": "matematiques",
+        "block": "sentit-algebraic"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "En la serie 1, 4, 9, 16… ¿qué número sigue?",
+      "options": [
+        "20",
+        "23",
+        "24",
+        "25"
+      ],
+      "correct": 3,
+      "explanation": "Son los cuadrados: 1², 2², 3², 4²… El siguiente es 5² = 25.",
+      "references": [
+        "https://es.wikipedia.org/wiki/N%C3%BAmero_cuadrado"
+      ]
     }
   ]
 }

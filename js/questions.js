@@ -4256,6 +4256,90 @@
       ]
     },
     {
+      "id": "maths-es-019",
+      "lang": "es",
+      "subject": "maths",
+      "topics": [
+        "estadistica-y-probabilidad"
+      ],
+      "curriculum": {
+        "area": "matematiques",
+        "block": "sentit-estocastic"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "¿Qué probabilidad hay de sacar un número par al lanzar un dado de 6 caras?",
+      "options": [
+        "1/6",
+        "1/3",
+        "1/2",
+        "2/3"
+      ],
+      "correct": 2,
+      "explanation": "Hay 3 caras pares (2, 4 y 6) entre 6 posibles: 3/6 = 1/2.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Probabilidad"
+      ]
+    },
+    {
+      "id": "maths-es-020",
+      "lang": "es",
+      "subject": "maths",
+      "topics": [
+        "geometria-y-medidas"
+      ],
+      "curriculum": {
+        "area": "matematiques",
+        "block": "sentit-espacial"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "¿Cuál es el área de un triángulo de base 6 cm y altura 4 cm?",
+      "options": [
+        "12 cm²",
+        "10 cm²",
+        "24 cm²",
+        "20 cm²"
+      ],
+      "correct": 0,
+      "explanation": "El área es base × altura ÷ 2: 6 × 4 ÷ 2 = 12 cm².",
+      "references": [
+        "https://es.wikipedia.org/wiki/Tri%C3%A1ngulo"
+      ]
+    },
+    {
+      "id": "maths-es-021",
+      "lang": "es",
+      "subject": "maths",
+      "topics": [
+        "algebra-y-patrones"
+      ],
+      "curriculum": {
+        "area": "matematiques",
+        "block": "sentit-algebraic"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "En la serie 1, 4, 9, 16… ¿qué número sigue?",
+      "options": [
+        "20",
+        "23",
+        "24",
+        "25"
+      ],
+      "correct": 3,
+      "explanation": "Son los cuadrados: 1², 2², 3², 4²… El siguiente es 5² = 25.",
+      "references": [
+        "https://es.wikipedia.org/wiki/N%C3%BAmero_cuadrado"
+      ]
+    },
+    {
       "id": "general-5",
       "lang": "es",
       "subject": "science",
@@ -5685,6 +5769,34 @@
       ]
     },
     {
+      "id": "language-es-032",
+      "lang": "es",
+      "subject": "language",
+      "topics": [
+        "literatura"
+      ],
+      "curriculum": {
+        "area": "llengua-castellana",
+        "block": "educacio-literaria"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "En un poema, ¿cómo se llama la coincidencia de sonidos al final de los versos?",
+      "options": [
+        "Estrofa",
+        "Métrica",
+        "Verso",
+        "Rima"
+      ],
+      "correct": 3,
+      "explanation": "La rima es la coincidencia de sonidos al final de dos o más versos.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Rima"
+      ]
+    },
+    {
       "id": "general-10",
       "lang": "en",
       "subject": "english",
@@ -6607,6 +6719,62 @@
       "explanation": "The «narrator» ({narrador}) is the voice that tells the story to the reader ({lector}).",
       "references": [
         "https://en.wikipedia.org/wiki/Narrator"
+      ]
+    },
+    {
+      "id": "english-en-031",
+      "lang": "en",
+      "subject": "english",
+      "topics": [
+        "conversacion-ingles"
+      ],
+      "curriculum": {
+        "area": "llengua-estrangera",
+        "block": "comunicacio-oral"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "What do you say to a friend before you go to bed?",
+      "options": [
+        "Good night",
+        "Good morning",
+        "Good afternoon",
+        "Nice to meet you"
+      ],
+      "correct": 0,
+      "explanation": "«Good night» ({buenas noches}) is what we say before we go to sleep.",
+      "references": [
+        "https://dictionary.cambridge.org/dictionary/english/good-night"
+      ]
+    },
+    {
+      "id": "english-en-032",
+      "lang": "en",
+      "subject": "english",
+      "topics": [
+        "comprension-lectora-ingles"
+      ],
+      "curriculum": {
+        "area": "llengua-estrangera",
+        "block": "comprensio-lectora"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Sam wakes up at 7, eats at 8 and goes out at 9. What does he do first?",
+      "options": [
+        "He eats",
+        "He goes out",
+        "He wakes up",
+        "He sleeps"
+      ],
+      "correct": 2,
+      "explanation": "«First» ({primero}): Sam «wakes up» ({se despierta}) at 7, before 8 and 9.",
+      "references": [
+        "https://dictionary.cambridge.org/dictionary/english/wake-up"
       ]
     },
     {
@@ -7534,6 +7702,62 @@
       ]
     },
     {
+      "id": "catalan-ca-034",
+      "lang": "ca",
+      "subject": "catalan",
+      "topics": [
+        "lenguas-de-cataluna"
+      ],
+      "curriculum": {
+        "area": "llengua-catalana",
+        "block": "les-llengues-i-els-seus-parlants"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "En quina vall dels Pirineus es parla l'aranès?",
+      "options": [
+        "Vall de Boí",
+        "Vall de Núria",
+        "Val d'Aran",
+        "Vall d'Àger"
+      ],
+      "correct": 2,
+      "explanation": "L'aranès és una varietat de l'occità i es parla a la Val d'Aran.",
+      "references": [
+        "https://ca.wikipedia.org/wiki/Aran%C3%A8s"
+      ]
+    },
+    {
+      "id": "catalan-ca-035",
+      "lang": "ca",
+      "subject": "catalan",
+      "topics": [
+        "expresion-escrita-catalana"
+      ],
+      "curriculum": {
+        "area": "llengua-catalana",
+        "block": "expressio-escrita"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Quin signe es posa al final d'una frase que expressa sorpresa?",
+      "options": [
+        "El punt",
+        "El signe d'exclamació",
+        "Els dos punts",
+        "La coma"
+      ],
+      "correct": 1,
+      "explanation": "Les frases de sorpresa o emoció s'escriuen entre signes d'exclamació: «Que bonic!».",
+      "references": [
+        "https://ca.wikipedia.org/wiki/Signe_d%27exclamaci%C3%B3"
+      ]
+    },
+    {
       "id": "citizenship-es-001",
       "lang": "es",
       "subject": "citizenship",
@@ -8035,6 +8259,62 @@
       "explanation": "El diálogo, escuchando y expresando lo que cada uno siente, resuelve los conflictos sin violencia.",
       "references": [
         "https://es.wikipedia.org/wiki/Resoluci%C3%B3n_de_conflictos"
+      ]
+    },
+    {
+      "id": "citizenship-es-019",
+      "lang": "es",
+      "subject": "citizenship",
+      "topics": [
+        "identidad-y-autonomia"
+      ],
+      "curriculum": {
+        "area": "valors-civics",
+        "block": "autoconeixement-i-autonomia-moral"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "En un trabajo en grupo cometes un error. ¿Qué actitud es más responsable?",
+      "options": [
+        "Culpar a otro compañero",
+        "Reconocerlo y corregirlo",
+        "Esconder el error",
+        "Dejar de participar"
+      ],
+      "correct": 1,
+      "explanation": "Ser responsable es admitir el error y arreglarlo; así aprendes y el grupo avanza.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Responsabilidad"
+      ]
+    },
+    {
+      "id": "citizenship-es-020",
+      "lang": "es",
+      "subject": "citizenship",
+      "topics": [
+        "sostenibilidad"
+      ],
+      "curriculum": {
+        "area": "valors-civics",
+        "block": "sostenibilitat-i-etica-ambiental"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "¿Qué es reutilizar, una de las tres erres de la ecología?",
+      "options": [
+        "Usar un objeto otra vez",
+        "Echarlo al contenedor",
+        "Comprar siempre uno nuevo",
+        "Dejar de usarlo"
+      ],
+      "correct": 0,
+      "explanation": "Reutilizar es dar otro uso a un objeto en lugar de tirarlo; así se produce menos basura.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Reciclaje"
       ]
     }
   ];
