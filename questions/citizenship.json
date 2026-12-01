@@ -503,6 +503,60 @@
       "references": [
         "https://es.wikipedia.org/wiki/Resoluci%C3%B3n_de_conflictos"
       ]
+    },
+    {
+      "id": "citizenship-es-019",
+      "lang": "es",
+      "topics": [
+        "identidad-y-autonomia"
+      ],
+      "curriculum": {
+        "area": "valors-civics",
+        "block": "autoconeixement-i-autonomia-moral"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "En un trabajo en grupo cometes un error. ¿Qué actitud es más responsable?",
+      "options": [
+        "Culpar a otro compañero",
+        "Reconocerlo y corregirlo",
+        "Esconder el error",
+        "Dejar de participar"
+      ],
+      "correct": 1,
+      "explanation": "Ser responsable es admitir el error y arreglarlo; así aprendes y el grupo avanza.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Responsabilidad"
+      ]
+    },
+    {
+      "id": "citizenship-es-020",
+      "lang": "es",
+      "topics": [
+        "sostenibilidad"
+      ],
+      "curriculum": {
+        "area": "valors-civics",
+        "block": "sostenibilitat-i-etica-ambiental"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "¿Qué es reutilizar, una de las tres erres de la ecología?",
+      "options": [
+        "Usar un objeto otra vez",
+        "Echarlo al contenedor",
+        "Comprar siempre uno nuevo",
+        "Dejar de usarlo"
+      ],
+      "correct": 0,
+      "explanation": "Reutilizar es dar otro uso a un objeto en lugar de tirarlo; así se produce menos basura.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Reciclaje"
+      ]
     }
   ]
 }

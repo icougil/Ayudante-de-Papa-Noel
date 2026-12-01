@@ -929,6 +929,33 @@
       "references": [
         "https://es.wikipedia.org/wiki/%C3%8Dndice"
       ]
+    },
+    {
+      "id": "language-es-032",
+      "lang": "es",
+      "topics": [
+        "literatura"
+      ],
+      "curriculum": {
+        "area": "llengua-castellana",
+        "block": "educacio-literaria"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "En un poema, ¿cómo se llama la coincidencia de sonidos al final de los versos?",
+      "options": [
+        "Estrofa",
+        "Métrica",
+        "Verso",
+        "Rima"
+      ],
+      "correct": 3,
+      "explanation": "La rima es la coincidencia de sonidos al final de dos o más versos.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Rima"
+      ]
     }
   ]
 }
