@@ -520,10 +520,10 @@
       "maxAge": 12,
       "prompt": "En un trabajo en grupo cometes un error. ¿Qué actitud es más responsable?",
       "options": [
-        "Culpar a otro compañero",
+        "Esperar que nadie lo note",
         "Reconocerlo y corregirlo",
-        "Esconder el error",
-        "Dejar de participar"
+        "Culpar al compañero",
+        "Dejarlo para otro día"
       ],
       "correct": 1,
       "explanation": "Ser responsable es admitir el error y arreglarlo; así aprendes y el grupo avanza.",

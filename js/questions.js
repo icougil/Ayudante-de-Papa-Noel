@@ -4303,7 +4303,7 @@
         "12 cm²",
         "10 cm²",
         "24 cm²",
-        "20 cm²"
+        "48 cm²"
       ],
       "correct": 0,
       "explanation": "El área es base × altura ÷ 2: 6 × 4 ÷ 2 = 12 cm².",
@@ -7712,21 +7712,21 @@
         "area": "llengua-catalana",
         "block": "les-llengues-i-els-seus-parlants"
       },
-      "difficulty": 1,
+      "difficulty": 2,
       "place": "general",
       "minAge": 10,
       "maxAge": 12,
-      "prompt": "En quina vall dels Pirineus es parla l'aranès?",
+      "prompt": "Com es diu la variant del català que es parla a l'Alguer, a Sardenya?",
       "options": [
-        "Vall de Boí",
-        "Vall de Núria",
-        "Val d'Aran",
-        "Vall d'Àger"
+        "L'alguerès",
+        "El valencià",
+        "El balear",
+        "El rossellonès"
       ],
-      "correct": 2,
-      "explanation": "L'aranès és una varietat de l'occità i es parla a la Val d'Aran.",
+      "correct": 0,
+      "explanation": "A l'Alguer, una ciutat de Sardenya, es parla l'alguerès, una variant del català.",
       "references": [
-        "https://ca.wikipedia.org/wiki/Aran%C3%A8s"
+        "https://ca.wikipedia.org/wiki/Alguer%C3%A8s"
       ]
     },
     {
@@ -7752,7 +7752,7 @@
         "La coma"
       ],
       "correct": 1,
-      "explanation": "Les frases de sorpresa o emoció s'escriuen entre signes d'exclamació: «Que bonic!».",
+      "explanation": "En català, el signe d'exclamació es posa només al final de la frase: «Que bonic!».",
       "references": [
         "https://ca.wikipedia.org/wiki/Signe_d%27exclamaci%C3%B3"
       ]
@@ -8278,10 +8278,10 @@
       "maxAge": 12,
       "prompt": "En un trabajo en grupo cometes un error. ¿Qué actitud es más responsable?",
       "options": [
-        "Culpar a otro compañero",
+        "Esperar que nadie lo note",
         "Reconocerlo y corregirlo",
-        "Esconder el error",
-        "Dejar de participar"
+        "Culpar al compañero",
+        "Dejarlo para otro día"
       ],
       "correct": 1,
       "explanation": "Ser responsable es admitir el error y arreglarlo; así aprendes y el grupo avanza.",

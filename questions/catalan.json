@@ -939,21 +939,21 @@
         "area": "llengua-catalana",
         "block": "les-llengues-i-els-seus-parlants"
       },
-      "difficulty": 1,
+      "difficulty": 2,
       "place": "general",
       "minAge": 10,
       "maxAge": 12,
-      "prompt": "En quina vall dels Pirineus es parla l'aranès?",
+      "prompt": "Com es diu la variant del català que es parla a l'Alguer, a Sardenya?",
       "options": [
-        "Vall de Boí",
-        "Vall de Núria",
-        "Val d'Aran",
-        "Vall d'Àger"
+        "L'alguerès",
+        "El valencià",
+        "El balear",
+        "El rossellonès"
       ],
-      "correct": 2,
-      "explanation": "L'aranès és una varietat de l'occità i es parla a la Val d'Aran.",
+      "correct": 0,
+      "explanation": "A l'Alguer, una ciutat de Sardenya, es parla l'alguerès, una variant del català.",
       "references": [
-        "https://ca.wikipedia.org/wiki/Aran%C3%A8s"
+        "https://ca.wikipedia.org/wiki/Alguer%C3%A8s"
       ]
     },
     {
@@ -978,7 +978,7 @@
         "La coma"
       ],
       "correct": 1,
-      "explanation": "Les frases de sorpresa o emoció s'escriuen entre signes d'exclamació: «Que bonic!».",
+      "explanation": "En català, el signe d'exclamació es posa només al final de la frase: «Que bonic!».",
       "references": [
         "https://ca.wikipedia.org/wiki/Signe_d%27exclamaci%C3%B3"
       ]
