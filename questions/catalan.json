@@ -982,6 +982,33 @@
       "references": [
         "https://ca.wikipedia.org/wiki/Signe_d%27exclamaci%C3%B3"
       ]
+    },
+    {
+      "id": "catalan-ca-036",
+      "lang": "ca",
+      "topics": [
+        "comunicacion-oral-catalana"
+      ],
+      "curriculum": {
+        "area": "llengua-catalana",
+        "block": "comunicacio-oral"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Què fa que els companys t'entenguin millor quan parles a classe?",
+      "options": [
+        "Parlar molt de pressa",
+        "Vocalitzar i fer pauses",
+        "Mirar només el terra",
+        "Parlar sempre molt baix"
+      ],
+      "correct": 1,
+      "explanation": "Vocalitzar i fer pauses ajuda que tothom entengui el missatge.",
+      "references": [
+        "https://ca.wikipedia.org/wiki/Orat%C3%B2ria"
+      ]
     }
   ]
 }

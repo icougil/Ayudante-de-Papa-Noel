@@ -956,6 +956,60 @@
       "references": [
         "https://es.wikipedia.org/wiki/Rima"
       ]
+    },
+    {
+      "id": "language-es-033",
+      "lang": "es",
+      "topics": [
+        "comunicacion-oral"
+      ],
+      "curriculum": {
+        "area": "llengua-castellana",
+        "block": "comunicacio-oral"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Al contar una anécdota a la clase, ¿qué ayuda a que te escuchen con interés?",
+      "options": [
+        "Variar el tono de voz",
+        "Hablar sin hacer pausas",
+        "Leer sin levantar la vista",
+        "Susurrar todo el rato"
+      ],
+      "correct": 0,
+      "explanation": "Cambiar el tono y hacer pausas mantiene la atención de quien escucha.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Oratoria"
+      ]
+    },
+    {
+      "id": "language-es-034",
+      "lang": "es",
+      "topics": [
+        "comprension-lectora"
+      ],
+      "curriculum": {
+        "area": "llengua-castellana",
+        "block": "comprensio-lectora"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "«Lucía cerró el paraguas y sonrió al ver salir el sol.» ¿Qué tiempo hacía antes?",
+      "options": [
+        "Hacía viento",
+        "Nevaba",
+        "Hacía calor",
+        "Llovía"
+      ],
+      "correct": 3,
+      "explanation": "Lucía usaba el paraguas y lo cierra al salir el sol: antes llovía.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Comprensi%C3%B3n_de_lectura"
+      ]
     }
   ]
 }
