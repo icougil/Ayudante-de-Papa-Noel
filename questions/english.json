@@ -987,6 +987,33 @@
       "references": [
         "https://dictionary.cambridge.org/dictionary/english/wake-up"
       ]
+    },
+    {
+      "id": "english-en-033",
+      "lang": "en",
+      "topics": [
+        "escritura-ingles"
+      ],
+      "curriculum": {
+        "area": "llengua-estrangera",
+        "block": "expressio-escrita"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "In English, a sentence like «I like snow» ends with a…",
+      "options": [
+        "comma",
+        "full stop",
+        "colon",
+        "hyphen"
+      ],
+      "correct": 1,
+      "explanation": "A «full stop» ({punto final}) closes a sentence; a «comma» ({coma}) separates parts.",
+      "references": [
+        "https://en.wikipedia.org/wiki/Full_stop"
+      ]
     }
   ]
 }

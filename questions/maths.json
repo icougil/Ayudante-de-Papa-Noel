@@ -771,6 +771,33 @@
       "references": [
         "https://es.wikipedia.org/wiki/N%C3%BAmero_cuadrado"
       ]
+    },
+    {
+      "id": "maths-es-022",
+      "lang": "es",
+      "topics": [
+        "medidas"
+      ],
+      "curriculum": {
+        "area": "matematiques",
+        "block": "sentit-de-la-mesura"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Una jarra de chocolate de Papá Noel tiene 2,5 litros. ¿Cuántos mililitros son?",
+      "options": [
+        "250",
+        "25",
+        "2.500",
+        "25.000"
+      ],
+      "correct": 2,
+      "explanation": "1 litro son 1.000 mililitros, y 2,5 × 1.000 = 2.500.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Mililitro"
+      ]
     }
   ]
 }
