@@ -2599,6 +2599,62 @@
       ]
     },
     {
+      "id": "sports-es-035",
+      "lang": "es",
+      "subject": "sports",
+      "topics": [
+        "cuerpo-y-movimiento"
+      ],
+      "curriculum": {
+        "area": "educacio-fisica",
+        "block": "resolucio-de-problemes-motrius"
+      },
+      "difficulty": 1,
+      "place": "a-coruna",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Botas un balón en Riazor mientras caminas. ¿Qué capacidad entrenas?",
+      "options": [
+        "La fuerza",
+        "La flexibilidad",
+        "La coordinación",
+        "La resistencia"
+      ],
+      "correct": 2,
+      "explanation": "Mover manos y pies a la vez, con el balón, entrena la coordinación.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Coordinaci%C3%B3n_motriz"
+      ]
+    },
+    {
+      "id": "sports-es-036",
+      "lang": "es",
+      "subject": "sports",
+      "topics": [
+        "deporte-en-la-naturaleza"
+      ],
+      "curriculum": {
+        "area": "educacio-fisica",
+        "block": "interaccio-amb-l-entorn"
+      },
+      "difficulty": 2,
+      "place": "granada",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Antes de una ruta de senderismo por la Alpujarra granadina, ¿qué haces?",
+      "options": [
+        "Salgo sin decir nada",
+        "Aviso y miro el tiempo",
+        "Ignoro el pronóstico",
+        "Voy sin agua ni mapa"
+      ],
+      "correct": 1,
+      "explanation": "Avisar de la ruta y mirar el tiempo hace más segura una salida a la naturaleza.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Senderismo"
+      ]
+    },
+    {
       "id": "barcelona-2",
       "lang": "es",
       "subject": "culture",
@@ -3583,6 +3639,62 @@
       ]
     },
     {
+      "id": "culture-es-027",
+      "lang": "es",
+      "subject": "culture",
+      "topics": [
+        "cine-y-audiovisual"
+      ],
+      "curriculum": {
+        "area": "educacio-artistica",
+        "block": "audiovisual"
+      },
+      "difficulty": 1,
+      "place": "tenerife",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Grabas varios clips del Teide. ¿Cómo se llama ordenarlos y unirlos en un vídeo?",
+      "options": [
+        "Doblaje",
+        "Banda sonora",
+        "Encuadre",
+        "Montaje"
+      ],
+      "correct": 3,
+      "explanation": "El montaje ordena y une los clips grabados para contar la historia del vídeo.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Montaje_cinematogr%C3%A1fico"
+      ]
+    },
+    {
+      "id": "culture-es-028",
+      "lang": "es",
+      "subject": "culture",
+      "topics": [
+        "musica-y-danza"
+      ],
+      "curriculum": {
+        "area": "educacio-artistica",
+        "block": "arts-esceniques"
+      },
+      "difficulty": 1,
+      "place": "valencia",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "En la danza popular valenciana, ¿qué instrumento de viento suena con el tabal?",
+      "options": [
+        "La dolçaina",
+        "La trompeta",
+        "La flauta dulce",
+        "El saxofón"
+      ],
+      "correct": 0,
+      "explanation": "La dolçaina, un instrumento de viento parecido al oboe, y el tabal, un tambor, acompañan la danza.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Dols%C3%A7aina"
+      ]
+    },
+    {
       "id": "general-1",
       "lang": "es",
       "subject": "maths",
@@ -4340,6 +4452,34 @@
       ]
     },
     {
+      "id": "maths-es-022",
+      "lang": "es",
+      "subject": "maths",
+      "topics": [
+        "medidas"
+      ],
+      "curriculum": {
+        "area": "matematiques",
+        "block": "sentit-de-la-mesura"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Una jarra de chocolate de Papá Noel tiene 2,5 litros. ¿Cuántos mililitros son?",
+      "options": [
+        "250",
+        "25",
+        "2.500",
+        "25.000"
+      ],
+      "correct": 2,
+      "explanation": "1 litro son 1.000 mililitros, y 2,5 × 1.000 = 2.500.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Mililitro"
+      ]
+    },
+    {
       "id": "general-5",
       "lang": "es",
       "subject": "science",
@@ -4841,6 +4981,34 @@
       "explanation": "Los mensajes con premios falsos intentan robar datos: no pulses el enlace y cuéntaselo a un adulto.",
       "references": [
         "https://es.wikipedia.org/wiki/Phishing"
+      ]
+    },
+    {
+      "id": "science-es-014",
+      "lang": "es",
+      "subject": "science",
+      "topics": [
+        "seguridad-digital"
+      ],
+      "curriculum": {
+        "area": "medi",
+        "block": "tecnologia-i-digitalitzacio"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Buscas datos para un trabajo sobre volcanes. ¿Qué fuente es más fiable?",
+      "options": [
+        "Un meme gracioso",
+        "Un vídeo sin autor",
+        "Una enciclopedia",
+        "Un comentario anónimo"
+      ],
+      "correct": 2,
+      "explanation": "Una fuente fiable tiene autor conocido y datos que se pueden comprobar.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Alfabetizaci%C3%B3n_informacional"
       ]
     },
     {
@@ -5794,6 +5962,62 @@
       "explanation": "La rima es la coincidencia de sonidos al final de dos o más versos.",
       "references": [
         "https://es.wikipedia.org/wiki/Rima"
+      ]
+    },
+    {
+      "id": "language-es-033",
+      "lang": "es",
+      "subject": "language",
+      "topics": [
+        "comunicacion-oral"
+      ],
+      "curriculum": {
+        "area": "llengua-castellana",
+        "block": "comunicacio-oral"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Al contar una anécdota a la clase, ¿qué ayuda a que te escuchen con interés?",
+      "options": [
+        "Variar el tono de voz",
+        "Hablar sin hacer pausas",
+        "Leer sin levantar la vista",
+        "Susurrar todo el rato"
+      ],
+      "correct": 0,
+      "explanation": "Cambiar el tono y hacer pausas mantiene la atención de quien escucha.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Oratoria"
+      ]
+    },
+    {
+      "id": "language-es-034",
+      "lang": "es",
+      "subject": "language",
+      "topics": [
+        "comprension-lectora"
+      ],
+      "curriculum": {
+        "area": "llengua-castellana",
+        "block": "comprensio-lectora"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "«Lucía cerró el paraguas y sonrió al ver salir el sol.» ¿Qué tiempo hacía antes?",
+      "options": [
+        "Hacía viento",
+        "Nevaba",
+        "Hacía calor",
+        "Llovía"
+      ],
+      "correct": 3,
+      "explanation": "Lucía usaba el paraguas y lo cierra al salir el sol: antes llovía.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Comprensi%C3%B3n_de_lectura"
       ]
     },
     {
@@ -6778,6 +7002,34 @@
       ]
     },
     {
+      "id": "english-en-033",
+      "lang": "en",
+      "subject": "english",
+      "topics": [
+        "escritura-ingles"
+      ],
+      "curriculum": {
+        "area": "llengua-estrangera",
+        "block": "expressio-escrita"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "In English, a sentence like «I like snow» ends with a…",
+      "options": [
+        "comma",
+        "full stop",
+        "colon",
+        "hyphen"
+      ],
+      "correct": 1,
+      "explanation": "A «full stop» ({punto final}) closes a sentence; a «comma» ({coma}) separates parts.",
+      "references": [
+        "https://en.wikipedia.org/wiki/Full_stop"
+      ]
+    },
+    {
       "id": "catalan-ca-001",
       "lang": "ca",
       "subject": "catalan",
@@ -7755,6 +8007,34 @@
       "explanation": "En català, el signe d'exclamació es posa només al final de la frase: «Que bonic!».",
       "references": [
         "https://ca.wikipedia.org/wiki/Signe_d%27exclamaci%C3%B3"
+      ]
+    },
+    {
+      "id": "catalan-ca-036",
+      "lang": "ca",
+      "subject": "catalan",
+      "topics": [
+        "comunicacion-oral-catalana"
+      ],
+      "curriculum": {
+        "area": "llengua-catalana",
+        "block": "comunicacio-oral"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Què fa que els companys t'entenguin millor quan parles a classe?",
+      "options": [
+        "Parlar molt de pressa",
+        "Vocalitzar i fer pauses",
+        "Mirar només el terra",
+        "Parlar sempre molt baix"
+      ],
+      "correct": 1,
+      "explanation": "Vocalitzar i fer pauses ajuda que tothom entengui el missatge.",
+      "references": [
+        "https://ca.wikipedia.org/wiki/Orat%C3%B2ria"
       ]
     },
     {

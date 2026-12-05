@@ -527,6 +527,33 @@
       "references": [
         "https://es.wikipedia.org/wiki/Phishing"
       ]
+    },
+    {
+      "id": "science-es-014",
+      "lang": "es",
+      "topics": [
+        "seguridad-digital"
+      ],
+      "curriculum": {
+        "area": "medi",
+        "block": "tecnologia-i-digitalitzacio"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Buscas datos para un trabajo sobre volcanes. ¿Qué fuente es más fiable?",
+      "options": [
+        "Un meme gracioso",
+        "Un vídeo sin autor",
+        "Una enciclopedia",
+        "Un comentario anónimo"
+      ],
+      "correct": 2,
+      "explanation": "Una fuente fiable tiene autor conocido y datos que se pueden comprobar.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Alfabetizaci%C3%B3n_informacional"
+      ]
     }
   ]
 }

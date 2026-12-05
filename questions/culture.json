@@ -1002,6 +1002,60 @@
       "references": [
         "https://es.wikipedia.org/wiki/Banda_de_m%C3%BAsica"
       ]
+    },
+    {
+      "id": "culture-es-027",
+      "lang": "es",
+      "topics": [
+        "cine-y-audiovisual"
+      ],
+      "curriculum": {
+        "area": "educacio-artistica",
+        "block": "audiovisual"
+      },
+      "difficulty": 1,
+      "place": "tenerife",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Grabas varios clips del Teide. ¿Cómo se llama ordenarlos y unirlos en un vídeo?",
+      "options": [
+        "Doblaje",
+        "Banda sonora",
+        "Encuadre",
+        "Montaje"
+      ],
+      "correct": 3,
+      "explanation": "El montaje ordena y une los clips grabados para contar la historia del vídeo.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Montaje_cinematogr%C3%A1fico"
+      ]
+    },
+    {
+      "id": "culture-es-028",
+      "lang": "es",
+      "topics": [
+        "musica-y-danza"
+      ],
+      "curriculum": {
+        "area": "educacio-artistica",
+        "block": "arts-esceniques"
+      },
+      "difficulty": 1,
+      "place": "valencia",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "En la danza popular valenciana, ¿qué instrumento de viento suena con el tabal?",
+      "options": [
+        "La dolçaina",
+        "La trompeta",
+        "La flauta dulce",
+        "El saxofón"
+      ],
+      "correct": 0,
+      "explanation": "La dolçaina, un instrumento de viento parecido al oboe, y el tabal, un tambor, acompañan la danza.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Dols%C3%A7aina"
+      ]
     }
   ]
 }
