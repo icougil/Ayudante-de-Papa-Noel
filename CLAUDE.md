@@ -27,6 +27,12 @@
 - `BACKLOG.md` holds only work not started. When an item is done, delete it from there and write
   its line in `CHANGELOG.md`; the design, if there was one, stays in `docs/specs/`.
 
+## Question batches
+
+- A batch is reviewed from its review table, not by playing: the table carries every prompt,
+  option and answer, `npm test` checks the data and the length limits, and the Playwright suite
+  drives the real game. A manual play on a phone is only for a change to a screen or a layout.
+
 ## Pull requests
 
 - Every pull request description has, right after its summary, the Markdown link
