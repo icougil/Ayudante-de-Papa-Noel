@@ -33,6 +33,11 @@
   option and answer, `npm test` checks the data and the length limits, and the Playwright suite
   drives the real game. A manual play on a phone is only for a change to a screen or a layout.
 
+## Worktrees
+
+- A worktree is removed once its pull request is merged: `git worktree remove <directory>`, then
+  `git branch -D <branch>`. No review worktree is kept for later.
+
 ## Pull requests
 
 - Every pull request description has, right after its summary, the Markdown link
