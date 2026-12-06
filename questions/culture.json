@@ -1025,7 +1025,7 @@
         "Montaje"
       ],
       "correct": 3,
-      "explanation": "El montaje ordena y une los clips grabados para contar la historia del vídeo.",
+      "explanation": "El montaje, o edición, ordena y une los clips grabados para contar la historia del vídeo.",
       "references": [
         "https://es.wikipedia.org/wiki/Montaje_cinematogr%C3%A1fico"
       ]
@@ -1040,21 +1040,21 @@
         "area": "educacio-artistica",
         "block": "arts-esceniques"
       },
-      "difficulty": 1,
+      "difficulty": 2,
       "place": "valencia",
       "minAge": 10,
       "maxAge": 12,
-      "prompt": "En la danza popular valenciana, ¿qué instrumento de viento suena con el tabal?",
+      "prompt": "En las danzas valencianas suenan la dolçaina y el tabal, un tambor. ¿Cuál es de viento?",
       "options": [
+        "El tabal",
         "La dolçaina",
-        "La trompeta",
-        "La flauta dulce",
-        "El saxofón"
+        "Los dos",
+        "Ninguno"
       ],
-      "correct": 0,
-      "explanation": "La dolçaina, un instrumento de viento parecido al oboe, y el tabal, un tambor, acompañan la danza.",
+      "correct": 1,
+      "explanation": "El tabal es un tambor, de percusión; la dolçaina es el instrumento de viento.",
       "references": [
-        "https://es.wikipedia.org/wiki/Dols%C3%A7aina"
+        "https://es.wikipedia.org/wiki/Dulzaina"
       ]
     }
   ]

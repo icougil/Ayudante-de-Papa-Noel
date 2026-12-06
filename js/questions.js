@@ -974,6 +974,62 @@
       ]
     },
     {
+      "id": "geography-es-008",
+      "lang": "es",
+      "subject": "geography",
+      "topics": [
+        "comunidades-autonomas"
+      ],
+      "curriculum": {
+        "area": "medi",
+        "block": "societats-i-territoris"
+      },
+      "difficulty": 1,
+      "place": "barcelona",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Cataluña tiene cuatro provincias. ¿Cuál de estas es una de ellas?",
+      "options": [
+        "Huesca",
+        "Teruel",
+        "Girona",
+        "Castellón"
+      ],
+      "correct": 2,
+      "explanation": "Las provincias de Cataluña son Barcelona, Girona, Lleida y Tarragona.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Provincias_de_Catalu%C3%B1a"
+      ]
+    },
+    {
+      "id": "geography-es-009",
+      "lang": "es",
+      "subject": "geography",
+      "topics": [
+        "comunidades-autonomas"
+      ],
+      "curriculum": {
+        "area": "medi",
+        "block": "societats-i-territoris"
+      },
+      "difficulty": 2,
+      "place": "bilbao",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "El País Vasco tiene tres provincias. ¿Cuál de estas lo es?",
+      "options": [
+        "Álava",
+        "Navarra",
+        "Cantabria",
+        "La Rioja"
+      ],
+      "correct": 0,
+      "explanation": "Álava, Gipuzkoa y Bizkaia son las tres provincias del País Vasco.",
+      "references": [
+        "https://es.wikipedia.org/wiki/%C3%81lava"
+      ]
+    },
+    {
       "id": "zaragoza-3",
       "lang": "es",
       "subject": "history",
@@ -2623,35 +2679,7 @@
       "correct": 2,
       "explanation": "Mover manos y pies a la vez, con el balón, entrena la coordinación.",
       "references": [
-        "https://es.wikipedia.org/wiki/Coordinaci%C3%B3n_motriz"
-      ]
-    },
-    {
-      "id": "sports-es-036",
-      "lang": "es",
-      "subject": "sports",
-      "topics": [
-        "deporte-en-la-naturaleza"
-      ],
-      "curriculum": {
-        "area": "educacio-fisica",
-        "block": "interaccio-amb-l-entorn"
-      },
-      "difficulty": 2,
-      "place": "granada",
-      "minAge": 10,
-      "maxAge": 12,
-      "prompt": "Antes de una ruta de senderismo por la Alpujarra granadina, ¿qué haces?",
-      "options": [
-        "Salgo sin decir nada",
-        "Aviso y miro el tiempo",
-        "Ignoro el pronóstico",
-        "Voy sin agua ni mapa"
-      ],
-      "correct": 1,
-      "explanation": "Avisar de la ruta y mirar el tiempo hace más segura una salida a la naturaleza.",
-      "references": [
-        "https://es.wikipedia.org/wiki/Senderismo"
+        "https://es.wikipedia.org/wiki/Coordinaci%C3%B3n_muscular"
       ]
     },
     {
@@ -3661,7 +3689,7 @@
         "Montaje"
       ],
       "correct": 3,
-      "explanation": "El montaje ordena y une los clips grabados para contar la historia del vídeo.",
+      "explanation": "El montaje, o edición, ordena y une los clips grabados para contar la historia del vídeo.",
       "references": [
         "https://es.wikipedia.org/wiki/Montaje_cinematogr%C3%A1fico"
       ]
@@ -3677,21 +3705,21 @@
         "area": "educacio-artistica",
         "block": "arts-esceniques"
       },
-      "difficulty": 1,
+      "difficulty": 2,
       "place": "valencia",
       "minAge": 10,
       "maxAge": 12,
-      "prompt": "En la danza popular valenciana, ¿qué instrumento de viento suena con el tabal?",
+      "prompt": "En las danzas valencianas suenan la dolçaina y el tabal, un tambor. ¿Cuál es de viento?",
       "options": [
+        "El tabal",
         "La dolçaina",
-        "La trompeta",
-        "La flauta dulce",
-        "El saxofón"
+        "Los dos",
+        "Ninguno"
       ],
-      "correct": 0,
-      "explanation": "La dolçaina, un instrumento de viento parecido al oboe, y el tabal, un tambor, acompañan la danza.",
+      "correct": 1,
+      "explanation": "El tabal es un tambor, de percusión; la dolçaina es el instrumento de viento.",
       "references": [
-        "https://es.wikipedia.org/wiki/Dols%C3%A7aina"
+        "https://es.wikipedia.org/wiki/Dulzaina"
       ]
     },
     {
@@ -4984,34 +5012,6 @@
       ]
     },
     {
-      "id": "science-es-014",
-      "lang": "es",
-      "subject": "science",
-      "topics": [
-        "seguridad-digital"
-      ],
-      "curriculum": {
-        "area": "medi",
-        "block": "tecnologia-i-digitalitzacio"
-      },
-      "difficulty": 2,
-      "place": "general",
-      "minAge": 10,
-      "maxAge": 12,
-      "prompt": "Buscas datos para un trabajo sobre volcanes. ¿Qué fuente es más fiable?",
-      "options": [
-        "Un meme gracioso",
-        "Un vídeo sin autor",
-        "Una enciclopedia",
-        "Un comentario anónimo"
-      ],
-      "correct": 2,
-      "explanation": "Una fuente fiable tiene autor conocido y datos que se pueden comprobar.",
-      "references": [
-        "https://es.wikipedia.org/wiki/Alfabetizaci%C3%B3n_informacional"
-      ]
-    },
-    {
       "id": "general-8",
       "lang": "es",
       "subject": "language",
@@ -6017,7 +6017,7 @@
       "correct": 3,
       "explanation": "Lucía usaba el paraguas y lo cierra al salir el sol: antes llovía.",
       "references": [
-        "https://es.wikipedia.org/wiki/Comprensi%C3%B3n_de_lectura"
+        "https://es.wikipedia.org/wiki/Comprensi%C3%B3n_lectora"
       ]
     },
     {
@@ -8024,17 +8024,17 @@
       "place": "general",
       "minAge": 10,
       "maxAge": 12,
-      "prompt": "Què fa que els companys t'entenguin millor quan parles a classe?",
+      "prompt": "Com pots acabar una exposició oral?",
       "options": [
-        "Parlar molt de pressa",
-        "Vocalitzar i fer pauses",
-        "Mirar només el terra",
-        "Parlar sempre molt baix"
+        "Llegint el text sencer",
+        "Resumint la idea principal",
+        "Canviant de tema",
+        "Marxant sense dir res"
       ],
       "correct": 1,
-      "explanation": "Vocalitzar i fer pauses ajuda que tothom entengui el missatge.",
+      "explanation": "Acabar amb un resum ajuda el públic a recordar el que has explicat.",
       "references": [
-        "https://ca.wikipedia.org/wiki/Orat%C3%B2ria"
+        "https://ca.wikipedia.org/wiki/Discurs"
       ]
     },
     {
