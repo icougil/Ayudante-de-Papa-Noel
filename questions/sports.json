@@ -1140,34 +1140,7 @@
       "correct": 2,
       "explanation": "Mover manos y pies a la vez, con el balón, entrena la coordinación.",
       "references": [
-        "https://es.wikipedia.org/wiki/Coordinaci%C3%B3n_motriz"
-      ]
-    },
-    {
-      "id": "sports-es-036",
-      "lang": "es",
-      "topics": [
-        "deporte-en-la-naturaleza"
-      ],
-      "curriculum": {
-        "area": "educacio-fisica",
-        "block": "interaccio-amb-l-entorn"
-      },
-      "difficulty": 2,
-      "place": "granada",
-      "minAge": 10,
-      "maxAge": 12,
-      "prompt": "Antes de una ruta de senderismo por la Alpujarra granadina, ¿qué haces?",
-      "options": [
-        "Salgo sin decir nada",
-        "Aviso y miro el tiempo",
-        "Ignoro el pronóstico",
-        "Voy sin agua ni mapa"
-      ],
-      "correct": 1,
-      "explanation": "Avisar de la ruta y mirar el tiempo hace más segura una salida a la naturaleza.",
-      "references": [
-        "https://es.wikipedia.org/wiki/Senderismo"
+        "https://es.wikipedia.org/wiki/Coordinaci%C3%B3n_muscular"
       ]
     }
   ]

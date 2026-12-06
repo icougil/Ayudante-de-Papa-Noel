@@ -511,6 +511,60 @@
       "references": [
         "https://es.wikipedia.org/wiki/Parque_nacional_del_Teide"
       ]
+    },
+    {
+      "id": "geography-es-008",
+      "lang": "es",
+      "topics": [
+        "comunidades-autonomas"
+      ],
+      "curriculum": {
+        "area": "medi",
+        "block": "societats-i-territoris"
+      },
+      "difficulty": 1,
+      "place": "barcelona",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Cataluña tiene cuatro provincias. ¿Cuál de estas es una de ellas?",
+      "options": [
+        "Huesca",
+        "Teruel",
+        "Girona",
+        "Castellón"
+      ],
+      "correct": 2,
+      "explanation": "Las provincias de Cataluña son Barcelona, Girona, Lleida y Tarragona.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Provincias_de_Catalu%C3%B1a"
+      ]
+    },
+    {
+      "id": "geography-es-009",
+      "lang": "es",
+      "topics": [
+        "comunidades-autonomas"
+      ],
+      "curriculum": {
+        "area": "medi",
+        "block": "societats-i-territoris"
+      },
+      "difficulty": 2,
+      "place": "bilbao",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "El País Vasco tiene tres provincias. ¿Cuál de estas lo es?",
+      "options": [
+        "Álava",
+        "Navarra",
+        "Cantabria",
+        "La Rioja"
+      ],
+      "correct": 0,
+      "explanation": "Álava, Gipuzkoa y Bizkaia son las tres provincias del País Vasco.",
+      "references": [
+        "https://es.wikipedia.org/wiki/%C3%81lava"
+      ]
     }
   ]
 }

@@ -997,17 +997,17 @@
       "place": "general",
       "minAge": 10,
       "maxAge": 12,
-      "prompt": "Què fa que els companys t'entenguin millor quan parles a classe?",
+      "prompt": "Com pots acabar una exposició oral?",
       "options": [
-        "Parlar molt de pressa",
-        "Vocalitzar i fer pauses",
-        "Mirar només el terra",
-        "Parlar sempre molt baix"
+        "Llegint el text sencer",
+        "Resumint la idea principal",
+        "Canviant de tema",
+        "Marxant sense dir res"
       ],
       "correct": 1,
-      "explanation": "Vocalitzar i fer pauses ajuda que tothom entengui el missatge.",
+      "explanation": "Acabar amb un resum ajuda el públic a recordar el que has explicat.",
       "references": [
-        "https://ca.wikipedia.org/wiki/Orat%C3%B2ria"
+        "https://ca.wikipedia.org/wiki/Discurs"
       ]
     }
   ]
