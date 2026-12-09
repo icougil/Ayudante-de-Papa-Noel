@@ -1024,17 +1024,17 @@
       "place": "general",
       "minAge": 10,
       "maxAge": 12,
-      "prompt": "Trobes una paraula que no coneixes mentre llegeixes. Què pots fer primer?",
+      "prompt": "Què vol dir que una frase té doble sentit?",
       "options": [
-        "Saltar-te tot el paràgraf",
-        "Deixar de llegir el text",
-        "Deduir-la pel context",
-        "Canviar de llibre"
+        "Que està mal escrita",
+        "Que és d'una altra llengua",
+        "Que només té una paraula",
+        "Que té dos significats"
       ],
-      "correct": 2,
-      "explanation": "Les frases del voltant donen pistes: pel context sovint pots deduir què vol dir una paraula.",
+      "correct": 3,
+      "explanation": "El doble sentit fa que una frase es pugui entendre de dues maneres; sovint s'usa per fer broma.",
       "references": [
-        "https://ca.wikipedia.org/wiki/Comprensi%C3%B3_lectora"
+        "https://ca.wikipedia.org/wiki/Doble_sentit"
       ]
     },
     {
