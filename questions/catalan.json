@@ -1009,6 +1009,87 @@
       "references": [
         "https://ca.wikipedia.org/wiki/Discurs"
       ]
+    },
+    {
+      "id": "catalan-ca-037",
+      "lang": "ca",
+      "topics": [
+        "comprension-lectora-catalana"
+      ],
+      "curriculum": {
+        "area": "llengua-catalana",
+        "block": "comprensio-lectora"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Trobes una paraula que no coneixes mentre llegeixes. Què pots fer primer?",
+      "options": [
+        "Saltar-te tot el paràgraf",
+        "Deixar de llegir el text",
+        "Deduir-la pel context",
+        "Canviar de llibre"
+      ],
+      "correct": 2,
+      "explanation": "Les frases del voltant donen pistes: pel context sovint pots deduir què vol dir una paraula.",
+      "references": [
+        "https://ca.wikipedia.org/wiki/Comprensi%C3%B3_lectora"
+      ]
+    },
+    {
+      "id": "catalan-ca-038",
+      "lang": "ca",
+      "topics": [
+        "alfabetizacion-informacional-catalana"
+      ],
+      "curriculum": {
+        "area": "llengua-catalana",
+        "block": "alfabetitzacio-informacional"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Per què no has de copiar i enganxar un text d'internet al teu treball?",
+      "options": [
+        "Perquè és plagi",
+        "Perquè no es pot imprimir",
+        "Perquè sempre és fals",
+        "Perquè costa diners"
+      ],
+      "correct": 0,
+      "explanation": "Copiar sense dir qui n'és l'autor és plagi: escriu-ho amb les teves paraules i cita la font.",
+      "references": [
+        "https://ca.wikipedia.org/wiki/Plagi"
+      ]
+    },
+    {
+      "id": "catalan-ca-039",
+      "lang": "ca",
+      "topics": [
+        "literatura-catalana"
+      ],
+      "curriculum": {
+        "area": "llengua-catalana",
+        "block": "educacio-literaria"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Com es diu un conte popular que es transmet de boca en boca?",
+      "options": [
+        "Una notícia",
+        "Una recepta",
+        "Una instància",
+        "Una rondalla"
+      ],
+      "correct": 3,
+      "explanation": "Les rondalles són contes populars que durant segles s'han explicat de viva veu abans d'escriure's.",
+      "references": [
+        "https://ca.wikipedia.org/wiki/Rondalla"
+      ]
     }
   ]
 }

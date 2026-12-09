@@ -1010,6 +1010,87 @@
       "references": [
         "https://es.wikipedia.org/wiki/Comprensi%C3%B3n_lectora"
       ]
+    },
+    {
+      "id": "language-es-035",
+      "lang": "es",
+      "topics": [
+        "diversidad-linguistica"
+      ],
+      "curriculum": {
+        "area": "llengua-castellana",
+        "block": "les-llengues-i-els-seus-parlants"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "¿Qué lengua es cooficial en las Islas Baleares junto al castellano?",
+      "options": [
+        "Euskera",
+        "Catalán",
+        "Gallego",
+        "Aranés"
+      ],
+      "correct": 1,
+      "explanation": "En Baleares se habla catalán, con sus variedades propias: mallorquín, menorquín, ibicenco y formenterés.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Idioma_catal%C3%A1n"
+      ]
+    },
+    {
+      "id": "language-es-036",
+      "lang": "es",
+      "topics": [
+        "expresion-escrita"
+      ],
+      "curriculum": {
+        "area": "llengua-castellana",
+        "block": "expressio-escrita"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "En un texto, «primero», «luego» y «por último» sirven para…",
+      "options": [
+        "Ordenar las ideas",
+        "Hacer una pregunta",
+        "Dar una opinión",
+        "Contar un chiste"
+      ],
+      "correct": 0,
+      "explanation": "Son conectores: unen las partes del texto y marcan el orden en que se explican las ideas.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Marcador_del_discurso"
+      ]
+    },
+    {
+      "id": "language-es-037",
+      "lang": "es",
+      "topics": [
+        "alfabetizacion-informacional"
+      ],
+      "curriculum": {
+        "area": "llengua-castellana",
+        "block": "alfabetitzacio-informacional"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Un titular suena exagerado. ¿Qué haces antes de compartir la noticia?",
+      "options": [
+        "Compartirla enseguida",
+        "Fiarme solo del titular",
+        "Contárselo a todos",
+        "Leer la noticia completa"
+      ],
+      "correct": 3,
+      "explanation": "Los titulares buscan llamar la atención. Para saber si algo es cierto, lee el texto entero y mira la fuente.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Desinformaci%C3%B3n"
+      ]
     }
   ]
 }

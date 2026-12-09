@@ -1014,6 +1014,87 @@
       "references": [
         "https://en.wikipedia.org/wiki/Full_stop"
       ]
+    },
+    {
+      "id": "english-en-034",
+      "lang": "en",
+      "topics": [
+        "idiomas-ingles"
+      ],
+      "curriculum": {
+        "area": "llengua-estrangera",
+        "block": "les-llengues-i-els-seus-parlants"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Which of these countries mainly speaks Spanish?",
+      "options": [
+        "Brazil",
+        "Italy",
+        "Mexico",
+        "Portugal"
+      ],
+      "correct": 2,
+      "explanation": "People in «Mexico» ({México}) mainly speak «Spanish» ({español}); in Brazil they speak Portuguese.",
+      "references": [
+        "https://en.wikipedia.org/wiki/Spanish_language"
+      ]
+    },
+    {
+      "id": "english-en-035",
+      "lang": "en",
+      "topics": [
+        "alfabetizacion-informacional-ingles"
+      ],
+      "curriculum": {
+        "area": "llengua-estrangera",
+        "block": "alfabetitzacio-informacional"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Who is the «author» of a book?",
+      "options": [
+        "The one who sells it",
+        "The one who wrote it",
+        "The one who reads it",
+        "The one who prints it"
+      ],
+      "correct": 1,
+      "explanation": "The «author» ({autor}) is the person who wrote it. Knowing who wrote a text helps you trust it.",
+      "references": [
+        "https://en.wikipedia.org/wiki/Author"
+      ]
+    },
+    {
+      "id": "english-en-036",
+      "lang": "en",
+      "topics": [
+        "literatura-ingles"
+      ],
+      "curriculum": {
+        "area": "llengua-estrangera",
+        "block": "educacio-literaria"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Which of these is a fairy tale?",
+      "options": [
+        "Cinderella",
+        "The weather report",
+        "A shopping list",
+        "A school timetable"
+      ],
+      "correct": 0,
+      "explanation": "«Cinderella» ({Cenicienta}) is a «fairy tale» ({cuento de hadas}): a magical story with a happy ending.",
+      "references": [
+        "https://en.wikipedia.org/wiki/Cinderella"
+      ]
     }
   ]
 }
