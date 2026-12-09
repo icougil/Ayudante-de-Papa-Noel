@@ -59,6 +59,10 @@
     {
       "id": "atletismo",
       "name": "Atletismo"
+    },
+    {
+      "id": "ciclismo",
+      "name": "Ciclismo"
     }
   ],
   "questions": [
@@ -1141,6 +1145,33 @@
       "explanation": "Mover manos y pies a la vez, con el balón, entrena la coordinación.",
       "references": [
         "https://es.wikipedia.org/wiki/Coordinaci%C3%B3n_muscular"
+      ]
+    },
+    {
+      "id": "sports-es-036",
+      "lang": "es",
+      "topics": [
+        "ciclismo"
+      ],
+      "curriculum": {
+        "area": "educacio-fisica",
+        "block": "interaccio-amb-l-entorn"
+      },
+      "difficulty": 1,
+      "place": "valencia",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Vas en bici por el Jardín del Turia, en Valencia. ¿Qué te pones siempre?",
+      "options": [
+        "Unas gafas de sol",
+        "Una gorra de lana",
+        "El casco",
+        "Unos guantes de lana"
+      ],
+      "correct": 2,
+      "explanation": "El casco protege la cabeza en una caída. En el Jardín del Turia, además, hay que respetar a los peatones.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Jard%C3%ADn_del_Turia"
       ]
     }
   ]

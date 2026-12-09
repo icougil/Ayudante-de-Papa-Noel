@@ -143,6 +143,11 @@
       "name": "Atletismo"
     },
     {
+      "id": "ciclismo",
+      "subject": "sports",
+      "name": "Ciclismo"
+    },
+    {
       "id": "arte-y-arquitectura",
       "subject": "culture",
       "name": "Arte y arquitectura"
@@ -2680,6 +2685,34 @@
       "explanation": "Mover manos y pies a la vez, con el balón, entrena la coordinación.",
       "references": [
         "https://es.wikipedia.org/wiki/Coordinaci%C3%B3n_muscular"
+      ]
+    },
+    {
+      "id": "sports-es-036",
+      "lang": "es",
+      "subject": "sports",
+      "topics": [
+        "ciclismo"
+      ],
+      "curriculum": {
+        "area": "educacio-fisica",
+        "block": "interaccio-amb-l-entorn"
+      },
+      "difficulty": 1,
+      "place": "valencia",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Vas en bici por el Jardín del Turia, en Valencia. ¿Qué te pones siempre?",
+      "options": [
+        "Unas gafas de sol",
+        "Una gorra de lana",
+        "El casco",
+        "Unos guantes de lana"
+      ],
+      "correct": 2,
+      "explanation": "El casco protege la cabeza en una caída. En el Jardín del Turia, además, hay que respetar a los peatones.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Jard%C3%ADn_del_Turia"
       ]
     },
     {
@@ -6021,6 +6054,90 @@
       ]
     },
     {
+      "id": "language-es-035",
+      "lang": "es",
+      "subject": "language",
+      "topics": [
+        "diversidad-linguistica"
+      ],
+      "curriculum": {
+        "area": "llengua-castellana",
+        "block": "les-llengues-i-els-seus-parlants"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "¿Qué lengua es cooficial en las Islas Baleares junto al castellano?",
+      "options": [
+        "Euskera",
+        "Catalán",
+        "Gallego",
+        "Aranés"
+      ],
+      "correct": 1,
+      "explanation": "En Baleares se habla catalán, con sus variedades propias: mallorquín, menorquín, ibicenco y formenterés.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Idioma_catal%C3%A1n"
+      ]
+    },
+    {
+      "id": "language-es-036",
+      "lang": "es",
+      "subject": "language",
+      "topics": [
+        "expresion-escrita"
+      ],
+      "curriculum": {
+        "area": "llengua-castellana",
+        "block": "expressio-escrita"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "En un texto, «primero», «luego» y «por último» sirven para…",
+      "options": [
+        "Ordenar las ideas",
+        "Hacer una pregunta",
+        "Dar una opinión",
+        "Contar un chiste"
+      ],
+      "correct": 0,
+      "explanation": "Son conectores: unen las partes del texto y marcan el orden en que se explican las ideas.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Marcador_del_discurso"
+      ]
+    },
+    {
+      "id": "language-es-037",
+      "lang": "es",
+      "subject": "language",
+      "topics": [
+        "alfabetizacion-informacional"
+      ],
+      "curriculum": {
+        "area": "llengua-castellana",
+        "block": "alfabetitzacio-informacional"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Un titular suena exagerado. ¿Qué haces antes de compartir la noticia?",
+      "options": [
+        "Compartirla enseguida",
+        "Fiarme solo del titular",
+        "Contárselo a todos",
+        "Leer la noticia completa"
+      ],
+      "correct": 3,
+      "explanation": "Los titulares buscan llamar la atención. Para saber si algo es cierto, lee el texto entero y mira la fuente.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Desinformaci%C3%B3n"
+      ]
+    },
+    {
       "id": "general-10",
       "lang": "en",
       "subject": "english",
@@ -7030,6 +7147,90 @@
       ]
     },
     {
+      "id": "english-en-034",
+      "lang": "en",
+      "subject": "english",
+      "topics": [
+        "idiomas-ingles"
+      ],
+      "curriculum": {
+        "area": "llengua-estrangera",
+        "block": "les-llengues-i-els-seus-parlants"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Which of these countries mainly speaks Spanish?",
+      "options": [
+        "Brazil",
+        "Italy",
+        "Mexico",
+        "Portugal"
+      ],
+      "correct": 2,
+      "explanation": "People in «Mexico» ({México}) mainly speak «Spanish» ({español}); in Brazil they speak Portuguese.",
+      "references": [
+        "https://en.wikipedia.org/wiki/Spanish_language"
+      ]
+    },
+    {
+      "id": "english-en-035",
+      "lang": "en",
+      "subject": "english",
+      "topics": [
+        "alfabetizacion-informacional-ingles"
+      ],
+      "curriculum": {
+        "area": "llengua-estrangera",
+        "block": "alfabetitzacio-informacional"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Who is the «author» of a book?",
+      "options": [
+        "The one who sells it",
+        "The one who wrote it",
+        "The one who reads it",
+        "The one who prints it"
+      ],
+      "correct": 1,
+      "explanation": "The «author» ({autor}) is the person who wrote it. Knowing who wrote a text helps you trust it.",
+      "references": [
+        "https://en.wikipedia.org/wiki/Author"
+      ]
+    },
+    {
+      "id": "english-en-036",
+      "lang": "en",
+      "subject": "english",
+      "topics": [
+        "literatura-ingles"
+      ],
+      "curriculum": {
+        "area": "llengua-estrangera",
+        "block": "educacio-literaria"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Which of these is a fairy tale?",
+      "options": [
+        "Cinderella",
+        "The weather report",
+        "A shopping list",
+        "A school timetable"
+      ],
+      "correct": 0,
+      "explanation": "«Cinderella» ({Cenicienta}) is a «fairy tale» ({cuento de hadas}): a magical story with a happy ending.",
+      "references": [
+        "https://en.wikipedia.org/wiki/Cinderella"
+      ]
+    },
+    {
       "id": "catalan-ca-001",
       "lang": "ca",
       "subject": "catalan",
@@ -8035,6 +8236,90 @@
       "explanation": "Acabar amb un resum ajuda el públic a recordar el que has explicat.",
       "references": [
         "https://ca.wikipedia.org/wiki/Discurs"
+      ]
+    },
+    {
+      "id": "catalan-ca-037",
+      "lang": "ca",
+      "subject": "catalan",
+      "topics": [
+        "comprension-lectora-catalana"
+      ],
+      "curriculum": {
+        "area": "llengua-catalana",
+        "block": "comprensio-lectora"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Trobes una paraula que no coneixes mentre llegeixes. Què pots fer primer?",
+      "options": [
+        "Saltar-te tot el paràgraf",
+        "Deixar de llegir el text",
+        "Deduir-la pel context",
+        "Canviar de llibre"
+      ],
+      "correct": 2,
+      "explanation": "Les frases del voltant donen pistes: pel context sovint pots deduir què vol dir una paraula.",
+      "references": [
+        "https://ca.wikipedia.org/wiki/Comprensi%C3%B3_lectora"
+      ]
+    },
+    {
+      "id": "catalan-ca-038",
+      "lang": "ca",
+      "subject": "catalan",
+      "topics": [
+        "alfabetizacion-informacional-catalana"
+      ],
+      "curriculum": {
+        "area": "llengua-catalana",
+        "block": "alfabetitzacio-informacional"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Per què no has de copiar i enganxar un text d'internet al teu treball?",
+      "options": [
+        "Perquè és plagi",
+        "Perquè no es pot imprimir",
+        "Perquè sempre és fals",
+        "Perquè costa diners"
+      ],
+      "correct": 0,
+      "explanation": "Copiar sense dir qui n'és l'autor és plagi: escriu-ho amb les teves paraules i cita la font.",
+      "references": [
+        "https://ca.wikipedia.org/wiki/Plagi"
+      ]
+    },
+    {
+      "id": "catalan-ca-039",
+      "lang": "ca",
+      "subject": "catalan",
+      "topics": [
+        "literatura-catalana"
+      ],
+      "curriculum": {
+        "area": "llengua-catalana",
+        "block": "educacio-literaria"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Com es diu un conte popular que es transmet de boca en boca?",
+      "options": [
+        "Una notícia",
+        "Una recepta",
+        "Una instància",
+        "Una rondalla"
+      ],
+      "correct": 3,
+      "explanation": "Les rondalles són contes populars que durant segles s'han explicat de viva veu abans d'escriure's.",
+      "references": [
+        "https://ca.wikipedia.org/wiki/Rondalla"
       ]
     },
     {
