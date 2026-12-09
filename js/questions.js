@@ -143,11 +143,6 @@
       "name": "Atletismo"
     },
     {
-      "id": "ciclismo",
-      "subject": "sports",
-      "name": "Ciclismo"
-    },
-    {
       "id": "arte-y-arquitectura",
       "subject": "culture",
       "name": "Arte y arquitectura"
@@ -2692,7 +2687,7 @@
       "lang": "es",
       "subject": "sports",
       "topics": [
-        "ciclismo"
+        "deporte-en-la-naturaleza"
       ],
       "curriculum": {
         "area": "educacio-fisica",
@@ -2702,17 +2697,17 @@
       "place": "valencia",
       "minAge": 10,
       "maxAge": 12,
-      "prompt": "Vas en bici por el Jardín del Turia, en Valencia. ¿Qué te pones siempre?",
+      "prompt": "Vas de ruta por la Sierra Calderona. Antes de salir, ¿qué miras?",
       "options": [
-        "Unas gafas de sol",
-        "Una gorra de lana",
-        "El casco",
-        "Unos guantes de lana"
+        "El precio de las botas",
+        "La previsión del tiempo",
+        "El color de la camiseta",
+        "La marca de la mochila"
       ],
-      "correct": 2,
-      "explanation": "El casco protege la cabeza en una caída. En el Jardín del Turia, además, hay que respetar a los peatones.",
+      "correct": 1,
+      "explanation": "La previsión avisa de lluvia, frío o calor: con ella eliges la ropa y la hora de la ruta.",
       "references": [
-        "https://es.wikipedia.org/wiki/Jard%C3%ADn_del_Turia"
+        "https://es.wikipedia.org/wiki/Pron%C3%B3stico_del_tiempo"
       ]
     },
     {
@@ -6068,17 +6063,17 @@
       "place": "general",
       "minAge": 10,
       "maxAge": 12,
-      "prompt": "¿Qué lengua es cooficial en las Islas Baleares junto al castellano?",
+      "prompt": "¿Cuál es la lengua con más hablantes nativos del mundo?",
       "options": [
-        "Euskera",
-        "Catalán",
-        "Gallego",
-        "Aranés"
+        "El inglés",
+        "El español",
+        "El chino mandarín",
+        "El hindi"
       ],
-      "correct": 1,
-      "explanation": "En Baleares se habla catalán, con sus variedades propias: mallorquín, menorquín, ibicenco y formenterés.",
+      "correct": 2,
+      "explanation": "El chino mandarín tiene unos 929 millones de hablantes nativos; el español, unos 475.",
       "references": [
-        "https://es.wikipedia.org/wiki/Idioma_catal%C3%A1n"
+        "https://es.wikipedia.org/wiki/Anexo:Idiomas_por_n%C3%BAmero_de_hablantes_nativos"
       ]
     },
     {
@@ -8253,17 +8248,17 @@
       "place": "general",
       "minAge": 10,
       "maxAge": 12,
-      "prompt": "Trobes una paraula que no coneixes mentre llegeixes. Què pots fer primer?",
+      "prompt": "Què vol dir que una frase té doble sentit?",
       "options": [
-        "Saltar-te tot el paràgraf",
-        "Deixar de llegir el text",
-        "Deduir-la pel context",
-        "Canviar de llibre"
+        "Que està mal escrita",
+        "Que és d'una altra llengua",
+        "Que només té una paraula",
+        "Que té dos significats"
       ],
-      "correct": 2,
-      "explanation": "Les frases del voltant donen pistes: pel context sovint pots deduir què vol dir una paraula.",
+      "correct": 3,
+      "explanation": "El doble sentit fa que una frase es pugui entendre de dues maneres; sovint s'usa per fer broma.",
       "references": [
-        "https://ca.wikipedia.org/wiki/Comprensi%C3%B3_lectora"
+        "https://ca.wikipedia.org/wiki/Doble_sentit"
       ]
     },
     {

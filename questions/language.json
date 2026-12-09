@@ -1025,17 +1025,17 @@
       "place": "general",
       "minAge": 10,
       "maxAge": 12,
-      "prompt": "¿Qué lengua es cooficial en las Islas Baleares junto al castellano?",
+      "prompt": "¿Cuál es la lengua con más hablantes nativos del mundo?",
       "options": [
-        "Euskera",
-        "Catalán",
-        "Gallego",
-        "Aranés"
+        "El inglés",
+        "El español",
+        "El chino mandarín",
+        "El hindi"
       ],
-      "correct": 1,
-      "explanation": "En Baleares se habla catalán, con sus variedades propias: mallorquín, menorquín, ibicenco y formenterés.",
+      "correct": 2,
+      "explanation": "El chino mandarín tiene unos 929 millones de hablantes nativos; el español, unos 475.",
       "references": [
-        "https://es.wikipedia.org/wiki/Idioma_catal%C3%A1n"
+        "https://es.wikipedia.org/wiki/Anexo:Idiomas_por_n%C3%BAmero_de_hablantes_nativos"
       ]
     },
     {

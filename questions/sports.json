@@ -59,10 +59,6 @@
     {
       "id": "atletismo",
       "name": "Atletismo"
-    },
-    {
-      "id": "ciclismo",
-      "name": "Ciclismo"
     }
   ],
   "questions": [
@@ -1151,7 +1147,7 @@
       "id": "sports-es-036",
       "lang": "es",
       "topics": [
-        "ciclismo"
+        "deporte-en-la-naturaleza"
       ],
       "curriculum": {
         "area": "educacio-fisica",
@@ -1161,17 +1157,17 @@
       "place": "valencia",
       "minAge": 10,
       "maxAge": 12,
-      "prompt": "Vas en bici por el Jardín del Turia, en Valencia. ¿Qué te pones siempre?",
+      "prompt": "Vas de ruta por la Sierra Calderona. Antes de salir, ¿qué miras?",
       "options": [
-        "Unas gafas de sol",
-        "Una gorra de lana",
-        "El casco",
-        "Unos guantes de lana"
+        "El precio de las botas",
+        "La previsión del tiempo",
+        "El color de la camiseta",
+        "La marca de la mochila"
       ],
-      "correct": 2,
-      "explanation": "El casco protege la cabeza en una caída. En el Jardín del Turia, además, hay que respetar a los peatones.",
+      "correct": 1,
+      "explanation": "La previsión avisa de lluvia, frío o calor: con ella eliges la ropa y la hora de la ruta.",
       "references": [
-        "https://es.wikipedia.org/wiki/Jard%C3%ADn_del_Turia"
+        "https://es.wikipedia.org/wiki/Pron%C3%B3stico_del_tiempo"
       ]
     }
   ]
