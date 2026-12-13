@@ -1169,6 +1169,33 @@
       "references": [
         "https://es.wikipedia.org/wiki/Pron%C3%B3stico_del_tiempo"
       ]
+    },
+    {
+      "id": "sports-es-037",
+      "lang": "es",
+      "topics": [
+        "salud-y-ejercicio"
+      ],
+      "curriculum": {
+        "area": "educacio-fisica",
+        "block": "vida-activa-i-saludable"
+      },
+      "difficulty": 1,
+      "place": "tenerife",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Sales del agua en la playa de Las Teresitas. ¿Qué haces con la crema solar?",
+      "options": [
+        "Nada, ya está puesta",
+        "Echarte más tras secarte",
+        "Quitártela con arena",
+        "Solo la del primer día"
+      ],
+      "correct": 1,
+      "explanation": "El agua y la toalla quitan la crema: hay que volver a ponerla tras bañarse para evitar quemaduras.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Protector_solar"
+      ]
     }
   ]
 }

@@ -23,6 +23,10 @@
     {
       "id": "mapas-y-escalas",
       "name": "Mapas y escalas"
+    },
+    {
+      "id": "clima-y-cambio-climatico",
+      "name": "Clima y cambio climático"
     }
   ],
   "questions": [
@@ -564,6 +568,33 @@
       "explanation": "Álava, Gipuzkoa y Bizkaia son las tres provincias del País Vasco.",
       "references": [
         "https://es.wikipedia.org/wiki/%C3%81lava"
+      ]
+    },
+    {
+      "id": "geography-es-010",
+      "lang": "es",
+      "topics": [
+        "clima-y-cambio-climatico"
+      ],
+      "curriculum": {
+        "area": "medi",
+        "block": "consciencia-ecosocial"
+      },
+      "difficulty": 2,
+      "place": "granada",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "En Sierra Nevada cae menos nieve cada año. ¿Qué lo explica en parte?",
+      "options": [
+        "Que hace más calor",
+        "Que hay más árboles",
+        "Que sube el mar",
+        "Que llueve de noche"
+      ],
+      "correct": 0,
+      "explanation": "El calentamiento global hace que las temperaturas suban y que la nieve de las montañas dure menos.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Cambio_clim%C3%A1tico"
       ]
     }
   ]
