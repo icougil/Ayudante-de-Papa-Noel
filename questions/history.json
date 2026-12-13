@@ -542,6 +542,33 @@
       "references": [
         "https://es.wikipedia.org/wiki/Guerra_de_Granada"
       ]
+    },
+    {
+      "id": "history-es-020",
+      "lang": "es",
+      "topics": [
+        "guerras-y-batallas"
+      ],
+      "curriculum": {
+        "area": "medi",
+        "block": "societats-i-territoris"
+      },
+      "difficulty": 2,
+      "place": "a-coruna",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "En 1589 María Pita defendió A Coruña. ¿Contra qué país?",
+      "options": [
+        "Francia",
+        "Portugal",
+        "Inglaterra",
+        "Países Bajos"
+      ],
+      "correct": 2,
+      "explanation": "Una flota inglesa atacó A Coruña; María Pita animó a los coruñeses a resistir y hoy una plaza lleva su nombre.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Mar%C3%ADa_Pita"
+      ]
     }
   ]
 }

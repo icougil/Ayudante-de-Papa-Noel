@@ -33,6 +33,11 @@
       "name": "Mapas y escalas"
     },
     {
+      "id": "clima-y-cambio-climatico",
+      "subject": "geography",
+      "name": "Clima y cambio climático"
+    },
+    {
       "id": "hispania-romana",
       "subject": "history",
       "name": "Hispania romana"
@@ -1030,6 +1035,34 @@
       ]
     },
     {
+      "id": "geography-es-010",
+      "lang": "es",
+      "subject": "geography",
+      "topics": [
+        "clima-y-cambio-climatico"
+      ],
+      "curriculum": {
+        "area": "medi",
+        "block": "consciencia-ecosocial"
+      },
+      "difficulty": 2,
+      "place": "granada",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "En Sierra Nevada cae menos nieve cada año. ¿Qué lo explica en parte?",
+      "options": [
+        "Que hace más calor",
+        "Que hay más árboles",
+        "Que sube el mar",
+        "Que llueve de noche"
+      ],
+      "correct": 0,
+      "explanation": "El calentamiento global hace que las temperaturas suban y que la nieve de las montañas dure menos.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Cambio_clim%C3%A1tico"
+      ]
+    },
+    {
       "id": "zaragoza-3",
       "lang": "es",
       "subject": "history",
@@ -1559,6 +1592,34 @@
       "explanation": "Isabel y Fernando, los Reyes Católicos, tomaron Granada en 1492 y acabó el dominio musulmán en la península.",
       "references": [
         "https://es.wikipedia.org/wiki/Guerra_de_Granada"
+      ]
+    },
+    {
+      "id": "history-es-020",
+      "lang": "es",
+      "subject": "history",
+      "topics": [
+        "guerras-y-batallas"
+      ],
+      "curriculum": {
+        "area": "medi",
+        "block": "societats-i-territoris"
+      },
+      "difficulty": 2,
+      "place": "a-coruna",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "En 1589 María Pita defendió A Coruña. ¿Contra qué país?",
+      "options": [
+        "Francia",
+        "Portugal",
+        "Inglaterra",
+        "Países Bajos"
+      ],
+      "correct": 2,
+      "explanation": "Una flota inglesa atacó A Coruña; María Pita animó a los coruñeses a resistir y hoy una plaza lleva su nombre.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Mar%C3%ADa_Pita"
       ]
     },
     {
@@ -2708,6 +2769,34 @@
       "explanation": "La previsión avisa de lluvia, frío o calor: con ella eliges la ropa y la hora de la ruta.",
       "references": [
         "https://es.wikipedia.org/wiki/Pron%C3%B3stico_del_tiempo"
+      ]
+    },
+    {
+      "id": "sports-es-037",
+      "lang": "es",
+      "subject": "sports",
+      "topics": [
+        "salud-y-ejercicio"
+      ],
+      "curriculum": {
+        "area": "educacio-fisica",
+        "block": "vida-activa-i-saludable"
+      },
+      "difficulty": 1,
+      "place": "tenerife",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Sales del agua en la playa de Las Teresitas. ¿Qué haces con la crema solar?",
+      "options": [
+        "Nada, ya está puesta",
+        "Echarte más tras secarte",
+        "Quitártela con arena",
+        "Solo la del primer día"
+      ],
+      "correct": 1,
+      "explanation": "El agua y la toalla quitan la crema: hay que volver a ponerla tras bañarse para evitar quemaduras.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Protector_solar"
       ]
     },
     {
@@ -4536,6 +4625,90 @@
       ]
     },
     {
+      "id": "maths-es-023",
+      "lang": "es",
+      "subject": "maths",
+      "topics": [
+        "porcentajes-y-decimales"
+      ],
+      "curriculum": {
+        "area": "matematiques",
+        "block": "sentit-numeric"
+      },
+      "difficulty": 3,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Una bici cuesta 60 € y tiene un 10 % de descuento. ¿Cuánto pagas?",
+      "options": [
+        "6 €",
+        "50 €",
+        "66 €",
+        "54 €"
+      ],
+      "correct": 3,
+      "explanation": "El 10 % de 60 € son 6 €, así que con el descuento pagas 60 − 6 = 54 €.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Descuento"
+      ]
+    },
+    {
+      "id": "maths-es-024",
+      "lang": "es",
+      "subject": "maths",
+      "topics": [
+        "medidas"
+      ],
+      "curriculum": {
+        "area": "matematiques",
+        "block": "sentit-de-la-mesura"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "La película del cole dura 135 minutos. ¿Cuántas horas y minutos son?",
+      "options": [
+        "1 h 35 min",
+        "2 h 15 min",
+        "2 h 35 min",
+        "2 h 45 min"
+      ],
+      "correct": 1,
+      "explanation": "60 min son 1 hora: 135 − 120 = 15, así que son 2 horas y 15 minutos.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Minuto"
+      ]
+    },
+    {
+      "id": "maths-es-025",
+      "lang": "es",
+      "subject": "maths",
+      "topics": [
+        "algebra-y-patrones"
+      ],
+      "curriculum": {
+        "area": "matematiques",
+        "block": "sentit-algebraic"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Si ★ + ★ + 5 = 17, ¿cuánto vale cada ★?",
+      "options": [
+        "5",
+        "12",
+        "7",
+        "6"
+      ],
+      "correct": 3,
+      "explanation": "Dos estrellas suman 17 − 5 = 12, así que cada ★ vale 12 : 2 = 6.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Inc%C3%B3gnita"
+      ]
+    },
+    {
       "id": "general-5",
       "lang": "es",
       "subject": "science",
@@ -5037,6 +5210,34 @@
       "explanation": "Los mensajes con premios falsos intentan robar datos: no pulses el enlace y cuéntaselo a un adulto.",
       "references": [
         "https://es.wikipedia.org/wiki/Phishing"
+      ]
+    },
+    {
+      "id": "science-es-014",
+      "lang": "es",
+      "subject": "science",
+      "topics": [
+        "huella-ecologica"
+      ],
+      "curriculum": {
+        "area": "medi",
+        "block": "consciencia-ecosocial"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "El petróleo tarda millones de años en formarse. ¿Qué tipo de recurso es?",
+      "options": [
+        "Renovable",
+        "Reciclable",
+        "No renovable",
+        "Contaminante"
+      ],
+      "correct": 2,
+      "explanation": "Se gasta mucho más rápido de lo que se forma, así que es no renovable; conviene consumir menos.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Recurso_no_renovable"
       ]
     },
     {
@@ -8875,6 +9076,90 @@
       "explanation": "Reutilizar es dar otro uso a un objeto en lugar de tirarlo; así se produce menos basura.",
       "references": [
         "https://es.wikipedia.org/wiki/Reciclaje"
+      ]
+    },
+    {
+      "id": "citizenship-es-021",
+      "lang": "es",
+      "subject": "citizenship",
+      "topics": [
+        "drets-i-democracia"
+      ],
+      "curriculum": {
+        "area": "valors-civics",
+        "block": "societat-justicia-i-democracia"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Un niño de 10 años trabaja en una fábrica. ¿Qué derecho pierde?",
+      "options": [
+        "A votar",
+        "A conducir",
+        "A la educación",
+        "A viajar solo"
+      ],
+      "correct": 2,
+      "explanation": "Todo niño tiene derecho a la educación y a no trabajar; la Convención sobre los Derechos del Niño lo protege.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Convenci%C3%B3n_sobre_los_Derechos_del_Ni%C3%B1o"
+      ]
+    },
+    {
+      "id": "citizenship-es-022",
+      "lang": "es",
+      "subject": "citizenship",
+      "topics": [
+        "emociones-y-relaciones"
+      ],
+      "curriculum": {
+        "area": "valors-civics",
+        "block": "educacio-emocional"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Tu amigo está triste porque ha perdido un partido. ¿Qué es mostrar empatía?",
+      "options": [
+        "Entender cómo se siente",
+        "Reírte de él",
+        "Cambiar de tema",
+        "Decirle que no importa"
+      ],
+      "correct": 0,
+      "explanation": "La empatía es ponerse en el lugar del otro y entender lo que siente, para poder ayudarle.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Empat%C3%ADa"
+      ]
+    },
+    {
+      "id": "citizenship-es-023",
+      "lang": "es",
+      "subject": "citizenship",
+      "topics": [
+        "identidad-y-autonomia"
+      ],
+      "curriculum": {
+        "area": "valors-civics",
+        "block": "autoconeixement-i-autonomia-moral"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Miras el móvil en la cama antes de dormir. ¿Qué efecto tiene?",
+      "options": [
+        "Te entra sueño antes",
+        "No afecta en nada",
+        "Duermes más profundo",
+        "Cuesta más dormirse"
+      ],
+      "correct": 3,
+      "explanation": "La luz de la pantalla retrasa el sueño: conviene dejar el móvil un rato antes de acostarse.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Higiene_del_sue%C3%B1o"
       ]
     }
   ];

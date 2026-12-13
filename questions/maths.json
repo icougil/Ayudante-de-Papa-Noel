@@ -798,6 +798,87 @@
       "references": [
         "https://es.wikipedia.org/wiki/Mililitro"
       ]
+    },
+    {
+      "id": "maths-es-023",
+      "lang": "es",
+      "topics": [
+        "porcentajes-y-decimales"
+      ],
+      "curriculum": {
+        "area": "matematiques",
+        "block": "sentit-numeric"
+      },
+      "difficulty": 3,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Una bici cuesta 60 € y tiene un 10 % de descuento. ¿Cuánto pagas?",
+      "options": [
+        "6 €",
+        "50 €",
+        "66 €",
+        "54 €"
+      ],
+      "correct": 3,
+      "explanation": "El 10 % de 60 € son 6 €, así que con el descuento pagas 60 − 6 = 54 €.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Descuento"
+      ]
+    },
+    {
+      "id": "maths-es-024",
+      "lang": "es",
+      "topics": [
+        "medidas"
+      ],
+      "curriculum": {
+        "area": "matematiques",
+        "block": "sentit-de-la-mesura"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "La película del cole dura 135 minutos. ¿Cuántas horas y minutos son?",
+      "options": [
+        "1 h 35 min",
+        "2 h 15 min",
+        "2 h 35 min",
+        "2 h 45 min"
+      ],
+      "correct": 1,
+      "explanation": "60 min son 1 hora: 135 − 120 = 15, así que son 2 horas y 15 minutos.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Minuto"
+      ]
+    },
+    {
+      "id": "maths-es-025",
+      "lang": "es",
+      "topics": [
+        "algebra-y-patrones"
+      ],
+      "curriculum": {
+        "area": "matematiques",
+        "block": "sentit-algebraic"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Si ★ + ★ + 5 = 17, ¿cuánto vale cada ★?",
+      "options": [
+        "5",
+        "12",
+        "7",
+        "6"
+      ],
+      "correct": 3,
+      "explanation": "Dos estrellas suman 17 − 5 = 12, así que cada ★ vale 12 : 2 = 6.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Inc%C3%B3gnita"
+      ]
     }
   ]
 }

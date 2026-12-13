@@ -557,6 +557,87 @@
       "references": [
         "https://es.wikipedia.org/wiki/Reciclaje"
       ]
+    },
+    {
+      "id": "citizenship-es-021",
+      "lang": "es",
+      "topics": [
+        "drets-i-democracia"
+      ],
+      "curriculum": {
+        "area": "valors-civics",
+        "block": "societat-justicia-i-democracia"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Un niño de 10 años trabaja en una fábrica. ¿Qué derecho pierde?",
+      "options": [
+        "A votar",
+        "A conducir",
+        "A la educación",
+        "A viajar solo"
+      ],
+      "correct": 2,
+      "explanation": "Todo niño tiene derecho a la educación y a no trabajar; la Convención sobre los Derechos del Niño lo protege.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Convenci%C3%B3n_sobre_los_Derechos_del_Ni%C3%B1o"
+      ]
+    },
+    {
+      "id": "citizenship-es-022",
+      "lang": "es",
+      "topics": [
+        "emociones-y-relaciones"
+      ],
+      "curriculum": {
+        "area": "valors-civics",
+        "block": "educacio-emocional"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Tu amigo está triste porque ha perdido un partido. ¿Qué es mostrar empatía?",
+      "options": [
+        "Entender cómo se siente",
+        "Reírte de él",
+        "Cambiar de tema",
+        "Decirle que no importa"
+      ],
+      "correct": 0,
+      "explanation": "La empatía es ponerse en el lugar del otro y entender lo que siente, para poder ayudarle.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Empat%C3%ADa"
+      ]
+    },
+    {
+      "id": "citizenship-es-023",
+      "lang": "es",
+      "topics": [
+        "identidad-y-autonomia"
+      ],
+      "curriculum": {
+        "area": "valors-civics",
+        "block": "autoconeixement-i-autonomia-moral"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Miras el móvil en la cama antes de dormir. ¿Qué efecto tiene?",
+      "options": [
+        "Te entra sueño antes",
+        "No afecta en nada",
+        "Duermes más profundo",
+        "Cuesta más dormirse"
+      ],
+      "correct": 3,
+      "explanation": "La luz de la pantalla retrasa el sueño: conviene dejar el móvil un rato antes de acostarse.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Higiene_del_sue%C3%B1o"
+      ]
     }
   ]
 }

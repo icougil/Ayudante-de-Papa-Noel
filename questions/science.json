@@ -527,6 +527,33 @@
       "references": [
         "https://es.wikipedia.org/wiki/Phishing"
       ]
+    },
+    {
+      "id": "science-es-014",
+      "lang": "es",
+      "topics": [
+        "huella-ecologica"
+      ],
+      "curriculum": {
+        "area": "medi",
+        "block": "consciencia-ecosocial"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "El petróleo tarda millones de años en formarse. ¿Qué tipo de recurso es?",
+      "options": [
+        "Renovable",
+        "Reciclable",
+        "No renovable",
+        "Contaminante"
+      ],
+      "correct": 2,
+      "explanation": "Se gasta mucho más rápido de lo que se forma, así que es no renovable; conviene consumir menos.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Recurso_no_renovable"
+      ]
     }
   ]
 }
