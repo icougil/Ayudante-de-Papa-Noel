@@ -159,9 +159,9 @@ opening a pull request and say what failed.
 
 - Branch `question-batch/YYYY-MM-DD` (today's date). One commit, "Add 10 questions: <pools>", also
   the PR title. Push the branch and open the PR with `gh pr create --base main`. Only
-  `questions/*.json` and `js/questions.js` change, plus `CHANGELOG.md` when a city reaches 6
-  questions: that batch adds its line ("New city: Valencia"), because from then on the player can
-  land there.
+  `questions/*.json`, `js/questions.js` and `CHANGELOG.md` change: every batch adds its own line
+  ("10 questions added: …") under its date, and says it there when it takes a city to 6 questions
+  ("New city: Valencia"), because from then on the player can land there.
 - Commit messages and the PR are in English and never contain the owner's name; write "the owner".
   They never contain a Claude session link (`claude.ai/code/session_…`) or a `Claude-Session:` line: the
   repository is public.
@@ -182,8 +182,8 @@ opening a pull request and say what failed.
 - Write a question without the `curriculum` field from `docs/curriculum/cicle-superior.md`.
 - Include more than one question from the document's amber list in a batch, or include one without
   saying in the PR that it is the review/general-culture question.
-- Touch any file other than `questions/*.json` and `js/questions.js`, plus `CHANGELOG.md` when a
-  city reaches 6 questions. A batch never edits a test: if
-  a new question makes `npm test` fail for a reason other than the question itself being invalid,
-  stop without opening a pull request and say which test failed, so the owner can fix the test first.
+- Touch any file other than `questions/*.json`, `js/questions.js` and `CHANGELOG.md`. A batch
+  never edits a test: if a new question makes `npm test` fail for a reason other than the question
+  itself being invalid, stop without opening a pull request and say which test failed, so the owner
+  can fix the test first.
 - Merge, push to `main`, or change these rules.
