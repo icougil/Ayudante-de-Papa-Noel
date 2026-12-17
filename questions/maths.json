@@ -879,6 +879,60 @@
       "references": [
         "https://es.wikipedia.org/wiki/Inc%C3%B3gnita"
       ]
+    },
+    {
+      "id": "maths-es-026",
+      "lang": "es",
+      "topics": [
+        "geometria-y-medidas"
+      ],
+      "curriculum": {
+        "area": "matematiques",
+        "block": "sentit-espacial"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "¿Cuántos vértices tiene un prisma triangular?",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "9"
+      ],
+      "correct": 2,
+      "explanation": "Tiene 2 triángulos como bases, con 3 vértices cada uno: 3 + 3 = 6.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Prisma_(geometr%C3%ADa)"
+      ]
+    },
+    {
+      "id": "maths-es-027",
+      "lang": "es",
+      "topics": [
+        "estadistica-y-probabilidad"
+      ],
+      "curriculum": {
+        "area": "matematiques",
+        "block": "sentit-estocastic"
+      },
+      "difficulty": 3,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Lanzas una moneda dos veces. ¿Qué probabilidad hay de sacar dos caras?",
+      "options": [
+        "1/4",
+        "1/2",
+        "1/3",
+        "3/4"
+      ],
+      "correct": 0,
+      "explanation": "Hay 4 resultados posibles (CC, CX, XC, XX) y solo uno es cara y cara: 1/4.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Probabilidad"
+      ]
     }
   ]
 }
