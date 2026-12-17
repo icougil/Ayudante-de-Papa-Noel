@@ -4709,6 +4709,62 @@
       ]
     },
     {
+      "id": "maths-es-026",
+      "lang": "es",
+      "subject": "maths",
+      "topics": [
+        "geometria-y-medidas"
+      ],
+      "curriculum": {
+        "area": "matematiques",
+        "block": "sentit-espacial"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "¿Cuántos vértices tiene un prisma triangular?",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "9"
+      ],
+      "correct": 2,
+      "explanation": "Tiene 2 triángulos como bases, con 3 vértices cada uno: 3 + 3 = 6.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Prisma_(geometr%C3%ADa)"
+      ]
+    },
+    {
+      "id": "maths-es-027",
+      "lang": "es",
+      "subject": "maths",
+      "topics": [
+        "estadistica-y-probabilidad"
+      ],
+      "curriculum": {
+        "area": "matematiques",
+        "block": "sentit-estocastic"
+      },
+      "difficulty": 3,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Lanzas una moneda dos veces. ¿Qué probabilidad hay de sacar dos caras?",
+      "options": [
+        "1/4",
+        "1/2",
+        "1/3",
+        "3/4"
+      ],
+      "correct": 0,
+      "explanation": "Hay 4 resultados posibles (CC, CX, XC, XX) y solo uno es cara y cara: 1/4.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Probabilidad"
+      ]
+    },
+    {
       "id": "general-5",
       "lang": "es",
       "subject": "science",
@@ -6334,6 +6390,90 @@
       ]
     },
     {
+      "id": "language-es-038",
+      "lang": "es",
+      "subject": "language",
+      "topics": [
+        "ortografia"
+      ],
+      "curriculum": {
+        "area": "llengua-castellana",
+        "block": "expressio-escrita"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Completa: «___ un gato en el tejado»",
+      "options": [
+        "Ahí",
+        "Hay",
+        "Ay",
+        "Allí"
+      ],
+      "correct": 1,
+      "explanation": "«Hay» es del verbo haber y indica que algo existe. «Ahí» señala un lugar y «ay» expresa dolor.",
+      "references": [
+        "https://www.rae.es/dpd/haber"
+      ]
+    },
+    {
+      "id": "language-es-039",
+      "lang": "es",
+      "subject": "language",
+      "topics": [
+        "alfabetizacion-informacional"
+      ],
+      "curriculum": {
+        "area": "llengua-castellana",
+        "block": "alfabetitzacio-informacional"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Buscas datos del clima. ¿Qué fuente es más fiable?",
+      "options": [
+        "La web de la AEMET",
+        "Un comentario anónimo",
+        "Un meme viral",
+        "Un rumor de clase"
+      ],
+      "correct": 0,
+      "explanation": "La AEMET es el servicio oficial de meteorología de España: da datos medidos y firmados.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Agencia_Estatal_de_Meteorolog%C3%ADa"
+      ]
+    },
+    {
+      "id": "language-es-040",
+      "lang": "es",
+      "subject": "language",
+      "topics": [
+        "comunicacion-oral"
+      ],
+      "curriculum": {
+        "area": "llengua-castellana",
+        "block": "comunicacio-oral"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Antes de una exposición oral, ¿para qué sirve un guion de ideas?",
+      "options": [
+        "Leerlo palabra por palabra",
+        "Hablar más deprisa",
+        "Evitar mirar al público",
+        "Recordar lo importante"
+      ],
+      "correct": 3,
+      "explanation": "El guion apunta las ideas clave en orden; así hablas con naturalidad sin leer todo.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Oratoria"
+      ]
+    },
+    {
       "id": "general-10",
       "lang": "en",
       "subject": "english",
@@ -7424,6 +7564,62 @@
       "explanation": "«Cinderella» ({Cenicienta}) is a «fairy tale» ({cuento de hadas}): a magical story with a happy ending.",
       "references": [
         "https://en.wikipedia.org/wiki/Cinderella"
+      ]
+    },
+    {
+      "id": "english-en-037",
+      "lang": "en",
+      "subject": "english",
+      "topics": [
+        "conversacion-ingles"
+      ],
+      "curriculum": {
+        "area": "llengua-estrangera",
+        "block": "comunicacio-oral"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "You step on a friend's foot. What do you say?",
+      "options": [
+        "I'm sorry!",
+        "You're welcome!",
+        "Good night!",
+        "Nice to meet you."
+      ],
+      "correct": 0,
+      "explanation": "«Sorry» ({perdón}) is what we say to apologise ({disculparse}) when we hurt someone.",
+      "references": [
+        "https://dictionary.cambridge.org/dictionary/english/sorry"
+      ]
+    },
+    {
+      "id": "english-en-038",
+      "lang": "en",
+      "subject": "english",
+      "topics": [
+        "idiomas-ingles"
+      ],
+      "curriculum": {
+        "area": "llengua-estrangera",
+        "block": "les-llengues-i-els-seus-parlants"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Which of these countries mainly speaks English?",
+      "options": [
+        "Brazil",
+        "Italy",
+        "Australia",
+        "Japan"
+      ],
+      "correct": 2,
+      "explanation": "In Australia people speak «English» ({inglés}); in Brazil they speak Portuguese ({portugués}).",
+      "references": [
+        "https://en.wikipedia.org/wiki/Australia"
       ]
     },
     {
@@ -8519,6 +8715,62 @@
       ]
     },
     {
+      "id": "catalan-ca-040",
+      "lang": "ca",
+      "subject": "catalan",
+      "topics": [
+        "comprension-lectora-catalana"
+      ],
+      "curriculum": {
+        "area": "llengua-catalana",
+        "block": "comprensio-lectora"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Un text diu com és un lloc: colors, mida i formes. Quin tipus de text és?",
+      "options": [
+        "Narratiu",
+        "Instructiu",
+        "Descriptiu",
+        "Argumentatiu"
+      ],
+      "correct": 2,
+      "explanation": "Un text descriptiu explica com és una persona, un lloc o un objecte, amb detalls.",
+      "references": [
+        "https://ca.wikipedia.org/wiki/Descripci%C3%B3"
+      ]
+    },
+    {
+      "id": "catalan-ca-041",
+      "lang": "ca",
+      "subject": "catalan",
+      "topics": [
+        "literatura-catalana"
+      ],
+      "curriculum": {
+        "area": "llengua-catalana",
+        "block": "educacio-literaria"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Quin gènere literari es compon de versos i sovint de rima?",
+      "options": [
+        "Novel·la",
+        "Poesia",
+        "Teatre",
+        "Notícia"
+      ],
+      "correct": 1,
+      "explanation": "La poesia s'escriu en versos, que sovint rimen. La novel·la i la notícia van en prosa.",
+      "references": [
+        "https://ca.wikipedia.org/wiki/Poesia"
+      ]
+    },
+    {
       "id": "citizenship-es-001",
       "lang": "es",
       "subject": "citizenship",
@@ -9160,6 +9412,34 @@
       "explanation": "La luz de la pantalla retrasa el sueño: conviene dejar el móvil un rato antes de acostarse.",
       "references": [
         "https://es.wikipedia.org/wiki/Higiene_del_sue%C3%B1o"
+      ]
+    },
+    {
+      "id": "citizenship-es-024",
+      "lang": "es",
+      "subject": "citizenship",
+      "topics": [
+        "sostenibilidad"
+      ],
+      "curriculum": {
+        "area": "valors-civics",
+        "block": "sostenibilitat-i-etica-ambiental"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Compras solo lo que necesitas y eliges productos duraderos. ¿Qué consumo es?",
+      "options": [
+        "Consumo compulsivo",
+        "Consumo excesivo",
+        "Consumo de moda",
+        "Consumo responsable"
+      ],
+      "correct": 3,
+      "explanation": "El consumo responsable compra lo necesario y piensa en el planeta y en las personas.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Consumo_responsable"
       ]
     }
   ];

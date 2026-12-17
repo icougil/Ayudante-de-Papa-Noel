@@ -1090,6 +1090,60 @@
       "references": [
         "https://ca.wikipedia.org/wiki/Rondalla"
       ]
+    },
+    {
+      "id": "catalan-ca-040",
+      "lang": "ca",
+      "topics": [
+        "comprension-lectora-catalana"
+      ],
+      "curriculum": {
+        "area": "llengua-catalana",
+        "block": "comprensio-lectora"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Un text diu com és un lloc: colors, mida i formes. Quin tipus de text és?",
+      "options": [
+        "Narratiu",
+        "Instructiu",
+        "Descriptiu",
+        "Argumentatiu"
+      ],
+      "correct": 2,
+      "explanation": "Un text descriptiu explica com és una persona, un lloc o un objecte, amb detalls.",
+      "references": [
+        "https://ca.wikipedia.org/wiki/Descripci%C3%B3"
+      ]
+    },
+    {
+      "id": "catalan-ca-041",
+      "lang": "ca",
+      "topics": [
+        "literatura-catalana"
+      ],
+      "curriculum": {
+        "area": "llengua-catalana",
+        "block": "educacio-literaria"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Quin gènere literari es compon de versos i sovint de rima?",
+      "options": [
+        "Novel·la",
+        "Poesia",
+        "Teatre",
+        "Notícia"
+      ],
+      "correct": 1,
+      "explanation": "La poesia s'escriu en versos, que sovint rimen. La novel·la i la notícia van en prosa.",
+      "references": [
+        "https://ca.wikipedia.org/wiki/Poesia"
+      ]
     }
   ]
 }
