@@ -638,6 +638,33 @@
       "references": [
         "https://es.wikipedia.org/wiki/Higiene_del_sue%C3%B1o"
       ]
+    },
+    {
+      "id": "citizenship-es-024",
+      "lang": "es",
+      "topics": [
+        "sostenibilidad"
+      ],
+      "curriculum": {
+        "area": "valors-civics",
+        "block": "sostenibilitat-i-etica-ambiental"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Compras solo lo que necesitas y eliges productos duraderos. ¿Qué consumo es?",
+      "options": [
+        "Consumo compulsivo",
+        "Consumo excesivo",
+        "Consumo de moda",
+        "Consumo responsable"
+      ],
+      "correct": 3,
+      "explanation": "El consumo responsable compra lo necesario y piensa en el planeta y en las personas.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Consumo_responsable"
+      ]
     }
   ]
 }

@@ -1091,6 +1091,87 @@
       "references": [
         "https://es.wikipedia.org/wiki/Desinformaci%C3%B3n"
       ]
+    },
+    {
+      "id": "language-es-038",
+      "lang": "es",
+      "topics": [
+        "ortografia"
+      ],
+      "curriculum": {
+        "area": "llengua-castellana",
+        "block": "expressio-escrita"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Completa: «___ un gato en el tejado»",
+      "options": [
+        "Ahí",
+        "Hay",
+        "Ay",
+        "Allí"
+      ],
+      "correct": 1,
+      "explanation": "«Hay» es del verbo haber y indica que algo existe. «Ahí» señala un lugar y «ay» expresa dolor.",
+      "references": [
+        "https://www.rae.es/dpd/haber"
+      ]
+    },
+    {
+      "id": "language-es-039",
+      "lang": "es",
+      "topics": [
+        "alfabetizacion-informacional"
+      ],
+      "curriculum": {
+        "area": "llengua-castellana",
+        "block": "alfabetitzacio-informacional"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Buscas datos del clima. ¿Qué fuente es más fiable?",
+      "options": [
+        "La web de la AEMET",
+        "Un comentario anónimo",
+        "Un meme viral",
+        "Un rumor de clase"
+      ],
+      "correct": 0,
+      "explanation": "La AEMET es el servicio oficial de meteorología de España: da datos medidos y firmados.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Agencia_Estatal_de_Meteorolog%C3%ADa"
+      ]
+    },
+    {
+      "id": "language-es-040",
+      "lang": "es",
+      "topics": [
+        "comunicacion-oral"
+      ],
+      "curriculum": {
+        "area": "llengua-castellana",
+        "block": "comunicacio-oral"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Antes de una exposición oral, ¿para qué sirve un guion de ideas?",
+      "options": [
+        "Leerlo palabra por palabra",
+        "Hablar más deprisa",
+        "Evitar mirar al público",
+        "Recordar lo importante"
+      ],
+      "correct": 3,
+      "explanation": "El guion apunta las ideas clave en orden; así hablas con naturalidad sin leer todo.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Oratoria"
+      ]
     }
   ]
 }

@@ -1095,6 +1095,60 @@
       "references": [
         "https://en.wikipedia.org/wiki/Cinderella"
       ]
+    },
+    {
+      "id": "english-en-037",
+      "lang": "en",
+      "topics": [
+        "conversacion-ingles"
+      ],
+      "curriculum": {
+        "area": "llengua-estrangera",
+        "block": "comunicacio-oral"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "You step on a friend's foot. What do you say?",
+      "options": [
+        "I'm sorry!",
+        "You're welcome!",
+        "Good night!",
+        "Nice to meet you."
+      ],
+      "correct": 0,
+      "explanation": "«Sorry» ({perdón}) is what we say to apologise ({disculparse}) when we hurt someone.",
+      "references": [
+        "https://dictionary.cambridge.org/dictionary/english/sorry"
+      ]
+    },
+    {
+      "id": "english-en-038",
+      "lang": "en",
+      "topics": [
+        "idiomas-ingles"
+      ],
+      "curriculum": {
+        "area": "llengua-estrangera",
+        "block": "les-llengues-i-els-seus-parlants"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Which of these countries mainly speaks English?",
+      "options": [
+        "Brazil",
+        "Italy",
+        "Australia",
+        "Japan"
+      ],
+      "correct": 2,
+      "explanation": "In Australia people speak «English» ({inglés}); in Brazil they speak Portuguese ({portugués}).",
+      "references": [
+        "https://en.wikipedia.org/wiki/Australia"
+      ]
     }
   ]
 }
