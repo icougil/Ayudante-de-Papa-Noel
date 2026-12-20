@@ -653,7 +653,7 @@
       "place": "general",
       "minAge": 10,
       "maxAge": 12,
-      "prompt": "Compras solo lo que necesitas y eliges productos duraderos. ¿Qué consumo es?",
+      "prompt": "Compras solo lo necesario y eliges productos duraderos. ¿Qué tipo de consumo es?",
       "options": [
         "Consumo compulsivo",
         "Consumo excesivo",

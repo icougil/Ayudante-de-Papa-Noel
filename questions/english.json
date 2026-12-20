@@ -1137,7 +1137,7 @@
       "place": "general",
       "minAge": 10,
       "maxAge": 12,
-      "prompt": "Which of these countries mainly speaks English?",
+      "prompt": "In which of these countries do people mainly speak English?",
       "options": [
         "Brazil",
         "Italy",
@@ -1145,7 +1145,7 @@
         "Japan"
       ],
       "correct": 2,
-      "explanation": "In Australia people speak «English» ({inglés}); in Brazil they speak Portuguese ({portugués}).",
+      "explanation": "In Australia people speak «English» ({inglés}); in Brazil they speak «Portuguese» ({portugués}).",
       "references": [
         "https://en.wikipedia.org/wiki/Australia"
       ]

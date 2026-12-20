@@ -1132,15 +1132,15 @@
       "place": "general",
       "minAge": 10,
       "maxAge": 12,
-      "prompt": "Quin gènere literari es compon de versos i sovint de rima?",
+      "prompt": "Quin gènere literari es compon de versos i sovint rima?",
       "options": [
         "Novel·la",
         "Poesia",
         "Teatre",
-        "Notícia"
+        "Conte"
       ],
       "correct": 1,
-      "explanation": "La poesia s'escriu en versos, que sovint rimen. La novel·la i la notícia van en prosa.",
+      "explanation": "La poesia s'escriu en versos, que sovint rimen. La novel·la i el conte van en prosa.",
       "references": [
         "https://ca.wikipedia.org/wiki/Poesia"
       ]
