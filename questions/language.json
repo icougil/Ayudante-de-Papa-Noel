@@ -1102,21 +1102,21 @@
         "area": "llengua-castellana",
         "block": "expressio-escrita"
       },
-      "difficulty": 1,
+      "difficulty": 2,
       "place": "general",
       "minAge": 10,
       "maxAge": 12,
-      "prompt": "Completa: «___ un gato en el tejado»",
+      "prompt": "¿Cómo se escribe el plural de «luz»?",
       "options": [
-        "Ahí",
-        "Hay",
-        "Ay",
-        "Allí"
+        "Luzes",
+        "Luces",
+        "Luses",
+        "Luzs"
       ],
       "correct": 1,
-      "explanation": "«Hay» es del verbo haber y indica que algo existe. «Ahí» señala un lugar y «ay» expresa dolor.",
+      "explanation": "Las palabras acabadas en «z» cambian la «z» por «c» delante de la «e»: luz → luces.",
       "references": [
-        "https://www.rae.es/dpd/haber"
+        "https://es.wiktionary.org/wiki/luz"
       ]
     },
     {

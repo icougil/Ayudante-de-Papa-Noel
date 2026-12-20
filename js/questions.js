@@ -6400,21 +6400,21 @@
         "area": "llengua-castellana",
         "block": "expressio-escrita"
       },
-      "difficulty": 1,
+      "difficulty": 2,
       "place": "general",
       "minAge": 10,
       "maxAge": 12,
-      "prompt": "Completa: «___ un gato en el tejado»",
+      "prompt": "¿Cómo se escribe el plural de «luz»?",
       "options": [
-        "Ahí",
-        "Hay",
-        "Ay",
-        "Allí"
+        "Luzes",
+        "Luces",
+        "Luses",
+        "Luzs"
       ],
       "correct": 1,
-      "explanation": "«Hay» es del verbo haber y indica que algo existe. «Ahí» señala un lugar y «ay» expresa dolor.",
+      "explanation": "Las palabras acabadas en «z» cambian la «z» por «c» delante de la «e»: luz → luces.",
       "references": [
-        "https://www.rae.es/dpd/haber"
+        "https://es.wiktionary.org/wiki/luz"
       ]
     },
     {
@@ -7609,7 +7609,7 @@
       "place": "general",
       "minAge": 10,
       "maxAge": 12,
-      "prompt": "Which of these countries mainly speaks English?",
+      "prompt": "In which of these countries do people mainly speak English?",
       "options": [
         "Brazil",
         "Italy",
@@ -7617,7 +7617,7 @@
         "Japan"
       ],
       "correct": 2,
-      "explanation": "In Australia people speak «English» ({inglés}); in Brazil they speak Portuguese ({portugués}).",
+      "explanation": "In Australia people speak «English» ({inglés}); in Brazil they speak «Portuguese» ({portugués}).",
       "references": [
         "https://en.wikipedia.org/wiki/Australia"
       ]
@@ -8757,15 +8757,15 @@
       "place": "general",
       "minAge": 10,
       "maxAge": 12,
-      "prompt": "Quin gènere literari es compon de versos i sovint de rima?",
+      "prompt": "Quin gènere literari es compon de versos i sovint rima?",
       "options": [
         "Novel·la",
         "Poesia",
         "Teatre",
-        "Notícia"
+        "Conte"
       ],
       "correct": 1,
-      "explanation": "La poesia s'escriu en versos, que sovint rimen. La novel·la i la notícia van en prosa.",
+      "explanation": "La poesia s'escriu en versos, que sovint rimen. La novel·la i el conte van en prosa.",
       "references": [
         "https://ca.wikipedia.org/wiki/Poesia"
       ]
@@ -9429,7 +9429,7 @@
       "place": "general",
       "minAge": 10,
       "maxAge": 12,
-      "prompt": "Compras solo lo que necesitas y eliges productos duraderos. ¿Qué consumo es?",
+      "prompt": "Compras solo lo necesario y eliges productos duraderos. ¿Qué tipo de consumo es?",
       "options": [
         "Consumo compulsivo",
         "Consumo excesivo",
