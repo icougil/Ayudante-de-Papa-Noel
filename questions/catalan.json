@@ -1144,6 +1144,33 @@
       "references": [
         "https://ca.wikipedia.org/wiki/Poesia"
       ]
+    },
+    {
+      "id": "catalan-ca-042",
+      "lang": "ca",
+      "topics": [
+        "ortografia-catalana"
+      ],
+      "curriculum": {
+        "area": "llengua-catalana",
+        "block": "expressio-escrita"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Davant de «b» o «p», quina lletra escrivim?",
+      "options": [
+        "La n",
+        "La l",
+        "La m",
+        "La s"
+      ],
+      "correct": 2,
+      "explanation": "Davant de «b» i «p» s'escriu «m»: «cambra», «camp», «embut».",
+      "references": [
+        "https://ca.wikipedia.org/wiki/Ortografia_del_catal%C3%A0"
+      ]
     }
   ]
 }

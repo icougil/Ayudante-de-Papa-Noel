@@ -6,6 +6,10 @@ the commit history has every detail, and each design has its own file in `docs/s
 
 Work that is not done yet lives in `BACKLOG.md`.
 
+## 2026-12-21
+
+- 10 questions added: catalan, language, english, maths, science, A Coruña, Granada and Tenerife.
+
 ## 2026-12-17
 
 - 10 questions added: maths, citizenship, language, catalan and english.
