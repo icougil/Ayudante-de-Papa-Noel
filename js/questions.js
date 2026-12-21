@@ -2800,6 +2800,62 @@
       ]
     },
     {
+      "id": "sports-es-038",
+      "lang": "es",
+      "subject": "sports",
+      "topics": [
+        "cuerpo-y-movimiento"
+      ],
+      "curriculum": {
+        "area": "educacio-fisica",
+        "block": "resolucio-de-problemes-motrius"
+      },
+      "difficulty": 1,
+      "place": "granada",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Tras subir las cuestas del Albaicín, ¿qué ayuda a relajar los músculos?",
+      "options": [
+        "Correr más deprisa",
+        "Saltar sin parar",
+        "Estirar suavemente",
+        "Quedarte quieto"
+      ],
+      "correct": 2,
+      "explanation": "Estirar suavemente tras el ejercicio relaja los músculos y ayuda a recuperarse.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Estiramiento"
+      ]
+    },
+    {
+      "id": "sports-es-039",
+      "lang": "es",
+      "subject": "sports",
+      "topics": [
+        "deporte-en-la-naturaleza"
+      ],
+      "curriculum": {
+        "area": "educacio-fisica",
+        "block": "interaccio-amb-l-entorn"
+      },
+      "difficulty": 1,
+      "place": "tenerife",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Vas a hacer senderismo por Anaga, en Tenerife. ¿Qué calzado es mejor?",
+      "options": [
+        "Chanclas de playa",
+        "Zapatillas de montaña",
+        "Zapatos de vestir",
+        "Solo calcetines"
+      ],
+      "correct": 1,
+      "explanation": "Las zapatillas de montaña agarran bien y protegen los pies en un camino de tierra y piedras.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Parque_rural_de_Anaga"
+      ]
+    },
+    {
       "id": "barcelona-2",
       "lang": "es",
       "subject": "culture",
@@ -3840,6 +3896,34 @@
       ]
     },
     {
+      "id": "culture-es-029",
+      "lang": "es",
+      "subject": "culture",
+      "topics": [
+        "musica-y-danza"
+      ],
+      "curriculum": {
+        "area": "educacio-artistica",
+        "block": "musica"
+      },
+      "difficulty": 1,
+      "place": "a-coruna",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "La pandeireta gallega suena en las fiestas de A Coruña. ¿A qué familia pertenece?",
+      "options": [
+        "Viento",
+        "Cuerda",
+        "Teclado",
+        "Percusión"
+      ],
+      "correct": 3,
+      "explanation": "La pandeireta es un pandero: se golpea con la mano y es un instrumento de percusión.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Pandereta"
+      ]
+    },
+    {
       "id": "general-1",
       "lang": "es",
       "subject": "maths",
@@ -4765,6 +4849,34 @@
       ]
     },
     {
+      "id": "maths-es-028",
+      "lang": "es",
+      "subject": "maths",
+      "topics": [
+        "medidas"
+      ],
+      "curriculum": {
+        "area": "matematiques",
+        "block": "sentit-de-la-mesura"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Una cuerda mide 2,4 m. Se cortan 85 cm. ¿Cuántos cm quedan?",
+      "options": [
+        "155",
+        "165",
+        "175",
+        "205"
+      ],
+      "correct": 0,
+      "explanation": "2,4 m son 240 cm. Si quitas 85 cm, quedan 240 − 85 = 155 cm.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Sistema_M%C3%A9trico_Decimal"
+      ]
+    },
+    {
       "id": "general-5",
       "lang": "es",
       "subject": "science",
@@ -5294,6 +5406,34 @@
       "explanation": "Se gasta mucho más rápido de lo que se forma, así que es no renovable; conviene consumir menos.",
       "references": [
         "https://es.wikipedia.org/wiki/Recurso_no_renovable"
+      ]
+    },
+    {
+      "id": "science-es-015",
+      "lang": "es",
+      "subject": "science",
+      "topics": [
+        "pensamiento-computacional"
+      ],
+      "curriculum": {
+        "area": "medi",
+        "block": "tecnologia-i-digitalitzacio"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Para que un robot repita 4 veces la misma orden sin copiarla, usas un…",
+      "options": [
+        "Virus",
+        "Archivo",
+        "Bucle",
+        "Cable"
+      ],
+      "correct": 2,
+      "explanation": "Un bucle repite una orden las veces que haga falta, así el programa es más corto.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Bucle_(programaci%C3%B3n)"
       ]
     },
     {
@@ -6474,6 +6614,62 @@
       ]
     },
     {
+      "id": "language-es-041",
+      "lang": "es",
+      "subject": "language",
+      "topics": [
+        "comprension-lectora"
+      ],
+      "curriculum": {
+        "area": "llengua-castellana",
+        "block": "comprensio-lectora"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Un texto explica los pasos para montar un juguete. ¿Qué tipo de texto es?",
+      "options": [
+        "Instructivo",
+        "Narrativo",
+        "Poético",
+        "Publicitario"
+      ],
+      "correct": 0,
+      "explanation": "Un texto instructivo da pasos ordenados para hacer algo, como un manual o una receta.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Texto_instructivo"
+      ]
+    },
+    {
+      "id": "language-es-042",
+      "lang": "es",
+      "subject": "language",
+      "topics": [
+        "literatura"
+      ],
+      "curriculum": {
+        "area": "llengua-castellana",
+        "block": "educacio-literaria"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Una obra con diálogos para que la representen actores es un texto…",
+      "options": [
+        "Periodístico",
+        "Científico",
+        "Poético",
+        "Teatral"
+      ],
+      "correct": 3,
+      "explanation": "El texto teatral se escribe en diálogos para que lo representen actores sobre un escenario.",
+      "references": [
+        "https://es.wikipedia.org/wiki/G%C3%A9nero_dram%C3%A1tico"
+      ]
+    },
+    {
       "id": "general-10",
       "lang": "en",
       "subject": "english",
@@ -7623,6 +7819,62 @@
       ]
     },
     {
+      "id": "english-en-039",
+      "lang": "en",
+      "subject": "english",
+      "topics": [
+        "alfabetizacion-informacional-ingles"
+      ],
+      "curriculum": {
+        "area": "llengua-estrangera",
+        "block": "alfabetitzacio-informacional"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Why is the date on a news article useful?",
+      "options": [
+        "To count the words",
+        "To know if it is recent",
+        "To know the writer's age",
+        "To choose the font"
+      ],
+      "correct": 1,
+      "explanation": "«Recent» ({reciente}) news is up to date; an old date can mean old information.",
+      "references": [
+        "https://en.wikipedia.org/wiki/Information_literacy"
+      ]
+    },
+    {
+      "id": "english-en-040",
+      "lang": "en",
+      "subject": "english",
+      "topics": [
+        "gramatica-ingles"
+      ],
+      "curriculum": {
+        "area": "llengua-estrangera",
+        "block": "expressio-escrita"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Which sentence is written correctly?",
+      "options": [
+        "She plays tennis.",
+        "She play tennis.",
+        "She plays tenis.",
+        "she plays tennis."
+      ],
+      "correct": 0,
+      "explanation": "With «she» ({ella}) the verb takes -s: «plays» ({juega}). A sentence starts with a capital letter.",
+      "references": [
+        "https://en.wikipedia.org/wiki/English_grammar"
+      ]
+    },
+    {
       "id": "catalan-ca-001",
       "lang": "ca",
       "subject": "catalan",
@@ -8768,6 +9020,34 @@
       "explanation": "La poesia s'escriu en versos, que sovint rimen. La novel·la i el conte van en prosa.",
       "references": [
         "https://ca.wikipedia.org/wiki/Poesia"
+      ]
+    },
+    {
+      "id": "catalan-ca-042",
+      "lang": "ca",
+      "subject": "catalan",
+      "topics": [
+        "ortografia-catalana"
+      ],
+      "curriculum": {
+        "area": "llengua-catalana",
+        "block": "expressio-escrita"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Davant de «b» o «p», quina lletra escrivim?",
+      "options": [
+        "La n",
+        "La l",
+        "La m",
+        "La s"
+      ],
+      "correct": 2,
+      "explanation": "Davant de «b» i «p» s'escriu «m»: «cambra», «camp», «embut».",
+      "references": [
+        "https://ca.wikipedia.org/wiki/Ortografia_del_catal%C3%A0"
       ]
     },
     {

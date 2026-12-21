@@ -1196,6 +1196,60 @@
       "references": [
         "https://es.wikipedia.org/wiki/Protector_solar"
       ]
+    },
+    {
+      "id": "sports-es-038",
+      "lang": "es",
+      "topics": [
+        "cuerpo-y-movimiento"
+      ],
+      "curriculum": {
+        "area": "educacio-fisica",
+        "block": "resolucio-de-problemes-motrius"
+      },
+      "difficulty": 1,
+      "place": "granada",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Tras subir las cuestas del Albaicín, ¿qué ayuda a relajar los músculos?",
+      "options": [
+        "Correr más deprisa",
+        "Saltar sin parar",
+        "Estirar suavemente",
+        "Quedarte quieto"
+      ],
+      "correct": 2,
+      "explanation": "Estirar suavemente tras el ejercicio relaja los músculos y ayuda a recuperarse.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Estiramiento"
+      ]
+    },
+    {
+      "id": "sports-es-039",
+      "lang": "es",
+      "topics": [
+        "deporte-en-la-naturaleza"
+      ],
+      "curriculum": {
+        "area": "educacio-fisica",
+        "block": "interaccio-amb-l-entorn"
+      },
+      "difficulty": 1,
+      "place": "tenerife",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Vas a hacer senderismo por Anaga, en Tenerife. ¿Qué calzado es mejor?",
+      "options": [
+        "Chanclas de playa",
+        "Zapatillas de montaña",
+        "Zapatos de vestir",
+        "Solo calcetines"
+      ],
+      "correct": 1,
+      "explanation": "Las zapatillas de montaña agarran bien y protegen los pies en un camino de tierra y piedras.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Parque_rural_de_Anaga"
+      ]
     }
   ]
 }
