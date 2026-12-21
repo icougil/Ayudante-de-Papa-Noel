@@ -1149,6 +1149,60 @@
       "references": [
         "https://en.wikipedia.org/wiki/Australia"
       ]
+    },
+    {
+      "id": "english-en-039",
+      "lang": "en",
+      "topics": [
+        "alfabetizacion-informacional-ingles"
+      ],
+      "curriculum": {
+        "area": "llengua-estrangera",
+        "block": "alfabetitzacio-informacional"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Why is the date on a news article useful?",
+      "options": [
+        "To count the words",
+        "To know if it is recent",
+        "To know the writer's age",
+        "To choose the font"
+      ],
+      "correct": 1,
+      "explanation": "«Recent» ({reciente}) news is up to date; an old date can mean old information.",
+      "references": [
+        "https://en.wikipedia.org/wiki/Information_literacy"
+      ]
+    },
+    {
+      "id": "english-en-040",
+      "lang": "en",
+      "topics": [
+        "gramatica-ingles"
+      ],
+      "curriculum": {
+        "area": "llengua-estrangera",
+        "block": "expressio-escrita"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Which sentence is written correctly?",
+      "options": [
+        "She plays tennis.",
+        "She play tennis.",
+        "She plays tenis.",
+        "she plays tennis."
+      ],
+      "correct": 0,
+      "explanation": "With «she» ({ella}) the verb takes -s: «plays» ({juega}). A sentence starts with a capital letter.",
+      "references": [
+        "https://en.wikipedia.org/wiki/English_grammar"
+      ]
     }
   ]
 }
