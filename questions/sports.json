@@ -1196,6 +1196,60 @@
       "references": [
         "https://es.wikipedia.org/wiki/Protector_solar"
       ]
+    },
+    {
+      "id": "sports-es-038",
+      "lang": "es",
+      "topics": [
+        "cuerpo-y-movimiento"
+      ],
+      "curriculum": {
+        "area": "educacio-fisica",
+        "block": "resolucio-de-problemes-motrius"
+      },
+      "difficulty": 2,
+      "place": "granada",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "En el Albaicín llevas una cesta con el codo doblado. ¿Qué músculo se contrae?",
+      "options": [
+        "El tríceps",
+        "El deltoides",
+        "El bíceps",
+        "El abdominal"
+      ],
+      "correct": 2,
+      "explanation": "El bíceps está en la parte delantera del brazo y se contrae al flexionar el codo.",
+      "references": [
+        "https://es.wikipedia.org/wiki/M%C3%BAsculo_b%C3%ADceps_braquial"
+      ]
+    },
+    {
+      "id": "sports-es-039",
+      "lang": "es",
+      "topics": [
+        "deporte-en-la-naturaleza"
+      ],
+      "curriculum": {
+        "area": "educacio-fisica",
+        "block": "interaccio-amb-l-entorn"
+      },
+      "difficulty": 1,
+      "place": "tenerife",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Vas a hacer senderismo por Anaga, en Tenerife. ¿Qué calzado es mejor?",
+      "options": [
+        "Chanclas de playa",
+        "Zapatillas de montaña",
+        "Zapatos de vestir",
+        "Solo calcetines"
+      ],
+      "correct": 1,
+      "explanation": "Las zapatillas de montaña agarran bien y protegen los pies en un camino de tierra y piedras.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Parque_rural_de_Anaga"
+      ]
     }
   ]
 }

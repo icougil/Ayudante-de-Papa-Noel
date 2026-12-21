@@ -1172,6 +1172,60 @@
       "references": [
         "https://es.wikipedia.org/wiki/Oratoria"
       ]
+    },
+    {
+      "id": "language-es-041",
+      "lang": "es",
+      "topics": [
+        "comprension-lectora"
+      ],
+      "curriculum": {
+        "area": "llengua-castellana",
+        "block": "comprensio-lectora"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Un texto explica los pasos para montar un juguete. ¿Qué tipo de texto es?",
+      "options": [
+        "Instructivo",
+        "Narrativo",
+        "Poético",
+        "Publicitario"
+      ],
+      "correct": 0,
+      "explanation": "Un texto instructivo da pasos ordenados para hacer algo, como un manual o una receta.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Texto_instructivo"
+      ]
+    },
+    {
+      "id": "language-es-042",
+      "lang": "es",
+      "topics": [
+        "literatura"
+      ],
+      "curriculum": {
+        "area": "llengua-castellana",
+        "block": "educacio-literaria"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Una obra con diálogos para que la representen actores es un texto…",
+      "options": [
+        "Periodístico",
+        "Científico",
+        "Poético",
+        "Teatral"
+      ],
+      "correct": 3,
+      "explanation": "El texto teatral se escribe en diálogos para que lo representen actores sobre un escenario.",
+      "references": [
+        "https://es.wikipedia.org/wiki/G%C3%A9nero_dram%C3%A1tico"
+      ]
     }
   ]
 }

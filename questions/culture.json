@@ -1056,6 +1056,33 @@
       "references": [
         "https://es.wikipedia.org/wiki/Dulzaina"
       ]
+    },
+    {
+      "id": "culture-es-029",
+      "lang": "es",
+      "topics": [
+        "musica-y-danza"
+      ],
+      "curriculum": {
+        "area": "educacio-artistica",
+        "block": "musica"
+      },
+      "difficulty": 1,
+      "place": "a-coruna",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "La pandeireta gallega suena en las fiestas de A Coruña. ¿A qué familia pertenece?",
+      "options": [
+        "Viento",
+        "Cuerda",
+        "Teclado",
+        "Percusión"
+      ],
+      "correct": 3,
+      "explanation": "La pandeireta es un pandero: se golpea con la mano y es un instrumento de percusión.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Pandereta"
+      ]
     }
   ]
 }

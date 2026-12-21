@@ -933,6 +933,33 @@
       "references": [
         "https://es.wikipedia.org/wiki/Probabilidad"
       ]
+    },
+    {
+      "id": "maths-es-028",
+      "lang": "es",
+      "topics": [
+        "medidas"
+      ],
+      "curriculum": {
+        "area": "matematiques",
+        "block": "sentit-de-la-mesura"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Una cuerda mide 2,4 m. Se cortan 85 cm. ¿Cuántos cm quedan?",
+      "options": [
+        "155",
+        "165",
+        "175",
+        "205"
+      ],
+      "correct": 0,
+      "explanation": "2,4 m son 240 cm. Si quitas 85 cm, quedan 240 − 85 = 155 cm.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Sistema_M%C3%A9trico_Decimal"
+      ]
     }
   ]
 }
