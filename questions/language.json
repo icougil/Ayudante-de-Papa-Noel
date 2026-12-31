@@ -1226,6 +1226,33 @@
       "references": [
         "https://es.wikipedia.org/wiki/G%C3%A9nero_dram%C3%A1tico"
       ]
+    },
+    {
+      "id": "language-es-043",
+      "lang": "es",
+      "topics": [
+        "diversidad-linguistica"
+      ],
+      "curriculum": {
+        "area": "llengua-castellana",
+        "block": "les-llengues-i-els-seus-parlants"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "¿Cómo es una persona que habla bien dos lenguas?",
+      "options": [
+        "Monolingüe",
+        "Extranjera",
+        "Bilingüe",
+        "Analfabeta"
+      ],
+      "correct": 2,
+      "explanation": "«Bi-» significa dos: quien es bilingüe usa dos lenguas. Quien solo habla una es monolingüe.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Biling%C3%BCismo"
+      ]
     }
   ]
 }

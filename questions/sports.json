@@ -1250,6 +1250,87 @@
       "references": [
         "https://es.wikipedia.org/wiki/Parque_rural_de_Anaga"
       ]
+    },
+    {
+      "id": "sports-es-040",
+      "lang": "es",
+      "topics": [
+        "trabajo-en-equipo"
+      ],
+      "curriculum": {
+        "area": "educacio-fisica",
+        "block": "autoregulacio-emocional"
+      },
+      "difficulty": 1,
+      "place": "santiago",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Tu grupo camina hacia Santiago y un compañero se queda atrás. ¿Qué hacéis?",
+      "options": [
+        "Seguir sin él",
+        "Ir todos a su ritmo",
+        "Reíros de él",
+        "Gritarle que corra"
+      ],
+      "correct": 1,
+      "explanation": "En un equipo todos comparten la meta: adaptarse al ritmo de quien va más lento es cuidar del grupo.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Trabajo_en_equipo"
+      ]
+    },
+    {
+      "id": "sports-es-041",
+      "lang": "es",
+      "topics": [
+        "salud-y-ejercicio"
+      ],
+      "curriculum": {
+        "area": "educacio-fisica",
+        "block": "vida-activa-i-saludable"
+      },
+      "difficulty": 1,
+      "place": "a-coruna",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Te raspas la rodilla jugando en Riazor. ¿Qué haces primero con la herida?",
+      "options": [
+        "Lavarla con agua limpia",
+        "Taparla con arena",
+        "Rascarla",
+        "Seguir sin mirarla"
+      ],
+      "correct": 0,
+      "explanation": "El agua limpia arrastra la suciedad y reduce el riesgo de infección. Después se cubre y se avisa a un adulto.",
+      "references": [
+        "https://mayoclinic.org/es/first-aid/first-aid-cuts/basics/art-20056711"
+      ]
+    },
+    {
+      "id": "sports-es-042",
+      "lang": "es",
+      "topics": [
+        "cuerpo-y-movimiento"
+      ],
+      "curriculum": {
+        "area": "educacio-fisica",
+        "block": "resolucio-de-problemes-motrius"
+      },
+      "difficulty": 2,
+      "place": "valencia",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Acabas de correr por el Jardín del Turia. ¿Cómo vuelves a la calma?",
+      "options": [
+        "Haciendo otro esprint",
+        "Saltando muy alto",
+        "Tumbándote de golpe",
+        "Andando y estirando"
+      ],
+      "correct": 3,
+      "explanation": "Al acabar se baja la intensidad poco a poco: andar y estirar suave ayuda al corazón y a los músculos.",
+      "references": [
+        "https://www.healthychildren.org/Spanish/ages-stages/gradeschool/fitness/Paginas/Promoting-Physical-Activity-as-a-Way-of-Life.aspx"
+      ]
     }
   ]
 }

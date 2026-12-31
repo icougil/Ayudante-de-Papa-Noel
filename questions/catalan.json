@@ -1171,6 +1171,60 @@
       "references": [
         "https://ca.wikipedia.org/wiki/Ortografia_del_catal%C3%A0"
       ]
+    },
+    {
+      "id": "catalan-ca-043",
+      "lang": "ca",
+      "topics": [
+        "alfabetizacion-informacional-catalana"
+      ],
+      "curriculum": {
+        "area": "llengua-catalana",
+        "block": "alfabetitzacio-informacional"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Vols buscar una frase exacta a internet. Entre quins signes l'escrius?",
+      "options": [
+        "Entre parèntesis",
+        "Entre guions",
+        "Entre cometes",
+        "Entre comes"
+      ],
+      "correct": 2,
+      "explanation": "Si poses la frase entre cometes, el cercador mostra pàgines amb aquelles paraules i en aquell ordre.",
+      "references": [
+        "https://support.google.com/websearch/answer/2466433?hl=ca"
+      ]
+    },
+    {
+      "id": "catalan-ca-044",
+      "lang": "ca",
+      "topics": [
+        "comunicacion-oral-catalana"
+      ],
+      "curriculum": {
+        "area": "llengua-catalana",
+        "block": "comunicacio-oral"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Dius «Vens demà» i «Vens demà?». Què canvia quan ho dius en veu alta?",
+      "options": [
+        "Les paraules",
+        "L'entonació",
+        "L'ordre de la frase",
+        "L'idioma"
+      ],
+      "correct": 1,
+      "explanation": "Les paraules són les mateixes: el to de la veu fa entendre si afirmes o si preguntes.",
+      "references": [
+        "https://ca.wikipedia.org/wiki/Oraci%C3%B3_interrogativa"
+      ]
     }
   ]
 }

@@ -1203,6 +1203,33 @@
       "references": [
         "https://en.wikipedia.org/wiki/English_grammar"
       ]
+    },
+    {
+      "id": "english-en-041",
+      "lang": "en",
+      "topics": [
+        "comprension-lectora-ingles"
+      ],
+      "curriculum": {
+        "area": "llengua-estrangera",
+        "block": "comprensio-lectora"
+      },
+      "difficulty": 3,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Ben is taller than Ana. Ana is taller than Tim. Who is the shortest?",
+      "options": [
+        "Tim",
+        "Ana",
+        "Ben",
+        "Ana and Ben"
+      ],
+      "correct": 0,
+      "explanation": "«Taller» ({más alto}) and «shortest» ({el más bajo}): Ben is first, then Ana, and Tim is the shortest.",
+      "references": [
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/comparative-superlative-adjectives"
+      ]
     }
   ]
 }
