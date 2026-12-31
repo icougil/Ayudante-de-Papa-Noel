@@ -1083,6 +1083,87 @@
       "references": [
         "https://es.wikipedia.org/wiki/Pandereta"
       ]
+    },
+    {
+      "id": "culture-es-030",
+      "lang": "es",
+      "topics": [
+        "cine-y-audiovisual"
+      ],
+      "curriculum": {
+        "area": "educacio-artistica",
+        "block": "audiovisual"
+      },
+      "difficulty": 2,
+      "place": "sevilla",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Grabas la Giralda desde el suelo, con la cámara hacia arriba. ¿Qué ángulo usas?",
+      "options": [
+        "Picado",
+        "Cenital",
+        "Contrapicado",
+        "A la altura de los ojos"
+      ],
+      "correct": 2,
+      "explanation": "En el contrapicado la cámara mira de abajo arriba y lo grabado parece más grande. El picado es al revés.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Contrapicado"
+      ]
+    },
+    {
+      "id": "culture-es-031",
+      "lang": "es",
+      "topics": [
+        "musica-y-danza"
+      ],
+      "curriculum": {
+        "area": "educacio-artistica",
+        "block": "musica"
+      },
+      "difficulty": 1,
+      "place": "madrid",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "En el Teatro Real de Madrid, ¿quién marca el tempo a la orquesta?",
+      "options": [
+        "El director o la directora",
+        "Quien toca el arpa",
+        "La cantante principal",
+        "Quien pinta el decorado"
+      ],
+      "correct": 0,
+      "explanation": "Quien dirige la orquesta marca el tempo con gestos e indica a los músicos cuándo entrar.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Director_de_orquesta"
+      ]
+    },
+    {
+      "id": "culture-es-032",
+      "lang": "es",
+      "topics": [
+        "teatros-y-artes-escenicas"
+      ],
+      "curriculum": {
+        "area": "educacio-artistica",
+        "block": "arts-esceniques"
+      },
+      "difficulty": 1,
+      "place": "zaragoza",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "En un teatro de Zaragoza solo ves siluetas en una tela iluminada. ¿Qué género es?",
+      "options": [
+        "Circo",
+        "Ópera",
+        "Danza clásica",
+        "Teatro de sombras"
+      ],
+      "correct": 3,
+      "explanation": "En el teatro de sombras, una luz proyecta en una pantalla la silueta de manos, figuras o actores.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Teatro_de_sombras"
+      ]
     }
   ]
 }

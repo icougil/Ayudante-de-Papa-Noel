@@ -2856,6 +2856,90 @@
       ]
     },
     {
+      "id": "sports-es-040",
+      "lang": "es",
+      "subject": "sports",
+      "topics": [
+        "trabajo-en-equipo"
+      ],
+      "curriculum": {
+        "area": "educacio-fisica",
+        "block": "autoregulacio-emocional"
+      },
+      "difficulty": 1,
+      "place": "santiago",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Tu grupo camina hacia Santiago y un compañero se queda atrás. ¿Qué hacéis?",
+      "options": [
+        "Seguir sin él",
+        "Ir todos a su ritmo",
+        "Reíros de él",
+        "Gritarle que corra"
+      ],
+      "correct": 1,
+      "explanation": "En un equipo todos comparten la meta: adaptarse al ritmo de quien va más lento es cuidar del grupo.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Trabajo_en_equipo"
+      ]
+    },
+    {
+      "id": "sports-es-041",
+      "lang": "es",
+      "subject": "sports",
+      "topics": [
+        "salud-y-ejercicio"
+      ],
+      "curriculum": {
+        "area": "educacio-fisica",
+        "block": "vida-activa-i-saludable"
+      },
+      "difficulty": 1,
+      "place": "a-coruna",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Te raspas la rodilla jugando en Riazor. ¿Qué haces primero con la herida?",
+      "options": [
+        "Lavarla con agua limpia",
+        "Taparla con arena",
+        "Rascarla",
+        "Seguir sin mirarla"
+      ],
+      "correct": 0,
+      "explanation": "El agua limpia arrastra la suciedad y reduce el riesgo de infección. Después se cubre y se avisa a un adulto.",
+      "references": [
+        "https://mayoclinic.org/es/first-aid/first-aid-cuts/basics/art-20056711"
+      ]
+    },
+    {
+      "id": "sports-es-042",
+      "lang": "es",
+      "subject": "sports",
+      "topics": [
+        "cuerpo-y-movimiento"
+      ],
+      "curriculum": {
+        "area": "educacio-fisica",
+        "block": "resolucio-de-problemes-motrius"
+      },
+      "difficulty": 2,
+      "place": "valencia",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Acabas de correr por el Jardín del Turia. ¿Cómo vuelves a la calma?",
+      "options": [
+        "Haciendo otro esprint",
+        "Saltando muy alto",
+        "Tumbándote de golpe",
+        "Andando y estirando"
+      ],
+      "correct": 3,
+      "explanation": "Al acabar se baja la intensidad poco a poco: andar y estirar suave ayuda al corazón y a los músculos.",
+      "references": [
+        "https://www.healthychildren.org/Spanish/ages-stages/gradeschool/fitness/Paginas/Promoting-Physical-Activity-as-a-Way-of-Life.aspx"
+      ]
+    },
+    {
       "id": "barcelona-2",
       "lang": "es",
       "subject": "culture",
@@ -3921,6 +4005,90 @@
       "explanation": "La pandeireta es un pandero: se golpea con la mano y es un instrumento de percusión.",
       "references": [
         "https://es.wikipedia.org/wiki/Pandereta"
+      ]
+    },
+    {
+      "id": "culture-es-030",
+      "lang": "es",
+      "subject": "culture",
+      "topics": [
+        "cine-y-audiovisual"
+      ],
+      "curriculum": {
+        "area": "educacio-artistica",
+        "block": "audiovisual"
+      },
+      "difficulty": 2,
+      "place": "sevilla",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Grabas la Giralda desde el suelo, con la cámara hacia arriba. ¿Qué ángulo usas?",
+      "options": [
+        "Picado",
+        "Cenital",
+        "Contrapicado",
+        "A la altura de los ojos"
+      ],
+      "correct": 2,
+      "explanation": "En el contrapicado la cámara mira de abajo arriba y lo grabado parece más grande. El picado es al revés.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Contrapicado"
+      ]
+    },
+    {
+      "id": "culture-es-031",
+      "lang": "es",
+      "subject": "culture",
+      "topics": [
+        "musica-y-danza"
+      ],
+      "curriculum": {
+        "area": "educacio-artistica",
+        "block": "musica"
+      },
+      "difficulty": 1,
+      "place": "madrid",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "En el Teatro Real de Madrid, ¿quién marca el tempo a la orquesta?",
+      "options": [
+        "El director o la directora",
+        "Quien toca el arpa",
+        "La cantante principal",
+        "Quien pinta el decorado"
+      ],
+      "correct": 0,
+      "explanation": "Quien dirige la orquesta marca el tempo con gestos e indica a los músicos cuándo entrar.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Director_de_orquesta"
+      ]
+    },
+    {
+      "id": "culture-es-032",
+      "lang": "es",
+      "subject": "culture",
+      "topics": [
+        "teatros-y-artes-escenicas"
+      ],
+      "curriculum": {
+        "area": "educacio-artistica",
+        "block": "arts-esceniques"
+      },
+      "difficulty": 1,
+      "place": "zaragoza",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "En un teatro de Zaragoza solo ves siluetas en una tela iluminada. ¿Qué género es?",
+      "options": [
+        "Circo",
+        "Ópera",
+        "Danza clásica",
+        "Teatro de sombras"
+      ],
+      "correct": 3,
+      "explanation": "En el teatro de sombras, una luz proyecta en una pantalla la silueta de manos, figuras o actores.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Teatro_de_sombras"
       ]
     },
     {
@@ -6670,6 +6838,34 @@
       ]
     },
     {
+      "id": "language-es-043",
+      "lang": "es",
+      "subject": "language",
+      "topics": [
+        "diversidad-linguistica"
+      ],
+      "curriculum": {
+        "area": "llengua-castellana",
+        "block": "les-llengues-i-els-seus-parlants"
+      },
+      "difficulty": 1,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "¿Cómo es una persona que habla bien dos lenguas?",
+      "options": [
+        "Monolingüe",
+        "Extranjera",
+        "Bilingüe",
+        "Analfabeta"
+      ],
+      "correct": 2,
+      "explanation": "«Bi-» significa dos: quien es bilingüe usa dos lenguas. Quien solo habla una es monolingüe.",
+      "references": [
+        "https://es.wikipedia.org/wiki/Biling%C3%BCismo"
+      ]
+    },
+    {
       "id": "general-10",
       "lang": "en",
       "subject": "english",
@@ -7875,6 +8071,34 @@
       ]
     },
     {
+      "id": "english-en-041",
+      "lang": "en",
+      "subject": "english",
+      "topics": [
+        "comprension-lectora-ingles"
+      ],
+      "curriculum": {
+        "area": "llengua-estrangera",
+        "block": "comprensio-lectora"
+      },
+      "difficulty": 3,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Ben is taller than Ana. Ana is taller than Tim. Who is the shortest?",
+      "options": [
+        "Tim",
+        "Ana",
+        "Ben",
+        "Ana and Ben"
+      ],
+      "correct": 0,
+      "explanation": "«Taller» ({más alto}) and «shortest» ({el más bajo}): Ben is first, then Ana, and Tim is the shortest.",
+      "references": [
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/comparative-superlative-adjectives"
+      ]
+    },
+    {
       "id": "catalan-ca-001",
       "lang": "ca",
       "subject": "catalan",
@@ -9048,6 +9272,62 @@
       "explanation": "Davant de «b» i «p» s'escriu «m»: «cambra», «camp», «embut».",
       "references": [
         "https://ca.wikipedia.org/wiki/Ortografia_del_catal%C3%A0"
+      ]
+    },
+    {
+      "id": "catalan-ca-043",
+      "lang": "ca",
+      "subject": "catalan",
+      "topics": [
+        "alfabetizacion-informacional-catalana"
+      ],
+      "curriculum": {
+        "area": "llengua-catalana",
+        "block": "alfabetitzacio-informacional"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Vols buscar una frase exacta a internet. Entre quins signes l'escrius?",
+      "options": [
+        "Entre parèntesis",
+        "Entre guions",
+        "Entre cometes",
+        "Entre comes"
+      ],
+      "correct": 2,
+      "explanation": "Si poses la frase entre cometes, el cercador mostra pàgines amb aquelles paraules i en aquell ordre.",
+      "references": [
+        "https://support.google.com/websearch/answer/2466433?hl=ca"
+      ]
+    },
+    {
+      "id": "catalan-ca-044",
+      "lang": "ca",
+      "subject": "catalan",
+      "topics": [
+        "comunicacion-oral-catalana"
+      ],
+      "curriculum": {
+        "area": "llengua-catalana",
+        "block": "comunicacio-oral"
+      },
+      "difficulty": 2,
+      "place": "general",
+      "minAge": 10,
+      "maxAge": 12,
+      "prompt": "Dius «Vens demà» i «Vens demà?». Què canvia quan ho dius en veu alta?",
+      "options": [
+        "Les paraules",
+        "L'entonació",
+        "L'ordre de la frase",
+        "L'idioma"
+      ],
+      "correct": 1,
+      "explanation": "Les paraules són les mateixes: el to de la veu fa entendre si afirmes o si preguntes.",
+      "references": [
+        "https://ca.wikipedia.org/wiki/Oraci%C3%B3_interrogativa"
       ]
     },
     {
